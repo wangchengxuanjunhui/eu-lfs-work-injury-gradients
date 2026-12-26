@@ -1,0 +1,2436 @@
+{
+ "generated": "2026-12-26T11:11:07",
+ "source_dir": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\_src\\round015_radar\\_cache_eurostat",
+ "aggregates_excluded": [
+  "EA19",
+  "EU27_2020",
+  "EU28"
+ ],
+ "tables": {
+  "hsw_ac1": {
+   "label": "Persons reporting an accident at work by educational attainment level",
+   "updated": "2024-01-03T23:00:00+0100",
+   "dims": {
+    "freq": 1,
+    "sex": 3,
+    "age": 7,
+    "isced11": 4,
+    "unit": 1,
+    "geo": 35,
+    "time": 3
+   },
+   "unit": "Percentage of persons employed and previously employed within 12 months reporting an accident at work in the last 12 months",
+   "isced11": [
+    "TOTAL",
+    "ED0-2",
+    "ED3_4",
+    "ED5-8"
+   ],
+   "age": [
+    "Y15-34",
+    "Y15-64",
+    "Y15-74",
+    "Y35-54",
+    "Y35-64",
+    "Y55-64",
+    "Y65-74"
+   ],
+   "eu27_y15_64_total_sex": {
+    "2007": {
+     "TOTAL": {
+      "value": 3.2,
+      "flag": "d"
+     },
+     "ED0-2": {
+      "value": 4.4,
+      "flag": "d"
+     },
+     "ED3_4": {
+      "value": 3.2,
+      "flag": "d"
+     },
+     "ED5-8": {
+      "value": 1.9,
+      "flag": "d"
+     }
+    },
+    "2013": {
+     "TOTAL": {
+      "value": 2.8,
+      "flag": null
+     },
+     "ED0-2": {
+      "value": 3.7,
+      "flag": null
+     },
+     "ED3_4": {
+      "value": 2.9,
+      "flag": null
+     },
+     "ED5-8": {
+      "value": 1.8,
+      "flag": null
+     }
+    },
+    "2020": {
+     "TOTAL": {
+      "value": 2.3,
+      "flag": null
+     },
+     "ED0-2": {
+      "value": 3.0,
+      "flag": "b"
+     },
+     "ED3_4": {
+      "value": 2.7,
+      "flag": "b"
+     },
+     "ED5-8": {
+      "value": 1.5,
+      "flag": "b"
+     }
+    }
+   },
+   "coverage_total": {
+    "2007": {
+     "n_have_total": 30,
+     "missing": [
+      "CH",
+      "TR"
+     ],
+     "have": [
+      "BE",
+      "BG",
+      "CZ",
+      "DK",
+      "DE",
+      "EE",
+      "IE",
+      "EL",
+      "ES",
+      "FR",
+      "HR",
+      "IT",
+      "CY",
+      "LV",
+      "LT",
+      "LU",
+      "HU",
+      "MT",
+      "NL",
+      "AT",
+      "PL",
+      "PT",
+      "RO",
+      "SI",
+      "SK",
+      "FI",
+      "SE",
+      "IS",
+      "NO",
+      "UK"
+     ],
+     "flags_total": {
+      "None": 13,
+      "d": 14,
+      "du": 1,
+      "u": 2
+     }
+    },
+    "2013": {
+     "n_have_total": 29,
+     "missing": [
+      "DE",
+      "NL",
+      "IS"
+     ],
+     "have": [
+      "BE",
+      "BG",
+      "CZ",
+      "DK",
+      "EE",
+      "IE",
+      "EL",
+      "ES",
+      "FR",
+      "HR",
+      "IT",
+      "CY",
+      "LV",
+      "LT",
+      "LU",
+      "HU",
+      "MT",
+      "AT",
+      "PL",
+      "PT",
+      "RO",
+      "SI",
+      "SK",
+      "FI",
+      "SE",
+      "NO",
+      "CH",
+      "UK",
+      "TR"
+     ],
+     "flags_total": {
+      "None": 26,
+      "u": 3
+     }
+    },
+    "2020": {
+     "n_have_total": 30,
+     "missing": [
+      "UK",
+      "TR"
+     ],
+     "have": [
+      "BE",
+      "BG",
+      "CZ",
+      "DK",
+      "DE",
+      "EE",
+      "IE",
+      "EL",
+      "ES",
+      "FR",
+      "HR",
+      "IT",
+      "CY",
+      "LV",
+      "LT",
+      "LU",
+      "HU",
+      "MT",
+      "NL",
+      "AT",
+      "PL",
+      "PT",
+      "RO",
+      "SI",
+      "SK",
+      "FI",
+      "SE",
+      "IS",
+      "NO",
+      "CH"
+     ],
+     "flags_total": {
+      "None": 29,
+      "u": 1
+     }
+    }
+   },
+   "paired_low_vs_high": {
+    "2007": {
+     "n_paired": 23,
+     "n_low_gt_high": 23,
+     "share_low_gt_high": 100.0,
+     "median_low": 4.4,
+     "median_high": 1.4,
+     "median_diff_pp": 2.6,
+     "q1_diff_pp": 1.9,
+     "q3_diff_pp": 3.8,
+     "median_ratio": 2.5556,
+     "detail": {
+      "BE": {
+       "ED0-2": 4.4,
+       "ED5-8": 1.8,
+       "diff_pp": 2.6,
+       "ratio": 2.4444,
+       "flag_low": null,
+       "flag_high": null
+      },
+      "CZ": {
+       "ED0-2": 4.1,
+       "ED5-8": 0.6,
+       "diff_pp": 3.5,
+       "ratio": 6.8333,
+       "flag_low": "d",
+       "flag_high": "du"
+      },
+      "DK": {
+       "ED0-2": 6.4,
+       "ED5-8": 3.7,
+       "diff_pp": 2.7,
+       "ratio": 1.7297,
+       "flag_low": null,
+       "flag_high": null
+      },
+      "DE": {
+       "ED0-2": 3.1,
+       "ED5-8": 1.9,
+       "diff_pp": 1.2,
+       "ratio": 1.6316,
+       "flag_low": "du",
+       "flag_high": "du"
+      },
+      "EE": {
+       "ED0-2": 4.1,
+       "ED5-8": 1.2,
+       "diff_pp": 2.9,
+       "ratio": 3.4167,
+       "flag_low": "du",
+       "flag_high": "du"
+      },
+      "IE": {
+       "ED0-2": 2.3,
+       "ED5-8": 0.9,
+       "diff_pp": 1.4,
+       "ratio": 2.5556,
+       "flag_low": null,
+       "flag_high": null
+      },
+      "EL": {
+       "ED0-2": 3.0,
+       "ED5-8": 0.5,
+       "diff_pp": 2.5,
+       "ratio": 6.0,
+       "flag_low": null,
+       "flag_high": null
+      },
+      "ES": {
+       "ED0-2": 4.9,
+       "ED5-8": 2.6,
+       "diff_pp": 2.3,
+       "ratio": 1.8846,
+       "flag_low": "d",
+       "flag_high": "d"
+      },
+      "FR": {
+       "ED0-2": 6.9,
+       "ED5-8": 2.7,
+       "diff_pp": 4.2,
+       "ratio": 2.5556,
+       "flag_low": "d",
+       "flag_high": "d"
+      },
+      "IT": {
+       "ED0-2": 3.8,
+       "ED5-8": 1.2,
+       "diff_pp": 2.6,
+       "ratio": 3.1667,
+       "flag_low": null,
+       "flag_high": null
+      },
+      "CY": {
+       "ED0-2": 5.2,
+       "ED5-8": 1.2,
+       "diff_pp": 4.0,
+       "ratio": 4.3333,
+       "flag_low": null,
+       "flag_high": null
+      },
+      "LU": {
+       "ED0-2": 6.0,
+       "ED5-8": 1.1,
+       "diff_pp": 4.9,
+       "ratio": 5.4545,
+       "flag_low": "d",
+       "flag_high": "du"
+      },
+      "HU": {
+       "ED0-2": 1.1,
+       "ED5-8": 0.3,
+       "diff_pp": 0.8,
+       "ratio": 3.6667,
+       "flag_low": "d",
+       "flag_high": "du"
+      },
+      "NL": {
+       "ED0-2": 3.9,
+       "ED5-8": 1.1,
+       "diff_pp": 2.8,
+       "ratio": 3.5455,
+       "flag_low": "d",
+       "flag_high": "d"
+      },
+      "AT": {
+       "ED0-2": 7.2,
+       "ED5-8": 3.3,
+       "diff_pp": 3.9,
+       "ratio": 2.1818,
+       "flag_low": null,
+       "flag_high": null
+      },
+      "PL": {
+       "ED0-2": 1.8,
+       "ED5-8": 0.5,
+       "diff_pp": 1.3,
+       "ratio": 3.6,
+       "flag_low": "d",
+       "flag_high": "du"
+      },
+      "RO": {
+       "ED0-2": 3.2,
+       "ED5-8": 0.6,
+       "diff_pp": 2.6,
+       "ratio": 5.3333,
+       "flag_low": "d",
+       "flag_high": "du"
+      },
+      "SI": {
+       "ED0-2": 5.6,
+       "ED5-8": 1.4,
+       "diff_pp": 4.2,
+       "ratio": 4.0,
+       "flag_low": "du",
+       "flag_high": "du"
+      },
+      "FI": {
+       "ED0-2": 7.4,
+       "ED5-8": 3.7,
+       "diff_pp": 3.7,
+       "ratio": 2.0,
+       "flag_low": null,
+       "flag_high": null
+      },
+      "SE": {
+       "ED0-2": 6.0,
+       "ED5-8": 4.2,
+       "diff_pp": 1.8,
+       "ratio": 1.4286,
+       "flag_low": "d",
+       "flag_high": "d"
+      },
+      "IS": {
+       "ED0-2": 7.3,
+       "ED5-8": 3.3,
+       "diff_pp": 4.0,
+       "ratio": 2.2121,
+       "flag_low": null,
+       "flag_high": null
+      },
+      "NO": {
+       "ED0-2": 4.4,
+       "ED5-8": 2.4,
+       "diff_pp": 2.0,
+       "ratio": 1.8333,
+       "flag_low": null,
+       "flag_high": null
+      },
+      "UK": {
+       "ED0-2": 3.5,
+       "ED5-8": 2.3,
+       "diff_pp": 1.2,
+       "ratio": 1.5217,
+       "flag_low": null,
+       "flag_high": null
+      }
+     }
+    },
+    "2013": {
+     "n_paired": 21,
+     "n_low_gt_high": 21,
+     "share_low_gt_high": 100.0,
+     "median_low": 3.3,
+     "median_high": 1.6,
+     "median_diff_pp": 2.0,
+     "q1_diff_pp": 1.4,
+     "q3_diff_pp": 2.6,
+     "median_ratio": 2.0294,
+     "detail": {
+      "BE": {
+       "ED0-2": 3.7,
+       "ED5-8": 1.3,
+       "diff_pp": 2.4,
+       "ratio": 2.8462,
+       "flag_low": null,
+       "flag_high": null
+      },
+      "DK": {
+       "ED0-2": 4.9,
+       "ED5-8": 2.9,
+       "diff_pp": 2.0,
+       "ratio": 1.6897,
+       "flag_low": null,
+       "flag_high": null
+      },
+      "IE": {
+       "ED0-2": 2.0,
+       "ED5-8": 1.4,
+       "diff_pp": 0.6,
+       "ratio": 1.4286,
+       "flag_low": null,
+       "flag_high": null
+      },
+      "EL": {
+       "ED0-2": 3.3,
+       "ED5-8": 0.7,
+       "diff_pp": 2.6,
+       "ratio": 4.7143,
+       "flag_low": null,
+       "flag_high": null
+      },
+      "ES": {
+       "ED0-2": 2.8,
+       "ED5-8": 1.6,
+       "diff_pp": 1.2,
+       "ratio": 1.75,
+       "flag_low": null,
+       "flag_high": null
+      },
+      "FR": {
+       "ED0-2": 6.9,
+       "ED5-8": 3.4,
+       "diff_pp": 3.5,
+       "ratio": 2.0294,
+       "flag_low": null,
+       "flag_high": null
+      },
+      "IT": {
+       "ED0-2": 3.1,
+       "ED5-8": 1.2,
+       "diff_pp": 1.9,
+       "ratio": 2.5833,
+       "flag_low": null,
+       "flag_high": null
+      },
+      "CY": {
+       "ED0-2": 2.6,
+       "ED5-8": 0.6,
+       "diff_pp": 2.0,
+       "ratio": 4.3333,
+       "flag_low": null,
+       "flag_high": "u"
+      },
+      "LU": {
+       "ED0-2": 7.1,
+       "ED5-8": 1.6,
+       "diff_pp": 5.5,
+       "ratio": 4.4375,
+       "flag_low": null,
+       "flag_high": null
+      },
+      "HU": {
+       "ED0-2": 1.2,
+       "ED5-8": 0.3,
+       "diff_pp": 0.9,
+       "ratio": 4.0,
+       "flag_low": null,
+       "flag_high": "u"
+      },
+      "AT": {
+       "ED0-2": 6.0,
+       "ED5-8": 2.3,
+       "diff_pp": 3.7,
+       "ratio": 2.6087,
+       "flag_low": null,
+       "flag_high": null
+      },
+      "PL": {
+       "ED0-2": 0.7,
+       "ED5-8": 0.5,
+       "diff_pp": 0.2,
+       "ratio": 1.4,
+       "flag_low": "u",
+       "flag_high": null
+      },
+      "PT": {
+       "ED0-2": 4.6,
+       "ED5-8": 2.3,
+       "diff_pp": 2.3,
+       "ratio": 2.0,
+       "flag_low": null,
+       "flag_high": null
+      },
+      "SI": {
+       "ED0-2": 3.1,
+       "ED5-8": 1.0,
+       "diff_pp": 2.1,
+       "ratio": 3.1,
+       "flag_low": "u",
+       "flag_high": "u"
+      },
+      "SK": {
+       "ED0-2": 2.4,
+       "ED5-8": 1.2,
+       "diff_pp": 1.2,
+       "ratio": 2.0,
+       "flag_low": "u",
+       "flag_high": null
+      },
+      "FI": {
+       "ED0-2": 9.0,
+       "ED5-8": 5.1,
+       "diff_pp": 3.9,
+       "ratio": 1.7647,
+       "flag_low": null,
+       "flag_high": null
+      },
+      "SE": {
+       "ED0-2": 5.9,
+       "ED5-8": 3.7,
+       "diff_pp": 2.2,
+       "ratio": 1.5946,
+       "flag_low": null,
+       "flag_high": null
+      },
+      "NO": {
+       "ED0-2": 3.3,
+       "ED5-8": 1.9,
+       "diff_pp": 1.4,
+       "ratio": 1.7368,
+       "flag_low": null,
+       "flag_high": null
+      },
+      "CH": {
+       "ED0-2": 9.5,
+       "ED5-8": 3.8,
+       "diff_pp": 5.7,
+       "ratio": 2.5,
+       "flag_low": null,
+       "flag_high": null
+      },
+      "UK": {
+       "ED0-2": 3.7,
+       "ED5-8": 2.2,
+       "diff_pp": 1.5,
+       "ratio": 1.6818,
+       "flag_low": null,
+       "flag_high": null
+      },
+      "TR": {
+       "ED0-2": 2.8,
+       "ED5-8": 1.0,
+       "diff_pp": 1.8,
+       "ratio": 2.8,
+       "flag_low": null,
+       "flag_high": null
+      }
+     }
+    },
+    "2020": {
+     "n_paired": 21,
+     "n_low_gt_high": 21,
+     "share_low_gt_high": 100.0,
+     "median_low": 3.6,
+     "median_high": 1.4,
+     "median_diff_pp": 2.1,
+     "q1_diff_pp": 1.1,
+     "q3_diff_pp": 2.5,
+     "median_ratio": 2.449,
+     "detail": {
+      "BE": {
+       "ED0-2": 3.5,
+       "ED5-8": 1.4,
+       "diff_pp": 2.1,
+       "ratio": 2.5,
+       "flag_low": "b",
+       "flag_high": "b"
+      },
+      "CZ": {
+       "ED0-2": 2.8,
+       "ED5-8": 0.7,
+       "diff_pp": 2.1,
+       "ratio": 4.0,
+       "flag_low": "b",
+       "flag_high": "b"
+      },
+      "DK": {
+       "ED0-2": 3.0,
+       "ED5-8": 2.1,
+       "diff_pp": 0.9,
+       "ratio": 1.4286,
+       "flag_low": "b",
+       "flag_high": "b"
+      },
+      "DE": {
+       "ED0-2": 2.3,
+       "ED5-8": 1.2,
+       "diff_pp": 1.1,
+       "ratio": 1.9167,
+       "flag_low": "b",
+       "flag_high": "b"
+      },
+      "IE": {
+       "ED0-2": 2.0,
+       "ED5-8": 1.0,
+       "diff_pp": 1.0,
+       "ratio": 2.0,
+       "flag_low": "bu",
+       "flag_high": "b"
+      },
+      "EL": {
+       "ED0-2": 4.2,
+       "ED5-8": 0.9,
+       "diff_pp": 3.3,
+       "ratio": 4.6667,
+       "flag_low": "b",
+       "flag_high": "b"
+      },
+      "ES": {
+       "ED0-2": 3.5,
+       "ED5-8": 1.4,
+       "diff_pp": 2.1,
+       "ratio": 2.5,
+       "flag_low": "b",
+       "flag_high": "b"
+      },
+      "FR": {
+       "ED0-2": 5.6,
+       "ED5-8": 2.8,
+       "diff_pp": 2.8,
+       "ratio": 2.0,
+       "flag_low": "b",
+       "flag_high": "b"
+      },
+      "IT": {
+       "ED0-2": 1.9,
+       "ED5-8": 1.0,
+       "diff_pp": 0.9,
+       "ratio": 1.9,
+       "flag_low": "b",
+       "flag_high": "b"
+      },
+      "CY": {
+       "ED0-2": 3.6,
+       "ED5-8": 1.2,
+       "diff_pp": 2.4,
+       "ratio": 3.0,
+       "flag_low": "b",
+       "flag_high": "b"
+      },
+      "LU": {
+       "ED0-2": 6.5,
+       "ED5-8": 1.6,
+       "diff_pp": 4.9,
+       "ratio": 4.0625,
+       "flag_low": "b",
+       "flag_high": "b"
+      },
+      "HU": {
+       "ED0-2": 1.1,
+       "ED5-8": 0.4,
+       "diff_pp": 0.7,
+       "ratio": 2.75,
+       "flag_low": "b",
+       "flag_high": "bu"
+      },
+      "NL": {
+       "ED0-2": 1.8,
+       "ED5-8": 0.7,
+       "diff_pp": 1.1,
+       "ratio": 2.5714,
+       "flag_low": "b",
+       "flag_high": "b"
+      },
+      "AT": {
+       "ED0-2": 4.4,
+       "ED5-8": 2.3,
+       "diff_pp": 2.1,
+       "ratio": 1.913,
+       "flag_low": "b",
+       "flag_high": "b"
+      },
+      "PL": {
+       "ED0-2": 1.5,
+       "ED5-8": 0.6,
+       "diff_pp": 0.9,
+       "ratio": 2.5,
+       "flag_low": "bu",
+       "flag_high": "b"
+      },
+      "PT": {
+       "ED0-2": 4.0,
+       "ED5-8": 1.9,
+       "diff_pp": 2.1,
+       "ratio": 2.1053,
+       "flag_low": "b",
+       "flag_high": "b"
+      },
+      "FI": {
+       "ED0-2": 8.7,
+       "ED5-8": 6.3,
+       "diff_pp": 2.4,
+       "ratio": 1.381,
+       "flag_low": "b",
+       "flag_high": "b"
+      },
+      "SE": {
+       "ED0-2": 5.5,
+       "ED5-8": 3.0,
+       "diff_pp": 2.5,
+       "ratio": 1.8333,
+       "flag_low": "b",
+       "flag_high": "b"
+      },
+      "IS": {
+       "ED0-2": 5.3,
+       "ED5-8": 1.3,
+       "diff_pp": 4.0,
+       "ratio": 4.0769,
+       "flag_low": "b",
+       "flag_high": "b"
+      },
+      "NO": {
+       "ED0-2": 3.6,
+       "ED5-8": 2.4,
+       "diff_pp": 1.2,
+       "ratio": 1.5,
+       "flag_low": "b",
+       "flag_high": "b"
+      },
+      "CH": {
+       "ED0-2": 12.0,
+       "ED5-8": 4.9,
+       "diff_pp": 7.1,
+       "ratio": 2.449,
+       "flag_low": "b",
+       "flag_high": "b"
+      }
+     }
+    }
+   },
+   "missing_education_cells": {
+    "2007": [
+     {
+      "geo": "BG",
+      "ED0-2": 1.2,
+      "ED5-8": null
+     },
+     {
+      "geo": "HR",
+      "ED0-2": 2.7,
+      "ED5-8": null
+     },
+     {
+      "geo": "LV",
+      "ED0-2": null,
+      "ED5-8": null
+     },
+     {
+      "geo": "LT",
+      "ED0-2": null,
+      "ED5-8": null
+     },
+     {
+      "geo": "MT",
+      "ED0-2": 4.6,
+      "ED5-8": null
+     },
+     {
+      "geo": "PT",
+      "ED0-2": 3.9,
+      "ED5-8": null
+     },
+     {
+      "geo": "SK",
+      "ED0-2": null,
+      "ED5-8": null
+     },
+     {
+      "geo": "CH",
+      "ED0-2": null,
+      "ED5-8": null
+     },
+     {
+      "geo": "TR",
+      "ED0-2": null,
+      "ED5-8": null
+     }
+    ],
+    "2013": [
+     {
+      "geo": "BG",
+      "ED0-2": null,
+      "ED5-8": null
+     },
+     {
+      "geo": "CZ",
+      "ED0-2": null,
+      "ED5-8": null
+     },
+     {
+      "geo": "DE",
+      "ED0-2": null,
+      "ED5-8": null
+     },
+     {
+      "geo": "EE",
+      "ED0-2": null,
+      "ED5-8": null
+     },
+     {
+      "geo": "HR",
+      "ED0-2": 2.5,
+      "ED5-8": null
+     },
+     {
+      "geo": "LV",
+      "ED0-2": null,
+      "ED5-8": null
+     },
+     {
+      "geo": "LT",
+      "ED0-2": null,
+      "ED5-8": null
+     },
+     {
+      "geo": "MT",
+      "ED0-2": 2.4,
+      "ED5-8": null
+     },
+     {
+      "geo": "NL",
+      "ED0-2": null,
+      "ED5-8": null
+     },
+     {
+      "geo": "RO",
+      "ED0-2": 1.5,
+      "ED5-8": null
+     },
+     {
+      "geo": "IS",
+      "ED0-2": null,
+      "ED5-8": null
+     }
+    ],
+    "2020": [
+     {
+      "geo": "BG",
+      "ED0-2": null,
+      "ED5-8": null
+     },
+     {
+      "geo": "EE",
+      "ED0-2": null,
+      "ED5-8": 0.9
+     },
+     {
+      "geo": "HR",
+      "ED0-2": null,
+      "ED5-8": null
+     },
+     {
+      "geo": "LV",
+      "ED0-2": null,
+      "ED5-8": 0.6
+     },
+     {
+      "geo": "LT",
+      "ED0-2": null,
+      "ED5-8": null
+     },
+     {
+      "geo": "MT",
+      "ED0-2": 1.4,
+      "ED5-8": null
+     },
+     {
+      "geo": "RO",
+      "ED0-2": 1.5,
+      "ED5-8": null
+     },
+     {
+      "geo": "SI",
+      "ED0-2": null,
+      "ED5-8": 0.7
+     },
+     {
+      "geo": "SK",
+      "ED0-2": null,
+      "ED5-8": null
+     },
+     {
+      "geo": "UK",
+      "ED0-2": null,
+      "ED5-8": null
+     },
+     {
+      "geo": "TR",
+      "ED0-2": null,
+      "ED5-8": null
+     }
+    ]
+   },
+   "flag_counts_ed_cells_T_Y15_64": {
+    "2007": {
+     "None": 46,
+     "u": 7,
+     "d": 42,
+     "du": 13
+    },
+    "2013": {
+     "None": 89,
+     "u": 13
+    },
+    "2020": {
+     "None": 29,
+     "b": 67,
+     "bu": 9,
+     "u": 1
+    }
+   },
+   "cross_wave_change": [
+    {
+     "from": "2007",
+     "to": "2013",
+     "n_paired": 17,
+     "median_gap_from": 2.6,
+     "median_gap_to": 2.0,
+     "median_change_pp": -0.6,
+     "n_narrowed": 11,
+     "n_widened": 6,
+     "n_tied": 0,
+     "sign_test_two_sided_p": 0.3323,
+     "countries": [
+      "AT",
+      "BE",
+      "CY",
+      "DK",
+      "EL",
+      "ES",
+      "FI",
+      "FR",
+      "HU",
+      "IE",
+      "IT",
+      "LU",
+      "NO",
+      "PL",
+      "SE",
+      "SI",
+      "UK"
+     ]
+    },
+    {
+     "from": "2013",
+     "to": "2020",
+     "n_paired": 17,
+     "median_gap_from": 2.2,
+     "median_gap_to": 2.1,
+     "median_change_pp": -0.2,
+     "n_narrowed": 10,
+     "n_widened": 7,
+     "n_tied": 0,
+     "sign_test_two_sided_p": 0.6291,
+     "countries": [
+      "AT",
+      "BE",
+      "CH",
+      "CY",
+      "DK",
+      "EL",
+      "ES",
+      "FI",
+      "FR",
+      "HU",
+      "IE",
+      "IT",
+      "LU",
+      "NO",
+      "PL",
+      "PT",
+      "SE"
+     ]
+    },
+    {
+     "from": "2007",
+     "to": "2020",
+     "n_paired": 19,
+     "median_gap_from": 2.6,
+     "median_gap_to": 2.1,
+     "median_change_pp": -0.5,
+     "n_narrowed": 15,
+     "n_widened": 2,
+     "n_tied": 2,
+     "sign_test_two_sided_p": 0.0023,
+     "countries": [
+      "AT",
+      "BE",
+      "CY",
+      "CZ",
+      "DE",
+      "DK",
+      "EL",
+      "ES",
+      "FI",
+      "FR",
+      "HU",
+      "IE",
+      "IS",
+      "IT",
+      "LU",
+      "NL",
+      "NO",
+      "PL",
+      "SE"
+     ]
+    }
+   ],
+   "eu27_by_sex": {
+    "2007": {
+     "Y15-64": {
+      "T": {
+       "TOTAL": 3.2,
+       "ED0-2": 4.4,
+       "ED3_4": 3.2,
+       "ED5-8": 1.9
+      },
+      "M": {
+       "TOTAL": 4.1,
+       "ED0-2": 5.5,
+       "ED3_4": 4.2,
+       "ED5-8": 2.0
+      },
+      "F": {
+       "TOTAL": 2.1,
+       "ED0-2": 2.8,
+       "ED3_4": 1.9,
+       "ED5-8": 1.8
+      }
+     }
+    },
+    "2013": {
+     "Y15-64": {
+      "T": {
+       "TOTAL": 2.8,
+       "ED0-2": 3.7,
+       "ED3_4": 2.9,
+       "ED5-8": 1.8
+      },
+      "M": {
+       "TOTAL": 3.4,
+       "ED0-2": 4.4,
+       "ED3_4": 3.6,
+       "ED5-8": 1.9
+      },
+      "F": {
+       "TOTAL": 2.1,
+       "ED0-2": 2.7,
+       "ED3_4": 2.1,
+       "ED5-8": 1.7
+      }
+     }
+    },
+    "2020": {
+     "Y15-64": {
+      "T": {
+       "TOTAL": 2.3,
+       "ED0-2": 3.0,
+       "ED3_4": 2.7,
+       "ED5-8": 1.5
+      },
+      "M": {
+       "TOTAL": 2.8,
+       "ED0-2": 3.5,
+       "ED3_4": 3.3,
+       "ED5-8": 1.6
+      },
+      "F": {
+       "TOTAL": 1.8,
+       "ED0-2": 2.2,
+       "ED3_4": 2.0,
+       "ED5-8": 1.4
+      }
+     }
+    }
+   },
+   "paired_n_age_Y15-34": {
+    "2007": 15,
+    "2013": 14,
+    "2020": 14
+   },
+   "paired_n_age_Y15-74": {
+    "2007": 0,
+    "2013": 0,
+    "2020": 22
+   }
+  },
+  "hsw_ac8": {
+   "label": "Persons reporting an accident at work by professional status",
+   "updated": "2024-01-03T23:00:00+0100",
+   "dims": {
+    "freq": 1,
+    "sex": 3,
+    "age": 7,
+    "wstatus": 4,
+    "unit": 1,
+    "geo": 35,
+    "time": 3
+   },
+   "wstatus": [
+    "EMP",
+    "SAL",
+    "SELF",
+    "CFAM"
+   ],
+   "eu27": {
+    "2007": {
+     "EMP": {
+      "value": 3.2,
+      "flag": "d"
+     },
+     "SAL": {
+      "value": 3.4,
+      "flag": "d"
+     },
+     "SELF": {
+      "value": 2.6,
+      "flag": "d"
+     },
+     "CFAM": {
+      "value": 1.8,
+      "flag": "du"
+     }
+    },
+    "2013": {
+     "EMP": {
+      "value": 2.9,
+      "flag": null
+     },
+     "SAL": {
+      "value": 3.2,
+      "flag": null
+     },
+     "SELF": {
+      "value": 2.5,
+      "flag": null
+     },
+     "CFAM": {
+      "value": null,
+      "flag": "u"
+     }
+    },
+    "2020": {
+     "EMP": {
+      "value": 2.3,
+      "flag": null
+     },
+     "SAL": {
+      "value": 2.4,
+      "flag": null
+     },
+     "SELF": {
+      "value": 1.9,
+      "flag": null
+     },
+     "CFAM": {
+      "value": null,
+      "flag": "u"
+     }
+    }
+   },
+   "paired_SAL_vs_SELF": {
+    "2007": {
+     "n_paired": 24,
+     "n_SAL_gt_SELF": 10,
+     "share_SAL_gt_SELF": 41.67,
+     "median_SAL": 3.0,
+     "median_SELF": 3.1,
+     "median_diff_pp": -0.2,
+     "detail": {
+      "BE": {
+       "SAL": 3.4,
+       "SELF": 2.2,
+       "diff_pp": 1.2,
+       "flag_SAL": null,
+       "flag_SELF": null
+      },
+      "CZ": {
+       "SAL": 2.7,
+       "SELF": 3.2,
+       "diff_pp": -0.5,
+       "flag_SAL": "d",
+       "flag_SELF": "d"
+      },
+      "DK": {
+       "SAL": 5.1,
+       "SELF": 4.7,
+       "diff_pp": 0.4,
+       "flag_SAL": null,
+       "flag_SELF": null
+      },
+      "DE": {
+       "SAL": 2.9,
+       "SELF": 1.7,
+       "diff_pp": 1.2,
+       "flag_SAL": "d",
+       "flag_SELF": "d"
+      },
+      "EE": {
+       "SAL": 2.3,
+       "SELF": 3.8,
+       "diff_pp": -1.5,
+       "flag_SAL": "d",
+       "flag_SELF": "du"
+      },
+      "IE": {
+       "SAL": 1.3,
+       "SELF": 1.7,
+       "diff_pp": -0.4,
+       "flag_SAL": null,
+       "flag_SELF": null
+      },
+      "EL": {
+       "SAL": 2.0,
+       "SELF": 2.0,
+       "diff_pp": 0.0,
+       "flag_SAL": null,
+       "flag_SELF": null
+      },
+      "ES": {
+       "SAL": 4.7,
+       "SELF": 2.6,
+       "diff_pp": 2.1,
+       "flag_SAL": "d",
+       "flag_SELF": "d"
+      },
+      "FR": {
+       "SAL": 5.5,
+       "SELF": 3.1,
+       "diff_pp": 2.4,
+       "flag_SAL": "d",
+       "flag_SELF": "du"
+      },
+      "HR": {
+       "SAL": 1.7,
+       "SELF": 2.7,
+       "diff_pp": -1.0,
+       "flag_SAL": "u",
+       "flag_SELF": "u"
+      },
+      "IT": {
+       "SAL": 3.0,
+       "SELF": 2.7,
+       "diff_pp": 0.3,
+       "flag_SAL": null,
+       "flag_SELF": null
+      },
+      "CY": {
+       "SAL": 3.0,
+       "SELF": 4.1,
+       "diff_pp": -1.1,
+       "flag_SAL": null,
+       "flag_SELF": null
+      },
+      "HU": {
+       "SAL": 1.0,
+       "SELF": 1.3,
+       "diff_pp": -0.3,
+       "flag_SAL": "d",
+       "flag_SELF": "d"
+      },
+      "NL": {
+       "SAL": 2.6,
+       "SELF": 1.7,
+       "diff_pp": 0.9,
+       "flag_SAL": "d",
+       "flag_SELF": "d"
+      },
+      "AT": {
+       "SAL": 5.2,
+       "SELF": 5.3,
+       "diff_pp": -0.1,
+       "flag_SAL": null,
+       "flag_SELF": null
+      },
+      "PL": {
+       "SAL": 1.1,
+       "SELF": 1.5,
+       "diff_pp": -0.4,
+       "flag_SAL": "d",
+       "flag_SELF": "d"
+      },
+      "PT": {
+       "SAL": 3.2,
+       "SELF": 3.1,
+       "diff_pp": 0.1,
+       "flag_SAL": "d",
+       "flag_SELF": "d"
+      },
+      "RO": {
+       "SAL": 1.7,
+       "SELF": 4.6,
+       "diff_pp": -2.9,
+       "flag_SAL": "d",
+       "flag_SELF": "d"
+      },
+      "SI": {
+       "SAL": 3.8,
+       "SELF": 4.9,
+       "diff_pp": -1.1,
+       "flag_SAL": "d",
+       "flag_SELF": "du"
+      },
+      "SK": {
+       "SAL": 1.5,
+       "SELF": 3.0,
+       "diff_pp": -1.5,
+       "flag_SAL": "d",
+       "flag_SELF": "d"
+      },
+      "FI": {
+       "SAL": 6.8,
+       "SELF": 8.6,
+       "diff_pp": -1.8,
+       "flag_SAL": null,
+       "flag_SELF": null
+      },
+      "SE": {
+       "SAL": 6.0,
+       "SELF": 4.8,
+       "diff_pp": 1.2,
+       "flag_SAL": "d",
+       "flag_SELF": "d"
+      },
+      "NO": {
+       "SAL": 3.0,
+       "SELF": 4.4,
+       "diff_pp": -1.4,
+       "flag_SAL": null,
+       "flag_SELF": null
+      },
+      "UK": {
+       "SAL": 3.2,
+       "SELF": 3.1,
+       "diff_pp": 0.1,
+       "flag_SAL": null,
+       "flag_SELF": null
+      }
+     }
+    },
+    "2013": {
+     "n_paired": 24,
+     "n_SAL_gt_SELF": 13,
+     "share_SAL_gt_SELF": 54.17,
+     "median_SAL": 2.95,
+     "median_SELF": 2.7,
+     "median_diff_pp": 0.15000000000000002,
+     "detail": {
+      "BE": {
+       "SAL": 3.0,
+       "SELF": 1.0,
+       "diff_pp": 2.0,
+       "flag_SAL": null,
+       "flag_SELF": "u"
+      },
+      "CZ": {
+       "SAL": 1.9,
+       "SELF": 2.4,
+       "diff_pp": -0.5,
+       "flag_SAL": null,
+       "flag_SELF": null
+      },
+      "DK": {
+       "SAL": 4.2,
+       "SELF": 2.7,
+       "diff_pp": 1.5,
+       "flag_SAL": null,
+       "flag_SELF": "u"
+      },
+      "DE": {
+       "SAL": 3.4,
+       "SELF": 3.7,
+       "diff_pp": -0.3,
+       "flag_SAL": null,
+       "flag_SELF": null
+      },
+      "IE": {
+       "SAL": 1.5,
+       "SELF": 1.6,
+       "diff_pp": -0.1,
+       "flag_SAL": null,
+       "flag_SELF": null
+      },
+      "EL": {
+       "SAL": 1.8,
+       "SELF": 2.5,
+       "diff_pp": -0.7,
+       "flag_SAL": null,
+       "flag_SELF": null
+      },
+      "ES": {
+       "SAL": 2.9,
+       "SELF": 2.0,
+       "diff_pp": 0.9,
+       "flag_SAL": null,
+       "flag_SELF": null
+      },
+      "FR": {
+       "SAL": 5.6,
+       "SELF": 3.7,
+       "diff_pp": 1.9,
+       "flag_SAL": null,
+       "flag_SELF": "u"
+      },
+      "IT": {
+       "SAL": 2.5,
+       "SELF": 1.8,
+       "diff_pp": 0.7,
+       "flag_SAL": null,
+       "flag_SELF": null
+      },
+      "CY": {
+       "SAL": 1.5,
+       "SELF": 1.7,
+       "diff_pp": -0.2,
+       "flag_SAL": null,
+       "flag_SELF": "u"
+      },
+      "LU": {
+       "SAL": 4.0,
+       "SELF": 2.8,
+       "diff_pp": 1.2,
+       "flag_SAL": null,
+       "flag_SELF": "u"
+      },
+      "HU": {
+       "SAL": 0.8,
+       "SELF": 0.7,
+       "diff_pp": 0.1,
+       "flag_SAL": null,
+       "flag_SELF": "u"
+      },
+      "AT": {
+       "SAL": 4.3,
+       "SELF": 3.6,
+       "diff_pp": 0.7,
+       "flag_SAL": null,
+       "flag_SELF": null
+      },
+      "PL": {
+       "SAL": 0.9,
+       "SELF": 0.9,
+       "diff_pp": 0.0,
+       "flag_SAL": null,
+       "flag_SELF": null
+      },
+      "PT": {
+       "SAL": 4.6,
+       "SELF": 4.0,
+       "diff_pp": 0.6,
+       "flag_SAL": null,
+       "flag_SELF": null
+      },
+      "RO": {
+       "SAL": 0.9,
+       "SELF": 2.8,
+       "diff_pp": -1.9,
+       "flag_SAL": null,
+       "flag_SELF": null
+      },
+      "SI": {
+       "SAL": 2.5,
+       "SELF": 2.3,
+       "diff_pp": 0.2,
+       "flag_SAL": null,
+       "flag_SELF": "u"
+      },
+      "SK": {
+       "SAL": 2.9,
+       "SELF": 3.3,
+       "diff_pp": -0.4,
+       "flag_SAL": null,
+       "flag_SELF": null
+      },
+      "FI": {
+       "SAL": 9.4,
+       "SELF": 11.1,
+       "diff_pp": -1.7,
+       "flag_SAL": null,
+       "flag_SELF": null
+      },
+      "SE": {
+       "SAL": 5.5,
+       "SELF": 5.7,
+       "diff_pp": -0.2,
+       "flag_SAL": null,
+       "flag_SELF": null
+      },
+      "NO": {
+       "SAL": 3.2,
+       "SELF": 2.7,
+       "diff_pp": 0.5,
+       "flag_SAL": null,
+       "flag_SELF": "u"
+      },
+      "CH": {
+       "SAL": 7.0,
+       "SELF": 5.0,
+       "diff_pp": 2.0,
+       "flag_SAL": null,
+       "flag_SELF": null
+      },
+      "UK": {
+       "SAL": 3.2,
+       "SELF": 3.2,
+       "diff_pp": 0.0,
+       "flag_SAL": null,
+       "flag_SELF": null
+      },
+      "TR": {
+       "SAL": 2.9,
+       "SELF": 2.5,
+       "diff_pp": 0.4,
+       "flag_SAL": null,
+       "flag_SELF": null
+      }
+     }
+    },
+    "2020": {
+     "n_paired": 19,
+     "n_SAL_gt_SELF": 7,
+     "share_SAL_gt_SELF": 36.84,
+     "median_SAL": 2.0,
+     "median_SELF": 2.4,
+     "median_diff_pp": -0.3,
+     "detail": {
+      "BE": {
+       "SAL": 2.5,
+       "SELF": 1.8,
+       "diff_pp": 0.7,
+       "flag_SAL": null,
+       "flag_SELF": null
+      },
+      "CZ": {
+       "SAL": 2.0,
+       "SELF": 2.4,
+       "diff_pp": -0.4,
+       "flag_SAL": null,
+       "flag_SELF": null
+      },
+      "EL": {
+       "SAL": 1.8,
+       "SELF": 3.3,
+       "diff_pp": -1.5,
+       "flag_SAL": null,
+       "flag_SELF": null
+      },
+      "ES": {
+       "SAL": 2.6,
+       "SELF": 2.0,
+       "diff_pp": 0.6,
+       "flag_SAL": null,
+       "flag_SELF": null
+      },
+      "FR": {
+       "SAL": 4.7,
+       "SELF": 3.7,
+       "diff_pp": 1.0,
+       "flag_SAL": null,
+       "flag_SELF": null
+      },
+      "IT": {
+       "SAL": 1.8,
+       "SELF": 1.0,
+       "diff_pp": 0.8,
+       "flag_SAL": null,
+       "flag_SELF": null
+      },
+      "CY": {
+       "SAL": 1.6,
+       "SELF": 2.5,
+       "diff_pp": -0.9,
+       "flag_SAL": null,
+       "flag_SELF": "u"
+      },
+      "LT": {
+       "SAL": 0.5,
+       "SELF": 0.8,
+       "diff_pp": -0.3,
+       "flag_SAL": null,
+       "flag_SELF": "u"
+      },
+      "LU": {
+       "SAL": 3.3,
+       "SELF": 3.6,
+       "diff_pp": -0.3,
+       "flag_SAL": null,
+       "flag_SELF": "u"
+      },
+      "NL": {
+       "SAL": 1.2,
+       "SELF": 1.0,
+       "diff_pp": 0.2,
+       "flag_SAL": null,
+       "flag_SELF": null
+      },
+      "AT": {
+       "SAL": 3.6,
+       "SELF": 3.2,
+       "diff_pp": 0.4,
+       "flag_SAL": null,
+       "flag_SELF": "u"
+      },
+      "PL": {
+       "SAL": 1.1,
+       "SELF": 1.4,
+       "diff_pp": -0.3,
+       "flag_SAL": null,
+       "flag_SELF": null
+      },
+      "PT": {
+       "SAL": 3.4,
+       "SELF": 1.6,
+       "diff_pp": 1.8,
+       "flag_SAL": null,
+       "flag_SELF": null
+      },
+      "RO": {
+       "SAL": 0.8,
+       "SELF": 1.8,
+       "diff_pp": -1.0,
+       "flag_SAL": null,
+       "flag_SELF": null
+      },
+      "SI": {
+       "SAL": 1.5,
+       "SELF": 2.2,
+       "diff_pp": -0.7,
+       "flag_SAL": null,
+       "flag_SELF": "u"
+      },
+      "SK": {
+       "SAL": 1.3,
+       "SELF": 3.1,
+       "diff_pp": -1.8,
+       "flag_SAL": null,
+       "flag_SELF": null
+      },
+      "FI": {
+       "SAL": 9.8,
+       "SELF": 11.5,
+       "diff_pp": -1.7,
+       "flag_SAL": null,
+       "flag_SELF": null
+      },
+      "NO": {
+       "SAL": 3.2,
+       "SELF": 4.1,
+       "diff_pp": -0.9,
+       "flag_SAL": null,
+       "flag_SELF": "u"
+      },
+      "CH": {
+       "SAL": 6.9,
+       "SELF": 6.9,
+       "diff_pp": 0.0,
+       "flag_SAL": null,
+       "flag_SELF": null
+      }
+     }
+    }
+   },
+   "flag_counts_EMP_T_Y15_64": {
+    "2007": {
+     "None": 35,
+     "d": 39,
+     "du": 4,
+     "u": 6
+    },
+    "2013": {
+     "None": 70,
+     "u": 14
+    },
+    "2020": {
+     "None": 70,
+     "u": 9
+    }
+   }
+  },
+  "hsw_ac11": {
+   "label": "Persons reporting an accident at work by atypical working time",
+   "updated": "2024-01-03T23:00:00+0100",
+   "dims": {
+    "freq": 1,
+    "sex": 3,
+    "frequenc": 4,
+    "age": 2,
+    "unit": 1,
+    "geo": 35,
+    "time": 3
+   },
+   "frequenc": [
+    "TOTAL",
+    "SMT",
+    "USU",
+    "NVR"
+   ],
+   "age": [
+    "Y15-64",
+    "Y15-74"
+   ],
+   "eu27": {
+    "2007": {
+     "TOTAL": {
+      "value": 3.2,
+      "flag": "d"
+     },
+     "USU": {
+      "value": 3.8,
+      "flag": "d"
+     },
+     "SMT": {
+      "value": 3.0,
+      "flag": "d"
+     },
+     "NVR": {
+      "value": 2.6,
+      "flag": "d"
+     }
+    },
+    "2013": {
+     "TOTAL": {
+      "value": 2.9,
+      "flag": null
+     },
+     "USU": {
+      "value": 3.7,
+      "flag": null
+     },
+     "SMT": {
+      "value": 2.8,
+      "flag": null
+     },
+     "NVR": {
+      "value": 2.4,
+      "flag": null
+     }
+    },
+    "2020": {
+     "TOTAL": {
+      "value": 2.3,
+      "flag": null
+     },
+     "USU": {
+      "value": 3.1,
+      "flag": null
+     },
+     "SMT": {
+      "value": 2.1,
+      "flag": null
+     },
+     "NVR": {
+      "value": 2.0,
+      "flag": null
+     }
+    }
+   },
+   "paired_USU_vs_NVR": {
+    "2007": {
+     "n_paired": 25,
+     "n_USU_gt_NVR": 25,
+     "share_USU_gt_NVR": 100.0,
+     "median_USU": 3.6,
+     "median_NVR": 2.1,
+     "median_diff_pp": 1.2,
+     "detail": {
+      "BE": {
+       "USU": 3.2,
+       "NVR": 2.1,
+       "diff_pp": 1.1,
+       "flag_USU": null,
+       "flag_NVR": "u"
+      },
+      "CZ": {
+       "USU": 3.3,
+       "NVR": 2.1,
+       "diff_pp": 1.2,
+       "flag_USU": "d",
+       "flag_NVR": "d"
+      },
+      "DK": {
+       "USU": 6.4,
+       "NVR": 4.4,
+       "diff_pp": 2.0,
+       "flag_USU": null,
+       "flag_NVR": null
+      },
+      "DE": {
+       "USU": 3.8,
+       "NVR": 1.8,
+       "diff_pp": 2.0,
+       "flag_USU": "du",
+       "flag_NVR": "du"
+      },
+      "EE": {
+       "USU": 3.6,
+       "NVR": 1.4,
+       "diff_pp": 2.2,
+       "flag_USU": "d",
+       "flag_NVR": "d"
+      },
+      "IE": {
+       "USU": 1.8,
+       "NVR": 0.9,
+       "diff_pp": 0.9,
+       "flag_USU": null,
+       "flag_NVR": null
+      },
+      "EL": {
+       "USU": 2.2,
+       "NVR": 1.4,
+       "diff_pp": 0.8,
+       "flag_USU": null,
+       "flag_NVR": null
+      },
+      "ES": {
+       "USU": 4.6,
+       "NVR": 3.7,
+       "diff_pp": 0.9,
+       "flag_USU": "d",
+       "flag_NVR": "d"
+      },
+      "FR": {
+       "USU": 6.0,
+       "NVR": 5.0,
+       "diff_pp": 1.0,
+       "flag_USU": "d",
+       "flag_NVR": "d"
+      },
+      "HR": {
+       "USU": 2.2,
+       "NVR": 2.1,
+       "diff_pp": 0.1,
+       "flag_USU": "u",
+       "flag_NVR": "u"
+      },
+      "IT": {
+       "USU": 3.3,
+       "NVR": 2.2,
+       "diff_pp": 1.1,
+       "flag_USU": null,
+       "flag_NVR": null
+      },
+      "CY": {
+       "USU": 3.2,
+       "NVR": 2.3,
+       "diff_pp": 0.9,
+       "flag_USU": null,
+       "flag_NVR": null
+      },
+      "LU": {
+       "USU": 5.5,
+       "NVR": 2.8,
+       "diff_pp": 2.7,
+       "flag_USU": "d",
+       "flag_NVR": "d"
+      },
+      "HU": {
+       "USU": 1.2,
+       "NVR": 0.7,
+       "diff_pp": 0.5,
+       "flag_USU": "d",
+       "flag_NVR": "d"
+      },
+      "MT": {
+       "USU": 4.0,
+       "NVR": 2.7,
+       "diff_pp": 1.3,
+       "flag_USU": "du",
+       "flag_NVR": "du"
+      },
+      "NL": {
+       "USU": 3.2,
+       "NVR": 2.0,
+       "diff_pp": 1.2,
+       "flag_USU": "d",
+       "flag_NVR": "d"
+      },
+      "AT": {
+       "USU": 5.8,
+       "NVR": 4.7,
+       "diff_pp": 1.1,
+       "flag_USU": null,
+       "flag_NVR": null
+      },
+      "PL": {
+       "USU": 1.5,
+       "NVR": 0.7,
+       "diff_pp": 0.8,
+       "flag_USU": "d",
+       "flag_NVR": "d"
+      },
+      "RO": {
+       "USU": 3.2,
+       "NVR": 1.1,
+       "diff_pp": 2.1,
+       "flag_USU": "d",
+       "flag_NVR": "d"
+      },
+      "SI": {
+       "USU": 4.4,
+       "NVR": 2.8,
+       "diff_pp": 1.6,
+       "flag_USU": "d",
+       "flag_NVR": "du"
+      },
+      "SK": {
+       "USU": 2.1,
+       "NVR": 0.9,
+       "diff_pp": 1.2,
+       "flag_USU": "d",
+       "flag_NVR": "d"
+      },
+      "FI": {
+       "USU": 8.8,
+       "NVR": 5.4,
+       "diff_pp": 3.4,
+       "flag_USU": null,
+       "flag_NVR": null
+      },
+      "SE": {
+       "USU": 7.7,
+       "NVR": 3.9,
+       "diff_pp": 3.8,
+       "flag_USU": "d",
+       "flag_NVR": "d"
+      },
+      "IS": {
+       "USU": 8.0,
+       "NVR": 2.6,
+       "diff_pp": 5.4,
+       "flag_USU": null,
+       "flag_NVR": null
+      },
+      "NO": {
+       "USU": 4.6,
+       "NVR": 2.0,
+       "diff_pp": 2.6,
+       "flag_USU": null,
+       "flag_NVR": null
+      }
+     }
+    },
+    "2013": {
+     "n_paired": 25,
+     "n_USU_gt_NVR": 24,
+     "share_USU_gt_NVR": 96.0,
+     "median_USU": 3.0,
+     "median_NVR": 1.8,
+     "median_diff_pp": 1.3,
+     "detail": {
+      "BE": {
+       "USU": 3.0,
+       "NVR": 2.4,
+       "diff_pp": 0.6,
+       "flag_USU": null,
+       "flag_NVR": null
+      },
+      "CZ": {
+       "USU": 2.7,
+       "NVR": 1.2,
+       "diff_pp": 1.5,
+       "flag_USU": null,
+       "flag_NVR": null
+      },
+      "DK": {
+       "USU": 4.5,
+       "NVR": 3.8,
+       "diff_pp": 0.7,
+       "flag_USU": null,
+       "flag_NVR": null
+      },
+      "EE": {
+       "USU": 2.0,
+       "NVR": 1.1,
+       "diff_pp": 0.9,
+       "flag_USU": "u",
+       "flag_NVR": "u"
+      },
+      "IE": {
+       "USU": 2.3,
+       "NVR": 1.0,
+       "diff_pp": 1.3,
+       "flag_USU": null,
+       "flag_NVR": null
+      },
+      "EL": {
+       "USU": 2.5,
+       "NVR": 1.1,
+       "diff_pp": 1.4,
+       "flag_USU": null,
+       "flag_NVR": null
+      },
+      "ES": {
+       "USU": 3.0,
+       "NVR": 2.0,
+       "diff_pp": 1.0,
+       "flag_USU": null,
+       "flag_NVR": null
+      },
+      "FR": {
+       "USU": 6.9,
+       "NVR": 4.3,
+       "diff_pp": 2.6,
+       "flag_USU": null,
+       "flag_NVR": null
+      },
+      "HR": {
+       "USU": 1.9,
+       "NVR": 1.3,
+       "diff_pp": 0.6,
+       "flag_USU": "u",
+       "flag_NVR": "u"
+      },
+      "IT": {
+       "USU": 2.7,
+       "NVR": 1.8,
+       "diff_pp": 0.9,
+       "flag_USU": null,
+       "flag_NVR": null
+      },
+      "CY": {
+       "USU": 1.1,
+       "NVR": 1.4,
+       "diff_pp": -0.3,
+       "flag_USU": "u",
+       "flag_NVR": null
+      },
+      "LT": {
+       "USU": 1.4,
+       "NVR": 1.0,
+       "diff_pp": 0.4,
+       "flag_USU": "u",
+       "flag_NVR": "u"
+      },
+      "LU": {
+       "USU": 4.8,
+       "NVR": 3.1,
+       "diff_pp": 1.7,
+       "flag_USU": null,
+       "flag_NVR": null
+      },
+      "HU": {
+       "USU": 1.2,
+       "NVR": 0.6,
+       "diff_pp": 0.6,
+       "flag_USU": null,
+       "flag_NVR": null
+      },
+      "AT": {
+       "USU": 4.8,
+       "NVR": 3.5,
+       "diff_pp": 1.3,
+       "flag_USU": null,
+       "flag_NVR": null
+      },
+      "PL": {
+       "USU": 1.1,
+       "NVR": 0.7,
+       "diff_pp": 0.4,
+       "flag_USU": null,
+       "flag_NVR": null
+      },
+      "PT": {
+       "USU": 5.0,
+       "NVR": 3.7,
+       "diff_pp": 1.3,
+       "flag_USU": null,
+       "flag_NVR": null
+      },
+      "RO": {
+       "USU": 1.8,
+       "NVR": 0.7,
+       "diff_pp": 1.1,
+       "flag_USU": null,
+       "flag_NVR": null
+      },
+      "SI": {
+       "USU": 3.2,
+       "NVR": 1.4,
+       "diff_pp": 1.8,
+       "flag_USU": null,
+       "flag_NVR": "u"
+      },
+      "SK": {
+       "USU": 3.4,
+       "NVR": 1.7,
+       "diff_pp": 1.7,
+       "flag_USU": null,
+       "flag_NVR": null
+      },
+      "FI": {
+       "USU": 12.3,
+       "NVR": 6.7,
+       "diff_pp": 5.6,
+       "flag_USU": null,
+       "flag_NVR": null
+      },
+      "SE": {
+       "USU": 7.5,
+       "NVR": 4.2,
+       "diff_pp": 3.3,
+       "flag_USU": null,
+       "flag_NVR": null
+      },
+      "NO": {
+       "USU": 4.7,
+       "NVR": 2.1,
+       "diff_pp": 2.6,
+       "flag_USU": null,
+       "flag_NVR": null
+      },
+      "CH": {
+       "USU": 8.0,
+       "NVR": 6.0,
+       "diff_pp": 2.0,
+       "flag_USU": null,
+       "flag_NVR": null
+      },
+      "UK": {
+       "USU": 4.8,
+       "NVR": 2.2,
+       "diff_pp": 2.6,
+       "flag_USU": null,
+       "flag_NVR": null
+      }
+     }
+    },
+    "2020": {
+     "n_paired": 26,
+     "n_USU_gt_NVR": 25,
+     "share_USU_gt_NVR": 96.15,
+     "median_USU": 2.7,
+     "median_NVR": 1.75,
+     "median_diff_pp": 1.15,
+     "detail": {
+      "BE": {
+       "USU": 2.8,
+       "NVR": 2.0,
+       "diff_pp": 0.8,
+       "flag_USU": null,
+       "flag_NVR": null
+      },
+      "CZ": {
+       "USU": 2.7,
+       "NVR": 1.4,
+       "diff_pp": 1.3,
+       "flag_USU": null,
+       "flag_NVR": null
+      },
+      "DK": {
+       "USU": 3.2,
+       "NVR": 2.2,
+       "diff_pp": 1.0,
+       "flag_USU": null,
+       "flag_NVR": null
+      },
+      "DE": {
+       "USU": 2.7,
+       "NVR": 1.7,
+       "diff_pp": 1.0,
+       "flag_USU": null,
+       "flag_NVR": null
+      },
+      "EE": {
+       "USU": 1.6,
+       "NVR": 1.3,
+       "diff_pp": 0.3,
+       "flag_USU": "u",
+       "flag_NVR": "u"
+      },
+      "IE": {
+       "USU": 2.2,
+       "NVR": 0.9,
+       "diff_pp": 1.3,
+       "flag_USU": null,
+       "flag_NVR": null
+      },
+      "EL": {
+       "USU": 2.4,
+       "NVR": 1.7,
+       "diff_pp": 0.7,
+       "flag_USU": null,
+       "flag_NVR": null
+      },
+      "ES": {
+       "USU": 3.3,
+       "NVR": 1.9,
+       "diff_pp": 1.4,
+       "flag_USU": null,
+       "flag_NVR": null
+      },
+      "FR": {
+       "USU": 5.7,
+       "NVR": 4.1,
+       "diff_pp": 1.6,
+       "flag_USU": null,
+       "flag_NVR": null
+      },
+      "IT": {
+       "USU": 1.8,
+       "NVR": 1.2,
+       "diff_pp": 0.6,
+       "flag_USU": null,
+       "flag_NVR": null
+      },
+      "CY": {
+       "USU": 1.5,
+       "NVR": 1.8,
+       "diff_pp": -0.3,
+       "flag_USU": null,
+       "flag_NVR": null
+      },
+      "LV": {
+       "USU": 1.3,
+       "NVR": 0.7,
+       "diff_pp": 0.6,
+       "flag_USU": null,
+       "flag_NVR": null
+      },
+      "LU": {
+       "USU": 5.3,
+       "NVR": 2.3,
+       "diff_pp": 3.0,
+       "flag_USU": null,
+       "flag_NVR": null
+      },
+      "HU": {
+       "USU": 1.1,
+       "NVR": 0.6,
+       "diff_pp": 0.5,
+       "flag_USU": null,
+       "flag_NVR": null
+      },
+      "NL": {
+       "USU": 1.5,
+       "NVR": 0.8,
+       "diff_pp": 0.7,
+       "flag_USU": null,
+       "flag_NVR": null
+      },
+      "AT": {
+       "USU": 4.5,
+       "NVR": 2.8,
+       "diff_pp": 1.7,
+       "flag_USU": null,
+       "flag_NVR": null
+      },
+      "PL": {
+       "USU": 1.8,
+       "NVR": 0.8,
+       "diff_pp": 1.0,
+       "flag_USU": null,
+       "flag_NVR": null
+      },
+      "PT": {
+       "USU": 4.3,
+       "NVR": 2.8,
+       "diff_pp": 1.5,
+       "flag_USU": null,
+       "flag_NVR": null
+      },
+      "RO": {
+       "USU": 1.1,
+       "NVR": 0.5,
+       "diff_pp": 0.6,
+       "flag_USU": null,
+       "flag_NVR": null
+      },
+      "SI": {
+       "USU": 2.4,
+       "NVR": 0.7,
+       "diff_pp": 1.7,
+       "flag_USU": "u",
+       "flag_NVR": "u"
+      },
+      "SK": {
+       "USU": 1.7,
+       "NVR": 1.0,
+       "diff_pp": 0.7,
+       "flag_USU": null,
+       "flag_NVR": null
+      },
+      "FI": {
+       "USU": 14.2,
+       "NVR": 7.7,
+       "diff_pp": 6.5,
+       "flag_USU": null,
+       "flag_NVR": null
+      },
+      "SE": {
+       "USU": 7.3,
+       "NVR": 3.8,
+       "diff_pp": 3.5,
+       "flag_USU": null,
+       "flag_NVR": null
+      },
+      "IS": {
+       "USU": 5.1,
+       "NVR": 2.4,
+       "diff_pp": 2.7,
+       "flag_USU": null,
+       "flag_NVR": null
+      },
+      "NO": {
+       "USU": 5.2,
+       "NVR": 2.2,
+       "diff_pp": 3.0,
+       "flag_USU": null,
+       "flag_NVR": null
+      },
+      "CH": {
+       "USU": 9.0,
+       "NVR": 6.7,
+       "diff_pp": 2.3,
+       "flag_USU": null,
+       "flag_NVR": null
+      }
+     }
+    }
+   },
+   "flag_counts_USU_NVR_T_Y15_64": {
+    "2007": {
+     "None": 29,
+     "u": 6,
+     "d": 35,
+     "du": 7
+    },
+    "2013": {
+     "None": 63,
+     "u": 13
+    },
+    "2020": {
+     "None": 67,
+     "u": 13
+    }
+   }
+  }
+ },
+ "summary": {
+  "radar_check": {
+   "ac1_countries_total": {
+    "2007": 30,
+    "2013": 29,
+    "2020": 30
+   },
+   "eu27_2007": {
+    "TOTAL": 3.2,
+    "ED0-2": 4.4,
+    "ED3_4": 3.2,
+    "ED5-8": 1.9
+   },
+   "eu27_2013": {
+    "TOTAL": 2.8,
+    "ED0-2": 3.7,
+    "ED3_4": 2.9,
+    "ED5-8": 1.8
+   },
+   "eu27_2020": {
+    "TOTAL": 2.3,
+    "ED0-2": 3.0,
+    "ED3_4": 2.7,
+    "ED5-8": 1.5
+   },
+   "ac8_eu27_2020": {
+    "EMP": 2.3,
+    "SAL": 2.4,
+    "SELF": 1.9,
+    "CFAM": null
+   },
+   "ac11_eu27_2020": {
+    "TOTAL": 2.3,
+    "USU": 3.1,
+    "SMT": 2.1,
+    "NVR": 2.0
+   }
+  }
+ }
+}

@@ -1,0 +1,722 @@
+{
+ "manuscript": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-LFS教育梯度\\Manuscript_zh_v2_中国安全科学学报.md",
+ "manuscript_sha256": "f4ce277b0679bba20b25ba6607132e405f84c154edad2a721d7cac9a596b0419",
+ "results_stage2_sha256": "5a34a64766d6fced9b14899939b5b27571177137983a329f0e32bebd6adb1c34",
+ "generated": "2026-12-26",
+ "total": 117,
+ "pass": 117,
+ "fail": 0,
+ "observations": {
+  "chinese_abstract_chars": 461,
+  "chinese_abstract_cjk": 260,
+  "english_abstract_words": 289,
+  "references": 17,
+  "self_citations": 3,
+  "tables": 5,
+  "figures": 3
+ },
+ "checks": [
+  {
+   "id": "A1",
+   "claim": "三张表更新日期均为2024-01-03",
+   "expected": "['2024-01-03']",
+   "status": "PASS"
+  },
+  {
+   "id": "A2",
+   "claim": "指标单位为PC_EMP_PREEMP_M12",
+   "expected": "['PC_EMP_PREEMP_M12']",
+   "status": "PASS"
+  },
+  {
+   "id": "A3",
+   "claim": "地理维度32国与3聚合单元 EU27_2020/EU28/EA19",
+   "expected": "[32, 3]",
+   "status": "PASS"
+  },
+  {
+   "id": "A4",
+   "claim": "频率为年度 freq=A",
+   "expected": "[['A'], ['A'], ['A']]",
+   "status": "PASS"
+  },
+  {
+   "id": "A5",
+   "claim": "各表维度与分组齐全（sex3/age7/isced11四组；wstatus四组；frequenc四组×age两组）",
+   "expected": "dims",
+   "status": "PASS"
+  },
+  {
+   "id": "A6",
+   "claim": "bootstrap 10 000次，随机种子20261226",
+   "expected": "[10000, 20261226]",
+   "status": "PASS"
+  },
+  {
+   "id": "A7",
+   "claim": "三轮年份 2007/2013/2020",
+   "expected": "['2007', '2013', '2020']",
+   "status": "PASS"
+  },
+  {
+   "id": "B1",
+   "claim": "TOTAL覆盖30/29/30，缺2007瑞士与土耳其、2013德国荷兰与冰岛、2020英国与土耳其",
+   "expected": "[30, 29, 30, ['CH', 'TR'], ['DE', 'IS', 'NL'], ['TR', 'UK']]",
+   "status": "PASS"
+  },
+  {
+   "id": "B2",
+   "claim": "教育配对国数 23/21/21",
+   "expected": "[23, 21, 21]",
+   "status": "PASS"
+  },
+  {
+   "id": "B3",
+   "claim": "2020年缺任一教育分组11国名单",
+   "expected": "[['BG', 'EE', 'HR', 'LT', 'LV', 'MT', 'RO', 'SI', 'SK', 'TR', 'UK'], '保加利亚、爱沙尼亚、克罗地亚、拉脱维亚、立陶宛、马耳他、罗马尼亚、斯洛文尼亚、斯洛伐克、英国、土耳其']",
+   "status": "PASS"
+  },
+  {
+   "id": "B4",
+   "claim": "仅ED5-8：爱沙尼亚/拉脱维亚/斯洛文尼亚；仅ED0-2：马耳他/罗马尼亚",
+   "expected": "[['EE', 'LV', 'SI'], ['MT', 'RO']]",
+   "status": "PASS"
+  },
+  {
+   "id": "B5",
+   "claim": "SAL与SELF配对国 24/24/19",
+   "expected": "[24, 24, 19]",
+   "status": "PASS"
+  },
+  {
+   "id": "B6",
+   "claim": "USU与NVR配对国 25/25/26",
+   "expected": "[25, 25, 26]",
+   "status": "PASS"
+  },
+  {
+   "id": "B7",
+   "claim": "教育配对旗标：2007 d/du 12国、u/bu 8国；2013 u 5国无d无b；2020全部b/bu且3国带u",
+   "expected": "[12, 8, 5, 0, 0, 21, 3]",
+   "status": "PASS"
+  },
+  {
+   "id": "B8",
+   "claim": "2020年全部教育配对单元带b或bu且仅HU/IE/PL带u",
+   "expected": "[[], ['HU', 'IE', 'PL']]",
+   "status": "PASS"
+  },
+  {
+   "id": "B9",
+   "claim": "ESAW 2013覆盖31国可配28国、2020覆盖30国可配30国、2020年29/30带b",
+   "expected": "[31, 28, 30, 30, 29]",
+   "status": "PASS"
+  },
+  {
+   "id": "B10",
+   "claim": "EU27教育旗标：2007 TOTAL与三教育组均d；2020三教育组b且TOTAL无旗标",
+   "expected": "{'2007': {'TOTAL': 'd', 'ED0-2': 'd', 'ED3_4': 'd', 'ED5-8': 'd'}, '2020': {'TOTAL': '', 'ED0-2': 'b', 'ED3_4': 'b', 'ED5-8': 'b'}}",
+   "status": "PASS"
+  },
+  {
+   "id": "T1N",
+   "claim": "表1行数3",
+   "expected": "3",
+   "status": "PASS"
+  },
+  {
+   "id": "T1-2007",
+   "claim": "表1 2007 行逐格",
+   "expected": "['2007', '23', '23（100.0）', '0.8569—1.0000', '4.4', '1.4', '2.6（1.9—3.8）', '2.556（1.942—3.833）', '2.3—3.5', '19/23']",
+   "status": "PASS"
+  },
+  {
+   "id": "T1-2013",
+   "claim": "表1 2013 行逐格",
+   "expected": "['2013', '21', '21（100.0）', '0.8454—1.0000', '3.3', '1.6', '2.0（1.4—2.6）', '2.029（1.737—2.846）', '1.5—2.4', '15/21']",
+   "status": "PASS"
+  },
+  {
+   "id": "T1-2020",
+   "claim": "表1 2020 行逐格",
+   "expected": "['2020', '21', '21（100.0）', '0.8454—1.0000', '3.6', '1.4', '2.1（1.1—2.5）', '2.449（1.913—2.750）', '1.1—2.4', '17/21']",
+   "status": "PASS"
+  },
+  {
+   "id": "C1",
+   "claim": "2020 21/21 100% Wilson 0.8454至1.0000",
+   "expected": "[21, [0.8454, 1.0]]",
+   "status": "PASS"
+  },
+  {
+   "id": "C2",
+   "claim": "2020 中位3.6/1.4、差2.1（IQR 1.1至2.5，boot 1.1至2.4）、比2.449（IQR 1.913至2.750，boot 1.9167至2.5714）",
+   "expected": "[3.6, 1.4, 2.1, 2.449]",
+   "status": "PASS"
+  },
+  {
+   "id": "C3",
+   "claim": "2020 极值国 HU 0.7（1.1对0.4，比2.75）、CH 7.1（12.0对4.9）与 LU/IS/EL/FR 前5",
+   "expected": "[[{'ED0-2': 1.1, 'ED5-8': 0.4, 'diff_pp': 0.7, 'ratio': 2.75, 'flag_low': 'b', 'flag_high': 'bu'}, {'ED0-2': 12.0, 'ED5-8': 4.9, 'diff_pp': 7.1, 'ratio': 2.449, 'flag_low': 'b', 'flag_high': 'b'}, {'ED0-2': 6.5, 'ED5-8': 1.6, 'diff_pp': 4.9, 'ratio': 4.0625, 'flag_low': 'b', 'flag_high': 'b'}, {'ED0-2': 5.3, 'ED5-8': 1.3, 'diff_pp': 4.0, 'ratio': 4.0769, 'flag_low': 'b', 'flag_high': 'b'}, {'ED0-2': 4.2, 'ED5-8': 0.9, 'diff_pp': 3.3, 'ratio': 4.6667, 'flag_low': 'b', 'flag_high': 'b'}, {'ED0-2': 5.6, 'ED5-8': 2.8, 'diff_pp': 2.8, 'ratio': 2.0, 'flag_low': 'b', 'flag_high': 'b'}]]",
+   "status": "PASS"
+  },
+  {
+   "id": "C4",
+   "claim": "2020 ED3_4次序 17/21（80.95%），未满足 FI/FR/NO/SE",
+   "expected": "[17, ['芬兰', '法国', '挪威', '瑞典']]",
+   "status": "PASS"
+  },
+  {
+   "id": "C5",
+   "claim": "2007 23/23、Wilson 0.8569至1.0000、4.4/1.4、2.6（1.9至3.8，boot 2.3至3.5）、2.556（1.942至3.833）、ED3_4 19/23",
+   "expected": "[23, [0.8569, 1.0], 2.6, 2.5556]",
+   "status": "PASS"
+  },
+  {
+   "id": "C6",
+   "claim": "2013 21/21、Wilson 0.8454至1.0000、2.0（1.4至2.6，boot 1.5至2.4）、2.029（1.737至2.846）、ED3_4 15/21",
+   "expected": "[21, 2.0, 2.0294, 15]",
+   "status": "PASS"
+  },
+  {
+   "id": "C7",
+   "claim": "EU27合计：差2.5/1.9/1.5，ED0-2 4.4/3.7/3.0，ED5-8 1.9/1.8/1.5，比2.316/2.056/2.000",
+   "expected": "{'2007': [2.5, 4.4, 1.9, 2.316], '2013': [1.9, 3.7, 1.8, 2.056], '2020': [1.5, 3.0, 1.5, 2.0]}",
+   "status": "PASS"
+  },
+  {
+   "id": "C8",
+   "claim": "国家配对2020中位差2.1高于合计1.5，国家间差0.7到7.1",
+   "expected": "[2.1, 1.5, 0.7, 7.1]",
+   "status": "PASS"
+  },
+  {
+   "id": "C9",
+   "claim": "无旗标敏感性2007（n=11）：11/11、Wilson 0.7412至1.0000、2.6（2.25至3.8，boot 2.0至3.9）、2.212（1.8333至3.1667）",
+   "expected": "[11, [0.7412, 1.0], [1.8333, 3.1667]]",
+   "status": "PASS"
+  },
+  {
+   "id": "C10",
+   "claim": "无旗标敏感性2013（n=16）：16/16、Wilson 0.8064至1.0000、2.25（1.725至3.55，boot 1.8至3.5）、2.015",
+   "expected": "[16, [0.8064, 1.0], 2.0147]",
+   "status": "PASS"
+  },
+  {
+   "id": "C11",
+   "claim": "2020无干净子集",
+   "expected": "0",
+   "status": "PASS"
+  },
+  {
+   "id": "T2N",
+   "claim": "表2行数5",
+   "expected": "5",
+   "status": "PASS"
+  },
+  {
+   "id": "T2-1",
+   "claim": "表2第1行逐格",
+   "expected": "['2007至2013', '17', '2.6', '2.0', '−0.6（−0.8至0.1）', '−0.8至0.1', '11/6/0', '64.71%（0.4130—0.8269）', '0.3323']",
+   "status": "PASS"
+  },
+  {
+   "id": "T2-2",
+   "claim": "表2第2行逐格",
+   "expected": "['2013至2020', '17', '2.2', '2.1', '−0.2（−0.7至0.4）', '−0.7至0.4', '10/7/0', '58.82%（0.3601—0.7839）', '0.6291']",
+   "status": "PASS"
+  },
+  {
+   "id": "T2-3",
+   "claim": "表2第3行逐格",
+   "expected": "['2007至2020', '19', '2.6', '2.1', '−0.5（−1.5至−0.1）', '−1.4至−0.1', '15/2/2', '78.95%（0.5667—0.9149）', '0.00235']",
+   "status": "PASS"
+  },
+  {
+   "id": "T2-4",
+   "claim": "表2第4行逐格",
+   "expected": "['2007无旗标至2020', '10', '2.65', '2.1', '−1.05', '—', '8/1/1', '80.00%（0.4902—0.9433）', '0.0391']",
+   "status": "PASS"
+  },
+  {
+   "id": "T2-5",
+   "claim": "表2第5行逐格",
+   "expected": "['2007无旗标至2013', '10', '2.6', '2.0', '−0.4', '—', '7/3/0', '70.00%（0.3968—0.8922）', '—']",
+   "status": "PASS"
+  },
+  {
+   "id": "D1",
+   "claim": "2007至2013：17国、−0.6（IQR −0.8至0.1，boot −0.8至0.1）、11收窄6扩大、p=0.3323",
+   "expected": "[17, 0.3323059082]",
+   "status": "PASS"
+  },
+  {
+   "id": "D2",
+   "claim": "2013至2020：17国、−0.2（IQR −0.7至0.4）、10收窄7扩大、p=0.6291",
+   "expected": "[17, 0.6290588379]",
+   "status": "PASS"
+  },
+  {
+   "id": "D3",
+   "claim": "2007至2020：19国、−0.5（IQR −1.5至−0.1，boot −1.4至−0.1）、15/2/2、78.95%（Wilson 0.5667至0.9149）、p=0.00235",
+   "expected": "[19, 15, 2, 2]",
+   "status": "PASS"
+  },
+  {
+   "id": "D4",
+   "claim": "2007无旗标至2020：10国、−1.05、8/1/1、p=0.0391；至2013：10国、−0.4、7/3",
+   "expected": "[2.6500000000000004, 2.1, 2.6, 2.0]",
+   "status": "PASS"
+  },
+  {
+   "id": "D5",
+   "claim": "相邻两波符号检验p均大于0.3",
+   "expected": "[0.3323059082, 0.6290588379]",
+   "status": "PASS"
+  },
+  {
+   "id": "E1",
+   "claim": "EU27性别：M差3.5/2.5/1.9（5.5/4.4/3.5对2.0/1.9/1.6），F差1.0/1.0/0.8（2.8/2.7/2.2对1.8/1.7/1.4）",
+   "expected": "[[3.5, 1.0], [2.5, 1.0], [1.9, 0.8]]",
+   "status": "PASS"
+  },
+  {
+   "id": "E2",
+   "claim": "男减女：中位2.5/2.8/2.25，boot 1.4至4.7、1.7至3.6、1.2至4.45；14/15、15/15、12/12，p=0.000977、6.10e-05、0.000488",
+   "expected": "[2.5, 2.8, 2.25]",
+   "status": "PASS"
+  },
+  {
+   "id": "E3",
+   "claim": "2020女性12国中9国（75%），男性17国17/17，男中位2.7，女1.1",
+   "expected": "[12, 9, 17, 2.7, 1.1]",
+   "status": "PASS"
+  },
+  {
+   "id": "E4",
+   "claim": "年龄：15—34配对15/14/14、中位2.8/2.4/2.0、2020年13/14；15—74 2007/2013无值、2020年22/22中位2.0",
+   "expected": "[15, 14, 14]",
+   "status": "PASS"
+  },
+  {
+   "id": "T3N",
+   "claim": "表3行数13",
+   "expected": "13",
+   "status": "PASS"
+  },
+  {
+   "id": "T3-1",
+   "claim": "表3第1行逐格",
+   "expected": "['男性', '2007', '19', '19/19（100%）', '3.5（2.55—5.1）', '2.7—5.0', '中位比2.857']",
+   "status": "PASS"
+  },
+  {
+   "id": "T3-2",
+   "claim": "表3第2行逐格",
+   "expected": "['男性', '2013', '19', '19/19（100%）', '3.4（2.4—4.05）', '2.4—3.8', '中位比2.917']",
+   "status": "PASS"
+  },
+  {
+   "id": "T3-3",
+   "claim": "表3第3行逐格",
+   "expected": "['男性', '2020', '17', '17/17（100%）', '2.7（2.0—4.0）', '2.0—4.0', '中位比2.556']",
+   "status": "PASS"
+  },
+  {
+   "id": "T3-4",
+   "claim": "表3第4行逐格",
+   "expected": "['女性', '2007', '15', '14/15（93.3%）', '1.1（0.5—1.5）', '0.8—1.4', '中位比1.727']",
+   "status": "PASS"
+  },
+  {
+   "id": "T3-5",
+   "claim": "表3第5行逐格",
+   "expected": "['女性', '2013', '15', '15/15（100%）', '0.9（0.6—1.75）', '0.6—1.9', '中位比1.429']",
+   "status": "PASS"
+  },
+  {
+   "id": "T3-6",
+   "claim": "表3第6行逐格",
+   "expected": "['女性', '2020', '12', '9/12（75.0%）', '1.1（0.025—1.75）', '−0.05—1.8', '中位比1.624']",
+   "status": "PASS"
+  },
+  {
+   "id": "T3-7",
+   "claim": "表3第7行逐格",
+   "expected": "['男性差减女性差', '2007', '15', '14/15（93.3%）', '2.5（1.55—4.45）', '1.4—4.7', '符号检验p=0.000977']",
+   "status": "PASS"
+  },
+  {
+   "id": "T3-8",
+   "claim": "表3第8行逐格",
+   "expected": "['男性差减女性差', '2013', '15', '15/15（100%）', '2.8（1.8—3.6）', '1.7—3.6', '符号检验p=6.10e-05']",
+   "status": "PASS"
+  },
+  {
+   "id": "T3-9",
+   "claim": "表3第9行逐格",
+   "expected": "['男性差减女性差', '2020', '12', '12/12（100%）', '2.25（1.25—3.525）', '1.2—4.45', '符号检验p=0.000488']",
+   "status": "PASS"
+  },
+  {
+   "id": "T3-10",
+   "claim": "表3第10行逐格",
+   "expected": "['15—34岁', '2007', '15', '15/15（100%）', '2.8', '—', '中位比2.333']",
+   "status": "PASS"
+  },
+  {
+   "id": "T3-11",
+   "claim": "表3第11行逐格",
+   "expected": "['15—34岁', '2013', '14', '14/14（100%）', '2.4', '—', '中位比2.528']",
+   "status": "PASS"
+  },
+  {
+   "id": "T3-12",
+   "claim": "表3第12行逐格",
+   "expected": "['15—34岁', '2020', '14', '13/14（92.9%）', '2.0', '—', '中位比2.388']",
+   "status": "PASS"
+  },
+  {
+   "id": "T3-13",
+   "claim": "表3第13行逐格",
+   "expected": "['15—74岁', '2020', '22', '22/22（100%）', '2.0', '—', '2007与2013无可配对值']",
+   "status": "PASS"
+  },
+  {
+   "id": "F1",
+   "claim": "EU27 SAL 3.4/3.2/2.4 高于 SELF 2.6/2.5/1.9（三年）",
+   "expected": "[[3.4, 2.6], [3.2, 2.5], [2.4, 1.9]]",
+   "status": "PASS"
+  },
+  {
+   "id": "F2",
+   "claim": "SAL对SELF：10/24（41.67%，−0.2，p=0.6776）、13/24（54.17%，0.15，p=0.5235）、7/19（36.84%，−0.3，IQR −0.9至0.5，boot −0.9至0.4，p=0.4807）",
+   "expected": "[[10, 24, -0.2, 0.6776394844], [13, 24, 0.15, 0.5234670639], [7, 19, -0.3, 0.480682373]]",
+   "status": "PASS"
+  },
+  {
+   "id": "F3",
+   "claim": "SAL对SELF无旗标中位差 −0.05、−0.05、0.0",
+   "expected": "[-0.05, -0.05, 0.0]",
+   "status": "PASS"
+  },
+  {
+   "id": "F4",
+   "claim": "SAL对EMP：2007 30国中13国（p=0.2632），2013 18国（0.1，p=0.00149），2020 9国（0.0，p=1.0）",
+   "expected": "[[30, 13, 0.0, 0.2631759644], [30, 18, 0.1, 0.0014896393], [30, 9, 0.0, 1.0]]",
+   "status": "PASS"
+  },
+  {
+   "id": "F5",
+   "claim": "EU27 USU 3.8/3.7/3.1、SMT 3.0/2.8/2.1、NVR 2.6/2.4/2.0",
+   "expected": "[[3.8, 3.0, 2.6], [3.7, 2.8, 2.4], [3.1, 2.1, 2.0]]",
+   "status": "PASS"
+  },
+  {
+   "id": "F6",
+   "claim": "USU对NVR：25/25（100%，1.2，boot 1.0至2.0，p=5.96e-08）、24/25（96.00%，1.3，boot 0.9至1.7，p=1.55e-06）、25/26（96.15%，1.15，IQR 0.7至1.7，boot 0.7至1.65，p=8.05e-07），中位比1.600/1.605/1.785",
+   "expected": "[[25, 25, 1.2, 1.6, 5.96e-08], [24, 25, 1.3, 1.6047, 1.5497e-06], [25, 26, 1.15, 1.7851, 8.047e-07]]",
+   "status": "PASS"
+  },
+  {
+   "id": "F7",
+   "claim": "USU对NVR无旗标中位差 1.1、1.35、1.15",
+   "expected": "[1.1, 1.35, 1.15]",
+   "status": "PASS"
+  },
+  {
+   "id": "F8",
+   "claim": "两两：2020 USU>SMT 17/24（70.83%，0.9，p=0.0347），SMT>NVR 17/23（73.91%，0.5，p=0.0169），单调 11/23（47.83%）；2007 12/23（52.17%）、2013 16/23（69.57%）",
+   "expected": "[[17, 24], [17, 23]]",
+   "status": "PASS"
+  },
+  {
+   "id": "F9",
+   "claim": "USU>NVR三年方向一致率均≥96%",
+   "expected": "[100.0, 96.0, 96.1538]",
+   "status": "PASS"
+  },
+  {
+   "id": "T4N",
+   "claim": "表4行数6",
+   "expected": "6",
+   "status": "PASS"
+  },
+  {
+   "id": "T4-1",
+   "claim": "表4第1行逐格",
+   "expected": "['SAL对SELF', '2007', '24', '10（41.67）', '−0.2（−1.1至0.525）', '0.912', '−1.0至0.3', '0.6776', '−0.05']",
+   "status": "PASS"
+  },
+  {
+   "id": "T4-2",
+   "claim": "表4第2行逐格",
+   "expected": "['SAL对SELF', '2013', '24', '13（54.17）', '0.15（−0.225至0.75）', '1.115', '−0.2至0.7', '0.5235', '−0.05']",
+   "status": "PASS"
+  },
+  {
+   "id": "T4-3",
+   "claim": "表4第3行逐格",
+   "expected": "['SAL对SELF', '2020', '19', '7（36.84）', '−0.3（−0.9至0.5）', '0.852', '−0.9至0.4', '0.4807', '0.0']",
+   "status": "PASS"
+  },
+  {
+   "id": "T4-4",
+   "claim": "表4第4行逐格",
+   "expected": "['USU对NVR', '2007', '25', '25（100.0）', '1.2（0.9至2.1）', '1.600', '1.0至2.0', '5.96e-08', '1.1']",
+   "status": "PASS"
+  },
+  {
+   "id": "T4-5",
+   "claim": "表4第5行逐格",
+   "expected": "['USU对NVR', '2013', '25', '24（96.00）', '1.3（0.7至1.8）', '1.605', '0.9至1.7', '1.55e-06', '1.35']",
+   "status": "PASS"
+  },
+  {
+   "id": "T4-6",
+   "claim": "表4第6行逐格",
+   "expected": "['USU对NVR', '2020', '26', '25（96.15）', '1.15（0.7至1.7）', '1.785', '0.7至1.65', '8.05e-07', '1.15']",
+   "status": "PASS"
+  },
+  {
+   "id": "G1",
+   "claim": "2013年ESAW对照：28国、LFS中位2.2%、ESAW 918.14、比值2.157（1.532至4.502，ES 0.891，RO 18.078）、Spearman 0.6823与0.4454",
+   "expected": "{'n_esaw_countries': 31, 'n_with_lfs_total': 28, 'median_lfs_total_pct': 2.2, 'median_esaw_nonfatal_per100k': 918.14, 'median_ratio_lfs_to_esaw': 2.1568, 'q1_ratio_lfs_to_esaw': 1.5322, 'q3_ratio_lfs_to_esaw': 4.5021, 'ratio_min': 0.8913, 'ratio_max': 18.0782, 'spearman_lfs_vs_esaw_nonfatal': 0.6823, 'spearman_edu_gap_vs_esaw_nonfatal': 0.4454, 'n_esaw_b_flag': 1, 'detail': [{'geo': 'AT', 'lfs_total_pct': 4.1, 'lfs_flag': '', 'esaw_nonfatal_per100k': 1548.37, 'esaw_flag': '', 'esaw_fatal_per100k': 3.43, 'esaw_fatal_flag': '', 'edu_gap_pp': 3.7, 'ratio_lfs_to_esaw_pct': 2.6479}, {'geo': 'BE', 'lfs_total_pct': 2.5, 'lfs_flag': '', 'esaw_nonfatal_per100k': 2099.18, 'esaw_flag': '', 'esaw_fatal_per100k': 2.46, 'esaw_fatal_flag': '', 'edu_gap_pp': 2.4, 'ratio_lfs_to_esaw_pct': 1.1909}, {'geo': 'BG', 'lfs_total_pct': 0.4, 'lfs_flag': 'u', 'esaw_nonfatal_per100k': 83.32, 'esaw_flag': '', 'esaw_fatal_per100k': 3.35, 'esaw_fatal_flag': '', 'edu_gap_pp': None, 'ratio_lfs_to_esaw_pct': 4.8008}, {'geo': 'CH', 'lfs_total_pct': 6.7, 'lfs_flag': '', 'esaw_nonfatal_per100k': 2258.19, 'esaw_flag': '', 'esaw_fatal_per100k': 2.02, 'esaw_fatal_flag': '', 'edu_gap_pp': 5.7, 'ratio_lfs_to_esaw_pct': 2.967}, {'geo': 'CY', 'lfs_total_pct': 1.4, 'lfs_flag': '', 'esaw_nonfatal_per100k': 498.09, 'esaw_flag': '', 'esaw_fatal_per100k': 2.93, 'esaw_fatal_flag': '', 'edu_gap_pp': 2.0, 'ratio_lfs_to_esaw_pct': 2.8107}, {'geo': 'CZ', 'lfs_total_pct': 1.8, 'lfs_flag': '', 'esaw_nonfatal_per100k': 826.18, 'esaw_flag': '', 'esaw_fatal_per100k': 2.29, 'esaw_fatal_flag': '', 'edu_gap_pp': None, 'ratio_lfs_to_esaw_pct': 2.1787}, {'geo': 'DE', 'lfs_total_pct': None, 'lfs_flag': '', 'esaw_nonfatal_per100k': 2025.43, 'esaw_flag': '', 'esaw_fatal_per100k': 1.04, 'esaw_fatal_flag': '', 'edu_gap_pp': None}, {'geo': 'DK', 'lfs_total_pct': 3.9, 'lfs_flag': '', 'esaw_nonfatal_per100k': 2081.07, 'esaw_flag': '', 'esaw_fatal_per100k': 1.45, 'esaw_fatal_flag': '', 'edu_gap_pp': 2.0, 'ratio_lfs_to_esaw_pct': 1.874}, {'geo': 'EE', 'lfs_total_pct': 1.3, 'lfs_flag': '', 'esaw_nonfatal_per100k': 993.76, 'esaw_flag': '', 'esaw_fatal_per100k': 3.22, 'esaw_fatal_flag': '', 'edu_gap_pp': None, 'ratio_lfs_to_esaw_pct': 1.3082}, {'geo': 'EL', 'lfs_total_pct': 1.9, 'lfs_flag': '', 'esaw_nonfatal_per100k': 275.41, 'esaw_flag': '', 'esaw_fatal_per100k': 0.63, 'esaw_fatal_flag': '', 'edu_gap_pp': 2.6, 'ratio_lfs_to_esaw_pct': 6.8988}, {'geo': 'ES', 'lfs_total_pct': 2.3, 'lfs_flag': '', 'esaw_nonfatal_per100k': 2580.57, 'esaw_flag': 'b', 'esaw_fatal_per100k': 1.88, 'esaw_fatal_flag': 'b', 'edu_gap_pp': 1.2, 'ratio_lfs_to_esaw_pct': 0.8913}, {'geo': 'FI', 'lfs_total_pct': 8.5, 'lfs_flag': '', 'esaw_nonfatal_per100k': 1930.71, 'esaw_flag': '', 'esaw_fatal_per100k': 0.9, 'esaw_fatal_flag': '', 'edu_gap_pp': 3.9, 'ratio_lfs_to_esaw_pct': 4.4025}, {'geo': 'FR', 'lfs_total_pct': 5.3, 'lfs_flag': '', 'esaw_nonfatal_per100k': 2482.55, 'esaw_flag': '', 'esaw_fatal_per100k': 2.42, 'esaw_fatal_flag': '', 'edu_gap_pp': 3.5, 'ratio_lfs_to_esaw_pct': 2.1349}, {'geo': 'HR', 'lfs_total_pct': 1.4, 'lfs_flag': 'u', 'esaw_nonfatal_per100k': 843.49, 'esaw_flag': '', 'esaw_fatal_per100k': 2.09, 'esaw_fatal_flag': '', 'edu_gap_pp': None, 'ratio_lfs_to_esaw_pct': 1.6598}, {'geo': 'HU', 'lfs_total_pct': 0.8, 'lfs_flag': '', 'esaw_nonfatal_per100k': 479.86, 'esaw_flag': '', 'esaw_fatal_per100k': 1.4, 'esaw_fatal_flag': '', 'edu_gap_pp': 0.9, 'ratio_lfs_to_esaw_pct': 1.6672}, {'geo': 'IE', 'lfs_total_pct': 1.5, 'lfs_flag': '', 'esaw_nonfatal_per100k': 959.46, 'esaw_flag': '', 'esaw_fatal_per100k': 2.13, 'esaw_fatal_flag': '', 'edu_gap_pp': 0.6, 'ratio_lfs_to_esaw_pct': 1.5634}, {'geo': 'IS', 'lfs_total_pct': None, 'lfs_flag': '', 'esaw_nonfatal_per100k': 1038.95, 'esaw_flag': '', 'esaw_fatal_per100k': 0.0, 'esaw_fatal_flag': '', 'edu_gap_pp': None}, {'geo': 'IT', 'lfs_total_pct': 2.1, 'lfs_flag': '', 'esaw_nonfatal_per100k': 1469.23, 'esaw_flag': '', 'esaw_fatal_per100k': 2.31, 'esaw_fatal_flag': '', 'edu_gap_pp': 1.9, 'ratio_lfs_to_esaw_pct': 1.4293}, {'geo': 'LT', 'lfs_total_pct': 1.2, 'lfs_flag': '', 'esaw_nonfatal_per100k': 235.39, 'esaw_flag': '', 'esaw_fatal_per100k': 4.49, 'esaw_fatal_flag': '', 'edu_gap_pp': None, 'ratio_lfs_to_esaw_pct': 5.0979}, {'geo': 'LU', 'lfs_total_pct': 3.9, 'lfs_flag': '', 'esaw_nonfatal_per100k': 1834.52, 'esaw_flag': '', 'esaw_fatal_per100k': 1.56, 'esaw_fatal_flag': '', 'edu_gap_pp': 5.5, 'ratio_lfs_to_esaw_pct': 2.1259}, {'geo': 'LV', 'lfs_total_pct': 1.4, 'lfs_flag': '', 'esaw_nonfatal_per100k': 197.8, 'esaw_flag': '', 'esaw_fatal_per100k': 3.59, 'esaw_fatal_flag': '', 'edu_gap_pp': None, 'ratio_lfs_to_esaw_pct': 7.0779}, {'geo': 'MT', 'lfs_total_pct': 1.5, 'lfs_flag': 'u', 'esaw_nonfatal_per100k': 1478.93, 'esaw_flag': '', 'esaw_fatal_per100k': 2.27, 'esaw_fatal_flag': '', 'edu_gap_pp': None, 'ratio_lfs_to_esaw_pct': 1.0142}, {'geo': 'NL', 'lfs_total_pct': None, 'lfs_flag': '', 'esaw_nonfatal_per100k': 2158.81, 'esaw_flag': '', 'esaw_fatal_per100k': 0.6, 'esaw_fatal_flag': '', 'edu_gap_pp': None}, {'geo': 'NO', 'lfs_total_pct': 3.2, 'lfs_flag': '', 'esaw_nonfatal_per100k': 876.82, 'esaw_flag': '', 'esaw_fatal_per100k': 1.85, 'esaw_fatal_flag': '', 'edu_gap_pp': 1.4, 'ratio_lfs_to_esaw_pct': 3.6496}, {'geo': 'PL', 'lfs_total_pct': 0.8, 'lfs_flag': '', 'esaw_nonfatal_per100k': 635.95, 'esaw_flag': '', 'esaw_fatal_per100k': 2.28, 'esaw_fatal_flag': '', 'edu_gap_pp': 0.2, 'ratio_lfs_to_esaw_pct': 1.258}, {'geo': 'PT', 'lfs_total_pct': 4.0, 'lfs_flag': '', 'esaw_nonfatal_per100k': 2780.0, 'esaw_flag': '', 'esaw_fatal_per100k': 3.61, 'esaw_fatal_flag': '', 'edu_gap_pp': 2.3, 'ratio_lfs_to_esaw_pct': 1.4388}, {'geo': 'RO', 'lfs_total_pct': 1.3, 'lfs_flag': '', 'esaw_nonfatal_per100k': 71.91, 'esaw_flag': '', 'esaw_fatal_per100k': 5.6, 'esaw_fatal_flag': '', 'edu_gap_pp': None, 'ratio_lfs_to_esaw_pct': 18.0782}, {'geo': 'SE', 'lfs_total_pct': 4.9, 'lfs_flag': '', 'esaw_nonfatal_per100k': 792.83, 'esaw_flag': '', 'esaw_fatal_per100k': 0.77, 'esaw_fatal_flag': '', 'edu_gap_pp': 2.2, 'ratio_lfs_to_esaw_pct': 6.1804}, {'geo': 'SI', 'lfs_total_pct': 2.6, 'lfs_flag': '', 'esaw_nonfatal_per100k': 1571.86, 'esaw_flag': '', 'esaw_fatal_per100k': 2.51, 'esaw_fatal_flag': '', 'edu_gap_pp': 2.1, 'ratio_lfs_to_esaw_pct': 1.6541}, {'geo': 'SK', 'lfs_total_pct': 2.8, 'lfs_flag': '', 'esaw_nonfatal_per100k': 444.41, 'esaw_flag': '', 'esaw_fatal_per100k': 2.8, 'esaw_fatal_flag': '', 'edu_gap_pp': 1.2, 'ratio_lfs_to_esaw_pct': 6.3005}, {'geo': 'UK', 'lfs_total_pct': 3.2, 'lfs_flag': '', 'esaw_nonfatal_per100k': 831.68, 'esaw_flag': '', 'esaw_fatal_per100k': 0.92, 'esaw_fatal_flag': '', 'edu_gap_pp': 1.5, 'ratio_lfs_to_esaw_pct': 3.8476}]}",
+   "status": "PASS"
+  },
+  {
+   "id": "G2",
+   "claim": "2013极值国 ES 最小 RO 最大；2020 SI 最小 EL 最大",
+   "expected": "['ES', 'RO', 'SI', 'EL']",
+   "status": "PASS"
+  },
+  {
+   "id": "G3",
+   "claim": "2020年ESAW对照：30国、LFS中位1.85%、ESAW 777.59、比值2.434（1.365至4.367）、Spearman 0.5789与0.0976",
+   "expected": "{'n_esaw_countries': 30, 'n_with_lfs_total': 30, 'median_lfs_total_pct': 1.85, 'median_esaw_nonfatal_per100k': 777.59, 'median_ratio_lfs_to_esaw': 2.4339, 'q1_ratio_lfs_to_esaw': 1.3647, 'q3_ratio_lfs_to_esaw': 4.3668, 'ratio_min': 0.8032, 'ratio_max': 19.9128, 'spearman_lfs_vs_esaw_nonfatal': 0.5789, 'spearman_edu_gap_vs_esaw_nonfatal': 0.0976, 'n_esaw_b_flag': 29, 'detail': [{'geo': 'AT', 'lfs_total_pct': 3.6, 'lfs_flag': '', 'esaw_nonfatal_per100k': 1416.53, 'esaw_flag': 'b', 'esaw_fatal_per100k': 2.36, 'esaw_fatal_flag': 'b', 'edu_gap_pp': 2.1, 'ratio_lfs_to_esaw_pct': 2.5414}, {'geo': 'BE', 'lfs_total_pct': 2.4, 'lfs_flag': '', 'esaw_nonfatal_per100k': 1390.3, 'esaw_flag': 'b', 'esaw_fatal_per100k': 1.33, 'esaw_fatal_flag': 'b', 'edu_gap_pp': 2.1, 'ratio_lfs_to_esaw_pct': 1.7262}, {'geo': 'BG', 'lfs_total_pct': 0.7, 'lfs_flag': '', 'esaw_nonfatal_per100k': 76.08, 'esaw_flag': 'b', 'esaw_fatal_per100k': 3.68, 'esaw_fatal_flag': 'b', 'edu_gap_pp': None, 'ratio_lfs_to_esaw_pct': 9.2008}, {'geo': 'CH', 'lfs_total_pct': 7.1, 'lfs_flag': '', 'esaw_nonfatal_per100k': 2108.12, 'esaw_flag': 'b', 'esaw_fatal_per100k': 1.08, 'esaw_fatal_flag': 'b', 'edu_gap_pp': 7.1, 'ratio_lfs_to_esaw_pct': 3.3679}, {'geo': 'CY', 'lfs_total_pct': 1.8, 'lfs_flag': '', 'esaw_nonfatal_per100k': 417.28, 'esaw_flag': 'b', 'esaw_fatal_per100k': 4.42, 'esaw_fatal_flag': 'b', 'edu_gap_pp': 2.4, 'ratio_lfs_to_esaw_pct': 4.3137}, {'geo': 'CZ', 'lfs_total_pct': 2.0, 'lfs_flag': '', 'esaw_nonfatal_per100k': 744.63, 'esaw_flag': 'b', 'esaw_fatal_per100k': 2.3, 'esaw_fatal_flag': 'b', 'edu_gap_pp': 2.1, 'ratio_lfs_to_esaw_pct': 2.6859}, {'geo': 'DE', 'lfs_total_pct': 1.9, 'lfs_flag': '', 'esaw_nonfatal_per100k': 1504.74, 'esaw_flag': 'b', 'esaw_fatal_per100k': 0.73, 'esaw_fatal_flag': 'b', 'edu_gap_pp': 1.1, 'ratio_lfs_to_esaw_pct': 1.2627}, {'geo': 'DK', 'lfs_total_pct': 2.4, 'lfs_flag': '', 'esaw_nonfatal_per100k': 2565.19, 'esaw_flag': 'b', 'esaw_fatal_per100k': 1.34, 'esaw_fatal_flag': 'b', 'edu_gap_pp': 0.9, 'ratio_lfs_to_esaw_pct': 0.9356}, {'geo': 'EE', 'lfs_total_pct': 1.4, 'lfs_flag': '', 'esaw_nonfatal_per100k': 903.83, 'esaw_flag': 'b', 'esaw_fatal_per100k': 1.73, 'esaw_fatal_flag': 'b', 'edu_gap_pp': None, 'ratio_lfs_to_esaw_pct': 1.549}, {'geo': 'EL', 'lfs_total_pct': 2.1, 'lfs_flag': '', 'esaw_nonfatal_per100k': 105.46, 'esaw_flag': 'b', 'esaw_fatal_per100k': 0.88, 'esaw_fatal_flag': 'b', 'edu_gap_pp': 3.3, 'ratio_lfs_to_esaw_pct': 19.9128}, {'geo': 'ES', 'lfs_total_pct': 2.4, 'lfs_flag': '', 'esaw_nonfatal_per100k': 2042.5, 'esaw_flag': 'b', 'esaw_fatal_per100k': 2.06, 'esaw_fatal_flag': 'b', 'edu_gap_pp': 2.1, 'ratio_lfs_to_esaw_pct': 1.175}, {'geo': 'FI', 'lfs_total_pct': 9.6, 'lfs_flag': '', 'esaw_nonfatal_per100k': 1412.82, 'esaw_flag': '', 'esaw_fatal_per100k': 0.95, 'esaw_fatal_flag': 'b', 'edu_gap_pp': 2.4, 'ratio_lfs_to_esaw_pct': 6.7949}, {'geo': 'FR', 'lfs_total_pct': 4.6, 'lfs_flag': '', 'esaw_nonfatal_per100k': 2940.34, 'esaw_flag': 'b', 'esaw_fatal_per100k': 2.55, 'esaw_fatal_flag': 'b', 'edu_gap_pp': 2.8, 'ratio_lfs_to_esaw_pct': 1.5644}, {'geo': 'HR', 'lfs_total_pct': 1.0, 'lfs_flag': 'u', 'esaw_nonfatal_per100k': 549.34, 'esaw_flag': 'b', 'esaw_fatal_per100k': 2.89, 'esaw_fatal_flag': 'b', 'edu_gap_pp': None, 'ratio_lfs_to_esaw_pct': 1.8204}, {'geo': 'HU', 'lfs_total_pct': 0.7, 'lfs_flag': '', 'esaw_nonfatal_per100k': 615.77, 'esaw_flag': 'b', 'esaw_fatal_per100k': 1.63, 'esaw_fatal_flag': 'b', 'edu_gap_pp': 0.7, 'ratio_lfs_to_esaw_pct': 1.1368}, {'geo': 'IE', 'lfs_total_pct': 1.4, 'lfs_flag': '', 'esaw_nonfatal_per100k': 526.27, 'esaw_flag': 'b', 'esaw_fatal_per100k': 1.79, 'esaw_fatal_flag': 'b', 'edu_gap_pp': 1.0, 'ratio_lfs_to_esaw_pct': 2.6602}, {'geo': 'IS', 'lfs_total_pct': 3.2, 'lfs_flag': '', 'esaw_nonfatal_per100k': 553.11, 'esaw_flag': 'b', 'esaw_fatal_per100k': 1.54, 'esaw_fatal_flag': 'b', 'edu_gap_pp': 4.0, 'ratio_lfs_to_esaw_pct': 5.7855}, {'geo': 'IT', 'lfs_total_pct': 1.5, 'lfs_flag': '', 'esaw_nonfatal_per100k': 1413.27, 'esaw_flag': 'b', 'esaw_fatal_per100k': 3.39, 'esaw_fatal_flag': 'b', 'edu_gap_pp': 0.9, 'ratio_lfs_to_esaw_pct': 1.0614}, {'geo': 'LT', 'lfs_total_pct': 0.5, 'lfs_flag': '', 'esaw_nonfatal_per100k': 318.08, 'esaw_flag': 'b', 'esaw_fatal_per100k': 3.17, 'esaw_fatal_flag': 'b', 'edu_gap_pp': None, 'ratio_lfs_to_esaw_pct': 1.5719}, {'geo': 'LU', 'lfs_total_pct': 3.4, 'lfs_flag': '', 'esaw_nonfatal_per100k': 1461.49, 'esaw_flag': 'b', 'esaw_fatal_per100k': 1.71, 'esaw_fatal_flag': 'b', 'edu_gap_pp': 4.9, 'ratio_lfs_to_esaw_pct': 2.3264}, {'geo': 'LV', 'lfs_total_pct': 0.8, 'lfs_flag': '', 'esaw_nonfatal_per100k': 223.57, 'esaw_flag': 'b', 'esaw_fatal_per100k': 2.47, 'esaw_fatal_flag': 'b', 'edu_gap_pp': None, 'ratio_lfs_to_esaw_pct': 3.5783}, {'geo': 'MT', 'lfs_total_pct': 0.8, 'lfs_flag': '', 'esaw_nonfatal_per100k': 593.71, 'esaw_flag': 'b', 'esaw_fatal_per100k': 3.07, 'esaw_fatal_flag': 'b', 'edu_gap_pp': None, 'ratio_lfs_to_esaw_pct': 1.3475}, {'geo': 'NL', 'lfs_total_pct': 1.2, 'lfs_flag': '', 'esaw_nonfatal_per100k': 997.1, 'esaw_flag': 'b', 'esaw_fatal_per100k': 0.3, 'esaw_fatal_flag': 'b', 'edu_gap_pp': 1.1, 'ratio_lfs_to_esaw_pct': 1.2035}, {'geo': 'NO', 'lfs_total_pct': 3.4, 'lfs_flag': '', 'esaw_nonfatal_per100k': 341.59, 'esaw_flag': 'b', 'esaw_fatal_per100k': 1.45, 'esaw_fatal_flag': 'b', 'edu_gap_pp': 1.2, 'ratio_lfs_to_esaw_pct': 9.9535}, {'geo': 'PL', 'lfs_total_pct': 1.2, 'lfs_flag': '', 'esaw_nonfatal_per100k': 442.45, 'esaw_flag': 'b', 'esaw_fatal_per100k': 1.35, 'esaw_fatal_flag': 'b', 'edu_gap_pp': 0.9, 'ratio_lfs_to_esaw_pct': 2.7122}, {'geo': 'PT', 'lfs_total_pct': 3.2, 'lfs_flag': '', 'esaw_nonfatal_per100k': 2259.44, 'esaw_flag': 'b', 'esaw_fatal_per100k': 2.72, 'esaw_fatal_flag': 'b', 'edu_gap_pp': 2.1, 'ratio_lfs_to_esaw_pct': 1.4163}, {'geo': 'RO', 'lfs_total_pct': 0.9, 'lfs_flag': '', 'esaw_nonfatal_per100k': 73.11, 'esaw_flag': 'b', 'esaw_fatal_per100k': 3.31, 'esaw_fatal_flag': 'b', 'edu_gap_pp': None, 'ratio_lfs_to_esaw_pct': 12.3102}, {'geo': 'SE', 'lfs_total_pct': 4.9, 'lfs_flag': '', 'esaw_nonfatal_per100k': 810.55, 'esaw_flag': 'b', 'esaw_fatal_per100k': 0.49, 'esaw_fatal_flag': 'b', 'edu_gap_pp': 2.5, 'ratio_lfs_to_esaw_pct': 6.0453}, {'geo': 'SI', 'lfs_total_pct': 1.5, 'lfs_flag': '', 'esaw_nonfatal_per100k': 1867.49, 'esaw_flag': 'b', 'esaw_fatal_per100k': 1.88, 'esaw_fatal_flag': 'b', 'edu_gap_pp': None, 'ratio_lfs_to_esaw_pct': 0.8032}, {'geo': 'SK', 'lfs_total_pct': 1.6, 'lfs_flag': '', 'esaw_nonfatal_per100k': 364.92, 'esaw_flag': 'b', 'esaw_fatal_per100k': 1.49, 'esaw_fatal_flag': 'b', 'edu_gap_pp': None, 'ratio_lfs_to_esaw_pct': 4.3845}]}",
+   "status": "PASS"
+  },
+  {
+   "id": "G4",
+   "claim": "ESAW带b旗标 2013年1国、2020年29国",
+   "expected": "[1, 29]",
+   "status": "PASS"
+  },
+  {
+   "id": "G5",
+   "claim": "LFS约为ESAW的2.2至2.4倍、国家间不足1倍到接近20倍",
+   "expected": "[2.1568, 2.4339]",
+   "status": "PASS"
+  },
+  {
+   "id": "G6",
+   "claim": "讨论：Spearman 0.68与0.58、教育差0.45与0.10",
+   "expected": "[0.68, 0.58]",
+   "status": "PASS"
+  },
+  {
+   "id": "T5N",
+   "claim": "表5行数2",
+   "expected": "2",
+   "status": "PASS"
+  },
+  {
+   "id": "T5-1",
+   "claim": "表5第1行逐格",
+   "expected": "['2013', '31', '28', '2.2', '918.14', '2.157（1.532—4.502）', '0.891—18.078', '0.6823', '0.4454', '1']",
+   "status": "PASS"
+  },
+  {
+   "id": "T5-2",
+   "claim": "表5第2行逐格",
+   "expected": "['2020', '30', '30', '1.85', '777.59', '2.434（1.365—4.367）', '0.803—19.913', '0.5789', '0.0976', '29']",
+   "status": "PASS"
+  },
+  {
+   "id": "H1",
+   "claim": "3.2 教育差从0.7到7.1个百分点，比值中位2.2至2.4倍范围0.8至19.9倍",
+   "expected": "[0.7, 7.1]",
+   "status": "PASS"
+  },
+  {
+   "id": "H2",
+   "claim": "3.3 15—34与15—74敏感性中位差2.0至2.8个百分点",
+   "expected": "[2.8, 2.0]",
+   "status": "PASS"
+  },
+  {
+   "id": "H3",
+   "claim": "3.4 配对国数在19至26之间",
+   "expected": "[19, 26]",
+   "status": "PASS"
+  },
+  {
+   "id": "H4",
+   "claim": "3.4 2013至2020跨越新冠疫情",
+   "expected": "True",
+   "status": "PASS"
+  },
+  {
+   "id": "H5",
+   "claim": "4 结论四条与正文一致",
+   "expected": "[21, 2.1, 2.449]",
+   "status": "PASS"
+  },
+  {
+   "id": "H6",
+   "claim": "中文摘要全部数字在正文复现",
+   "expected": "22 tokens, missing []",
+   "status": "PASS"
+  },
+  {
+   "id": "I1",
+   "claim": "Figure1_source.csv 21行与2020教育detail逐国一致且按绝对差降序",
+   "expected": "[21]",
+   "status": "PASS"
+  },
+  {
+   "id": "I2",
+   "claim": "Figure2_source.csv panel_a 3行与三轮中位差/IQR/boot一致，panel_b 19国2007→2020变化与旗标一致",
+   "expected": "[3, 19]",
+   "status": "PASS"
+  },
+  {
+   "id": "I3",
+   "claim": "Figure3_source.csv panel_a 6行与EU27差/配对中位差/boot一致，panel_b 58行与ESAW对照detail一致",
+   "expected": "[6, 58]",
+   "status": "PASS"
+  },
+  {
+   "id": "I4",
+   "claim": "figure_sources.json 的 results_stage2.json SHA-256 与图件哈希/字节一致",
+   "expected": "['5a34a64766d6fced9b14899939b5b27571177137983a329f0e32bebd6adb1c34', ['Figure1.png', 'Figure1.tif', 'Figure2.png', 'Figure2.tif', 'Figure3.png', 'Figure3.tif']]",
+   "status": "PASS"
+  },
+  {
+   "id": "I5",
+   "claim": "稿件三条图注 L264/L266/L268 与 figure_captions.md 逐字一致",
+   "expected": "['Figure 1', 'Figure 2', 'Figure 3']",
+   "status": "PASS"
+  },
+  {
+   "id": "I6",
+   "claim": "verify_figures.json 3图600dpi断言通过且PNG/TIF各3件存在",
+   "expected": "True",
+   "status": "PASS"
+  },
+  {
+   "id": "I7",
+   "claim": "正文引用图1、图2、图3各至少一处",
+   "expected": "['图1', '图2', '图3']",
+   "status": "PASS"
+  },
+  {
+   "id": "K1",
+   "claim": "引用首现顺序1–17连续且17条文献全被引",
+   "expected": "[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]",
+   "status": "PASS"
+  },
+  {
+   "id": "K2",
+   "claim": "本刊自引3条（[10][11][12]）",
+   "expected": "3",
+   "status": "PASS"
+  },
+  {
+   "id": "K3",
+   "claim": "声明段含六项",
+   "expected": "['伦理声明', '数据与代码可用性', '利益冲突', '基金', '作者贡献', 'AI使用披露']",
+   "status": "PASS"
+  },
+  {
+   "id": "K4",
+   "claim": "作者署名与通讯：杨卫华一作、王呈瑄二作加通讯，邮箱16263597@cumt.edu.cn",
+   "expected": "杨卫华，王呈瑄",
+   "status": "PASS"
+  },
+  {
+   "id": "K5",
+   "claim": "中文摘要四要素与中英文关键词各6个",
+   "expected": "6/6",
+   "status": "PASS"
+  },
+  {
+   "id": "K6",
+   "claim": "主表5个（三线表 markdown 表头5处）",
+   "expected": "39",
+   "status": "PASS"
+  },
+  {
+   "id": "K7",
+   "claim": "中图分类号X928 文献标志码A",
+   "expected": "True",
+   "status": "PASS"
+  },
+  {
+   "id": "L1",
+   "claim": "P1-1：2020年TOTAL覆盖30国中9国缺组、21国配对且30减9等于21，全口径11国含UK与TR",
+   "expected": "9/21/11",
+   "status": "PASS"
+  },
+  {
+   "id": "L2",
+   "claim": "P1-2：SAL对EMP三年30国、13/30与18/30与9/30、中位差0.0/0.1/0.0、p与持平国10/9/12、有效n20/21/18",
+   "expected": "complete",
+   "status": "PASS"
+  },
+  {
+   "id": "L3",
+   "claim": "P1-3：符号检验剔除持平规则与2020两两持平1国、有效n23与22、跨波15对2有效n17",
+   "expected": "ties",
+   "status": "PASS"
+  },
+  {
+   "id": "L4",
+   "claim": "P1-4：去除稳定存在与最稳健措辞，改方向一致与方向一致性最高并补旗标限定",
+   "expected": "worded",
+   "status": "PASS"
+  },
+  {
+   "id": "L5",
+   "claim": "P1-5：数据与代码可用性写入公开仓库链接",
+   "expected": "github link",
+   "status": "PASS"
+  },
+  {
+   "id": "L6",
+   "claim": "P1-6：中文摘要约400字与英文摘要约300词",
+   "expected": "[461, 289]",
+   "status": "PASS"
+  },
+  {
+   "id": "L7",
+   "claim": "P1-7：15—74岁多出斯洛文尼亚说明（ED0-2 1.7、ED5-8 0.7）",
+   "expected": "SI",
+   "status": "PASS"
+  },
+  {
+   "id": "L8",
+   "claim": "P1-8：EU27合计改称合计比值，全文无中位比2.316",
+   "expected": "fixed",
+   "status": "PASS"
+  },
+  {
+   "id": "L9",
+   "claim": "P1-9：3.4补中国统计口径与监测参照两句且声明不外推",
+   "expected": "china",
+   "status": "PASS"
+  },
+  {
+   "id": "L10",
+   "claim": "P2 各项：关键词首词职业伤害、表注旗标与来源、表2无旗标10国理由、STROBE 13c、报告倾向可检验含义、图注来源",
+   "expected": "P2",
+   "status": "PASS"
+  },
+  {
+   "id": "L11",
+   "claim": "v2 三条图注与 figure_captions.md 逐字一致且标注 v2",
+   "expected": "match",
+   "status": "PASS"
+  }
+ ]
+}

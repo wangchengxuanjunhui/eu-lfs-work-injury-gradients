@@ -1,0 +1,731 @@
+{
+ "n_checks": 181,
+ "n_pass": 181,
+ "n_fail": 0,
+ "checks": [
+  {
+   "ok": true,
+   "msg": "ac1 非空值 4340"
+  },
+  {
+   "ok": true,
+   "msg": "ac8 非空值 3518"
+  },
+  {
+   "ok": true,
+   "msg": "ac11 非空值 1305"
+  },
+  {
+   "ok": true,
+   "msg": "ac1 freq 维度为 A"
+  },
+  {
+   "ok": true,
+   "msg": "ac1 三个年份"
+  },
+  {
+   "ok": true,
+   "msg": "ac1 面板行数等于原始非空格 2033 == 2033"
+  },
+  {
+   "ok": true,
+   "msg": "ac1 面板逐格值与旗标与原始一致"
+  },
+  {
+   "ok": true,
+   "msg": "ac1 国家行数一致"
+  },
+  {
+   "ok": true,
+   "msg": "ac8 面板行数一致 1590"
+  },
+  {
+   "ok": true,
+   "msg": "ac8 面板逐格值与旗标一致"
+  },
+  {
+   "ok": true,
+   "msg": "ac11 面板行数一致 1305"
+  },
+  {
+   "ok": true,
+   "msg": "ac11 面板逐格值与旗标一致"
+  },
+  {
+   "ok": true,
+   "msg": "2007 教育配对数 23"
+  },
+  {
+   "ok": true,
+   "msg": "2007 低教育高于高教育计数 23"
+  },
+  {
+   "ok": true,
+   "msg": "2007 中位差 2.6"
+  },
+  {
+   "ok": true,
+   "msg": "2007 Q1 差"
+  },
+  {
+   "ok": true,
+   "msg": "2007 Q3 差"
+  },
+  {
+   "ok": true,
+   "msg": "2007 中位比 2.5556"
+  },
+  {
+   "ok": true,
+   "msg": "2007 低教育中位"
+  },
+  {
+   "ok": true,
+   "msg": "2007 高教育中位"
+  },
+  {
+   "ok": true,
+   "msg": "2007 差极值"
+  },
+  {
+   "ok": true,
+   "msg": "2007 Wilson 区间"
+  },
+  {
+   "ok": true,
+   "msg": "2007 bootstrap 中位差区间合理 [2.3, 3.5]"
+  },
+  {
+   "ok": true,
+   "msg": "2013 教育配对数 21"
+  },
+  {
+   "ok": true,
+   "msg": "2013 低教育高于高教育计数 21"
+  },
+  {
+   "ok": true,
+   "msg": "2013 中位差 2.0"
+  },
+  {
+   "ok": true,
+   "msg": "2013 Q1 差"
+  },
+  {
+   "ok": true,
+   "msg": "2013 Q3 差"
+  },
+  {
+   "ok": true,
+   "msg": "2013 中位比 2.0294"
+  },
+  {
+   "ok": true,
+   "msg": "2013 低教育中位"
+  },
+  {
+   "ok": true,
+   "msg": "2013 高教育中位"
+  },
+  {
+   "ok": true,
+   "msg": "2013 差极值"
+  },
+  {
+   "ok": true,
+   "msg": "2013 Wilson 区间"
+  },
+  {
+   "ok": true,
+   "msg": "2013 bootstrap 中位差区间合理 [1.5, 2.4]"
+  },
+  {
+   "ok": true,
+   "msg": "2020 教育配对数 21"
+  },
+  {
+   "ok": true,
+   "msg": "2020 低教育高于高教育计数 21"
+  },
+  {
+   "ok": true,
+   "msg": "2020 中位差 2.1"
+  },
+  {
+   "ok": true,
+   "msg": "2020 Q1 差"
+  },
+  {
+   "ok": true,
+   "msg": "2020 Q3 差"
+  },
+  {
+   "ok": true,
+   "msg": "2020 中位比 2.449"
+  },
+  {
+   "ok": true,
+   "msg": "2020 低教育中位"
+  },
+  {
+   "ok": true,
+   "msg": "2020 高教育中位"
+  },
+  {
+   "ok": true,
+   "msg": "2020 差极值"
+  },
+  {
+   "ok": true,
+   "msg": "2020 Wilson 区间"
+  },
+  {
+   "ok": true,
+   "msg": "2020 bootstrap 中位差区间合理 [1.1, 2.4]"
+  },
+  {
+   "ok": true,
+   "msg": "2020 n21 中位差 2.1"
+  },
+  {
+   "ok": true,
+   "msg": "2020 中位比 2.449"
+  },
+  {
+   "ok": true,
+   "msg": "2013 n21 中位差 2.0"
+  },
+  {
+   "ok": true,
+   "msg": "2007 n23 中位差 2.6"
+  },
+  {
+   "ok": true,
+   "msg": "2020 最大差瑞士 7.1"
+  },
+  {
+   "ok": true,
+   "msg": "2020 最小差匈牙利 0.7"
+  },
+  {
+   "ok": true,
+   "msg": "EU27 2007 ED0-2 4.4"
+  },
+  {
+   "ok": true,
+   "msg": "EU27 2007 ED5-8 1.9"
+  },
+  {
+   "ok": true,
+   "msg": "EU27 2007 TOTAL 3.2"
+  },
+  {
+   "ok": true,
+   "msg": "EU27 2007 差"
+  },
+  {
+   "ok": true,
+   "msg": "EU27 2007 比"
+  },
+  {
+   "ok": true,
+   "msg": "EU27 2013 ED0-2 3.7"
+  },
+  {
+   "ok": true,
+   "msg": "EU27 2013 ED5-8 1.8"
+  },
+  {
+   "ok": true,
+   "msg": "EU27 2013 TOTAL 2.8"
+  },
+  {
+   "ok": true,
+   "msg": "EU27 2013 差"
+  },
+  {
+   "ok": true,
+   "msg": "EU27 2013 比"
+  },
+  {
+   "ok": true,
+   "msg": "EU27 2020 ED0-2 3.0"
+  },
+  {
+   "ok": true,
+   "msg": "EU27 2020 ED5-8 1.5"
+  },
+  {
+   "ok": true,
+   "msg": "EU27 2020 TOTAL 2.3"
+  },
+  {
+   "ok": true,
+   "msg": "EU27 2020 差"
+  },
+  {
+   "ok": true,
+   "msg": "EU27 2020 比"
+  },
+  {
+   "ok": true,
+   "msg": "跨波 2007->2013 配对数 17"
+  },
+  {
+   "ok": true,
+   "msg": "跨波 2007->2013 中位变化"
+  },
+  {
+   "ok": true,
+   "msg": "跨波 2007->2013 收窄与扩大计数"
+  },
+  {
+   "ok": true,
+   "msg": "跨波 2007->2013 符号检验 p"
+  },
+  {
+   "ok": true,
+   "msg": "跨波 2007->2013 bootstrap 区间合理"
+  },
+  {
+   "ok": true,
+   "msg": "跨波 2013->2020 配对数 17"
+  },
+  {
+   "ok": true,
+   "msg": "跨波 2013->2020 中位变化"
+  },
+  {
+   "ok": true,
+   "msg": "跨波 2013->2020 收窄与扩大计数"
+  },
+  {
+   "ok": true,
+   "msg": "跨波 2013->2020 符号检验 p"
+  },
+  {
+   "ok": true,
+   "msg": "跨波 2013->2020 bootstrap 区间合理"
+  },
+  {
+   "ok": true,
+   "msg": "跨波 2007->2020 配对数 19"
+  },
+  {
+   "ok": true,
+   "msg": "跨波 2007->2020 中位变化"
+  },
+  {
+   "ok": true,
+   "msg": "跨波 2007->2020 收窄与扩大计数"
+  },
+  {
+   "ok": true,
+   "msg": "跨波 2007->2020 符号检验 p"
+  },
+  {
+   "ok": true,
+   "msg": "跨波 2007->2020 bootstrap 区间合理"
+  },
+  {
+   "ok": true,
+   "msg": "2007->2020 中位变化 -0.5"
+  },
+  {
+   "ok": true,
+   "msg": "2007->2020 15 收窄 2 扩大"
+  },
+  {
+   "ok": true,
+   "msg": "2007->2013 n17 -0.6"
+  },
+  {
+   "ok": true,
+   "msg": "2013->2020 n17 -0.2"
+  },
+  {
+   "ok": true,
+   "msg": "2007 干净且 2020 可配国家 10 个，实际 10"
+  },
+  {
+   "ok": true,
+   "msg": "2007 干净子集中位变化"
+  },
+  {
+   "ok": true,
+   "msg": "干净子集收窄计数"
+  },
+  {
+   "ok": true,
+   "msg": "2020 b 旗标 21 国"
+  },
+  {
+   "ok": true,
+   "msg": "2007 d 旗标 12 国"
+  },
+  {
+   "ok": true,
+   "msg": "2013 无旗标 16 国"
+  },
+  {
+   "ok": true,
+   "msg": "2007 M 配对数"
+  },
+  {
+   "ok": true,
+   "msg": "2007 M 中位差"
+  },
+  {
+   "ok": true,
+   "msg": "2007 F 配对数"
+  },
+  {
+   "ok": true,
+   "msg": "2007 F 中位差"
+  },
+  {
+   "ok": true,
+   "msg": "2007 男女配对 n 15"
+  },
+  {
+   "ok": true,
+   "msg": "2007 男差大于女差计数"
+  },
+  {
+   "ok": true,
+   "msg": "2007 男女差中位"
+  },
+  {
+   "ok": true,
+   "msg": "2007 男女 Wilson"
+  },
+  {
+   "ok": true,
+   "msg": "2007 男女符号检验"
+  },
+  {
+   "ok": true,
+   "msg": "2013 M 配对数"
+  },
+  {
+   "ok": true,
+   "msg": "2013 M 中位差"
+  },
+  {
+   "ok": true,
+   "msg": "2013 F 配对数"
+  },
+  {
+   "ok": true,
+   "msg": "2013 F 中位差"
+  },
+  {
+   "ok": true,
+   "msg": "2013 男女配对 n 15"
+  },
+  {
+   "ok": true,
+   "msg": "2013 男差大于女差计数"
+  },
+  {
+   "ok": true,
+   "msg": "2013 男女差中位"
+  },
+  {
+   "ok": true,
+   "msg": "2013 男女 Wilson"
+  },
+  {
+   "ok": true,
+   "msg": "2013 男女符号检验"
+  },
+  {
+   "ok": true,
+   "msg": "2020 M 配对数"
+  },
+  {
+   "ok": true,
+   "msg": "2020 M 中位差"
+  },
+  {
+   "ok": true,
+   "msg": "2020 F 配对数"
+  },
+  {
+   "ok": true,
+   "msg": "2020 F 中位差"
+  },
+  {
+   "ok": true,
+   "msg": "2020 男女配对 n 12"
+  },
+  {
+   "ok": true,
+   "msg": "2020 男差大于女差计数"
+  },
+  {
+   "ok": true,
+   "msg": "2020 男女差中位"
+  },
+  {
+   "ok": true,
+   "msg": "2020 男女 Wilson"
+  },
+  {
+   "ok": true,
+   "msg": "2020 男女符号检验"
+  },
+  {
+   "ok": true,
+   "msg": "2007 SAL/SELF 配对数 24"
+  },
+  {
+   "ok": true,
+   "msg": "2007 SAL>SELF 计数"
+  },
+  {
+   "ok": true,
+   "msg": "2007 SAL/SELF 中位差"
+  },
+  {
+   "ok": true,
+   "msg": "2007 SAL/SELF 符号检验"
+  },
+  {
+   "ok": true,
+   "msg": "2007 SAL/SELF p 值对照 0.6776"
+  },
+  {
+   "ok": true,
+   "msg": "2013 SAL/SELF 配对数 24"
+  },
+  {
+   "ok": true,
+   "msg": "2013 SAL>SELF 计数"
+  },
+  {
+   "ok": true,
+   "msg": "2013 SAL/SELF 中位差"
+  },
+  {
+   "ok": true,
+   "msg": "2013 SAL/SELF 符号检验"
+  },
+  {
+   "ok": true,
+   "msg": "2013 SAL/SELF p 值对照 0.5235"
+  },
+  {
+   "ok": true,
+   "msg": "2020 SAL/SELF 配对数 19"
+  },
+  {
+   "ok": true,
+   "msg": "2020 SAL>SELF 计数"
+  },
+  {
+   "ok": true,
+   "msg": "2020 SAL/SELF 中位差"
+  },
+  {
+   "ok": true,
+   "msg": "2020 SAL/SELF 符号检验"
+  },
+  {
+   "ok": true,
+   "msg": "2020 SAL/SELF p 值对照 0.4807"
+  },
+  {
+   "ok": true,
+   "msg": "EU27 2007 SAL 3.4"
+  },
+  {
+   "ok": true,
+   "msg": "EU27 2007 SELF 2.6"
+  },
+  {
+   "ok": true,
+   "msg": "EU27 2013 SAL 3.2"
+  },
+  {
+   "ok": true,
+   "msg": "EU27 2013 SELF 2.5"
+  },
+  {
+   "ok": true,
+   "msg": "EU27 2020 SAL 2.4"
+  },
+  {
+   "ok": true,
+   "msg": "EU27 2020 SELF 1.9"
+  },
+  {
+   "ok": true,
+   "msg": "2007 USU/NVR 配对数 25"
+  },
+  {
+   "ok": true,
+   "msg": "2007 USU>NVR 计数"
+  },
+  {
+   "ok": true,
+   "msg": "2007 USU/NVR 中位差"
+  },
+  {
+   "ok": true,
+   "msg": "2007 USU/NVR 中位差 1.2"
+  },
+  {
+   "ok": true,
+   "msg": "2007 USU/NVR 符号检验"
+  },
+  {
+   "ok": true,
+   "msg": "2007 USU/NVR Wilson"
+  },
+  {
+   "ok": true,
+   "msg": "2013 USU/NVR 配对数 25"
+  },
+  {
+   "ok": true,
+   "msg": "2013 USU>NVR 计数"
+  },
+  {
+   "ok": true,
+   "msg": "2013 USU/NVR 中位差"
+  },
+  {
+   "ok": true,
+   "msg": "2013 USU/NVR 中位差 1.3"
+  },
+  {
+   "ok": true,
+   "msg": "2013 USU/NVR 符号检验"
+  },
+  {
+   "ok": true,
+   "msg": "2013 USU/NVR Wilson"
+  },
+  {
+   "ok": true,
+   "msg": "2020 USU/NVR 配对数 26"
+  },
+  {
+   "ok": true,
+   "msg": "2020 USU>NVR 计数"
+  },
+  {
+   "ok": true,
+   "msg": "2020 USU/NVR 中位差"
+  },
+  {
+   "ok": true,
+   "msg": "2020 USU/NVR 中位差 1.15"
+  },
+  {
+   "ok": true,
+   "msg": "2020 USU/NVR 符号检验"
+  },
+  {
+   "ok": true,
+   "msg": "2020 USU/NVR Wilson"
+  },
+  {
+   "ok": true,
+   "msg": "EU27 2007 USU 3.8"
+  },
+  {
+   "ok": true,
+   "msg": "EU27 2007 SMT 3.0"
+  },
+  {
+   "ok": true,
+   "msg": "EU27 2007 NVR 2.6"
+  },
+  {
+   "ok": true,
+   "msg": "EU27 2013 USU 3.7"
+  },
+  {
+   "ok": true,
+   "msg": "EU27 2013 SMT 2.8"
+  },
+  {
+   "ok": true,
+   "msg": "EU27 2013 NVR 2.4"
+  },
+  {
+   "ok": true,
+   "msg": "EU27 2020 USU 3.1"
+  },
+  {
+   "ok": true,
+   "msg": "EU27 2020 SMT 2.1"
+  },
+  {
+   "ok": true,
+   "msg": "EU27 2020 NVR 2.0"
+  },
+  {
+   "ok": true,
+   "msg": "Y15-34 2007 n15"
+  },
+  {
+   "ok": true,
+   "msg": "Y15-34 2013 n14"
+  },
+  {
+   "ok": true,
+   "msg": "Y15-34 2020 n14"
+  },
+  {
+   "ok": true,
+   "msg": "Y15-74 2007 n0"
+  },
+  {
+   "ok": true,
+   "msg": "Y15-74 2020 n22"
+  },
+  {
+   "ok": true,
+   "msg": "ESAW 2013 可配对数 28"
+  },
+  {
+   "ok": true,
+   "msg": "ESAW 2013 LFS 中位"
+  },
+  {
+   "ok": true,
+   "msg": "ESAW 2013 ESAW 中位"
+  },
+  {
+   "ok": true,
+   "msg": "ESAW 2013 Spearman"
+  },
+  {
+   "ok": true,
+   "msg": "ESAW 2020 可配对数 30"
+  },
+  {
+   "ok": true,
+   "msg": "ESAW 2020 LFS 中位"
+  },
+  {
+   "ok": true,
+   "msg": "ESAW 2020 ESAW 中位"
+  },
+  {
+   "ok": true,
+   "msg": "ESAW 2020 Spearman"
+  },
+  {
+   "ok": true,
+   "msg": "2020 LFS/ESAW 中位比 2.4339"
+  },
+  {
+   "ok": true,
+   "msg": "2013 LFS/ESAW 中位比 2.1568"
+  }
+ ]
+}

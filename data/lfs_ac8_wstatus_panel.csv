@@ -1,0 +1,1591 @@
+﻿year,geo,geo_label,geo_type,sex,age,wstatus,value,flag,wstatus_label
+2007,EU27_2020,European Union - 27 countries (from 2020),AGG,T,Y15-64,EMP,3.2,d,Employed persons
+2007,EU27_2020,European Union - 27 countries (from 2020),AGG,T,Y15-64,SAL,3.4,d,Employees
+2007,EU27_2020,European Union - 27 countries (from 2020),AGG,T,Y15-64,SELF,2.6,d,Self-employed persons
+2007,EU27_2020,European Union - 27 countries (from 2020),AGG,T,Y15-64,CFAM,1.8,du,Contributing family workers
+2007,EU27_2020,European Union - 27 countries (from 2020),AGG,T,Y15-34,EMP,3.6,d,Employed persons
+2007,EU27_2020,European Union - 27 countries (from 2020),AGG,T,Y15-34,SAL,3.8,d,Employees
+2007,EU27_2020,European Union - 27 countries (from 2020),AGG,T,Y15-34,SELF,2.7,d,Self-employed persons
+2007,EU27_2020,European Union - 27 countries (from 2020),AGG,M,Y15-64,EMP,4.1,d,Employed persons
+2007,EU27_2020,European Union - 27 countries (from 2020),AGG,M,Y15-64,SAL,4.3,d,Employees
+2007,EU27_2020,European Union - 27 countries (from 2020),AGG,M,Y15-64,SELF,3.1,d,Self-employed persons
+2007,EU27_2020,European Union - 27 countries (from 2020),AGG,M,Y15-34,EMP,4.7,d,Employed persons
+2007,EU27_2020,European Union - 27 countries (from 2020),AGG,M,Y15-34,SAL,4.9,d,Employees
+2007,EU27_2020,European Union - 27 countries (from 2020),AGG,M,Y15-34,SELF,3.3,d,Self-employed persons
+2007,EU27_2020,European Union - 27 countries (from 2020),AGG,F,Y15-64,EMP,2.1,d,Employed persons
+2007,EU27_2020,European Union - 27 countries (from 2020),AGG,F,Y15-64,SAL,2.2,d,Employees
+2007,EU27_2020,European Union - 27 countries (from 2020),AGG,F,Y15-64,SELF,1.6,d,Self-employed persons
+2007,EU27_2020,European Union - 27 countries (from 2020),AGG,F,Y15-34,EMP,2.2,d,Employed persons
+2007,EU27_2020,European Union - 27 countries (from 2020),AGG,F,Y15-34,SAL,2.4,d,Employees
+2007,EU28,European Union - 28 countries (2013-2020),AGG,T,Y15-64,EMP,3.2,d,Employed persons
+2007,EU28,European Union - 28 countries (2013-2020),AGG,T,Y15-64,SAL,3.3,d,Employees
+2007,EU28,European Union - 28 countries (2013-2020),AGG,T,Y15-64,SELF,2.7,d,Self-employed persons
+2007,EU28,European Union - 28 countries (2013-2020),AGG,T,Y15-64,CFAM,1.8,du,Contributing family workers
+2007,EU28,European Union - 28 countries (2013-2020),AGG,T,Y15-34,EMP,3.5,d,Employed persons
+2007,EU28,European Union - 28 countries (2013-2020),AGG,T,Y15-34,SAL,3.7,d,Employees
+2007,EU28,European Union - 28 countries (2013-2020),AGG,T,Y15-34,SELF,2.9,d,Self-employed persons
+2007,EU28,European Union - 28 countries (2013-2020),AGG,M,Y15-64,EMP,4.0,d,Employed persons
+2007,EU28,European Union - 28 countries (2013-2020),AGG,M,Y15-64,SAL,4.3,d,Employees
+2007,EU28,European Union - 28 countries (2013-2020),AGG,M,Y15-64,SELF,3.2,d,Self-employed persons
+2007,EU28,European Union - 28 countries (2013-2020),AGG,M,Y15-34,EMP,4.6,d,Employed persons
+2007,EU28,European Union - 28 countries (2013-2020),AGG,M,Y15-34,SAL,4.8,d,Employees
+2007,EU28,European Union - 28 countries (2013-2020),AGG,M,Y15-34,SELF,3.5,d,Self-employed persons
+2007,EU28,European Union - 28 countries (2013-2020),AGG,F,Y15-64,EMP,2.1,d,Employed persons
+2007,EU28,European Union - 28 countries (2013-2020),AGG,F,Y15-64,SAL,2.3,d,Employees
+2007,EU28,European Union - 28 countries (2013-2020),AGG,F,Y15-64,SELF,1.6,d,Self-employed persons
+2007,EU28,European Union - 28 countries (2013-2020),AGG,F,Y15-34,EMP,2.2,d,Employed persons
+2007,EU28,European Union - 28 countries (2013-2020),AGG,F,Y15-34,SAL,2.4,d,Employees
+2007,EA19,Euro area - 19 countries  (2015-2022),AGG,T,Y15-64,EMP,3.5,d,Employed persons
+2007,EA19,Euro area - 19 countries  (2015-2022),AGG,T,Y15-64,SAL,3.7,d,Employees
+2007,EA19,Euro area - 19 countries  (2015-2022),AGG,T,Y15-64,SELF,2.6,d,Self-employed persons
+2007,EA19,Euro area - 19 countries  (2015-2022),AGG,T,Y15-34,EMP,4.0,d,Employed persons
+2007,EA19,Euro area - 19 countries  (2015-2022),AGG,T,Y15-34,SAL,4.3,d,Employees
+2007,EA19,Euro area - 19 countries  (2015-2022),AGG,T,Y15-34,SELF,2.8,d,Self-employed persons
+2007,EA19,Euro area - 19 countries  (2015-2022),AGG,M,Y15-64,EMP,4.5,d,Employed persons
+2007,EA19,Euro area - 19 countries  (2015-2022),AGG,M,Y15-64,SAL,4.8,d,Employees
+2007,EA19,Euro area - 19 countries  (2015-2022),AGG,M,Y15-64,SELF,3.1,d,Self-employed persons
+2007,EA19,Euro area - 19 countries  (2015-2022),AGG,M,Y15-34,EMP,5.4,d,Employed persons
+2007,EA19,Euro area - 19 countries  (2015-2022),AGG,M,Y15-34,SAL,5.6,d,Employees
+2007,EA19,Euro area - 19 countries  (2015-2022),AGG,M,Y15-34,SELF,3.5,du,Self-employed persons
+2007,EA19,Euro area - 19 countries  (2015-2022),AGG,F,Y15-64,EMP,2.3,d,Employed persons
+2007,EA19,Euro area - 19 countries  (2015-2022),AGG,F,Y15-64,SAL,2.4,d,Employees
+2007,EA19,Euro area - 19 countries  (2015-2022),AGG,F,Y15-64,SELF,1.6,du,Self-employed persons
+2007,EA19,Euro area - 19 countries  (2015-2022),AGG,F,Y15-34,EMP,2.4,d,Employed persons
+2007,EA19,Euro area - 19 countries  (2015-2022),AGG,F,Y15-34,SAL,2.6,d,Employees
+2007,BE,Belgium,COUNTRY,T,Y15-64,EMP,3.2,,Employed persons
+2007,BE,Belgium,COUNTRY,T,Y15-64,SAL,3.4,,Employees
+2007,BE,Belgium,COUNTRY,T,Y15-64,SELF,2.2,,Self-employed persons
+2007,BE,Belgium,COUNTRY,T,Y15-34,EMP,3.6,,Employed persons
+2007,BE,Belgium,COUNTRY,T,Y15-34,SAL,3.9,,Employees
+2007,BE,Belgium,COUNTRY,M,Y15-64,EMP,4.2,,Employed persons
+2007,BE,Belgium,COUNTRY,M,Y15-64,SAL,4.5,,Employees
+2007,BE,Belgium,COUNTRY,M,Y15-64,SELF,3.0,,Self-employed persons
+2007,BE,Belgium,COUNTRY,M,Y15-34,EMP,5.3,,Employed persons
+2007,BE,Belgium,COUNTRY,M,Y15-34,SAL,5.6,,Employees
+2007,BE,Belgium,COUNTRY,F,Y15-64,EMP,2.0,,Employed persons
+2007,BE,Belgium,COUNTRY,F,Y15-64,SAL,2.2,,Employees
+2007,BE,Belgium,COUNTRY,F,Y15-34,EMP,1.7,,Employed persons
+2007,BE,Belgium,COUNTRY,F,Y15-34,SAL,2.0,,Employees
+2007,BG,Bulgaria,COUNTRY,T,Y15-64,EMP,0.6,,Employed persons
+2007,BG,Bulgaria,COUNTRY,T,Y15-64,SAL,0.6,,Employees
+2007,BG,Bulgaria,COUNTRY,M,Y15-64,EMP,0.9,,Employed persons
+2007,BG,Bulgaria,COUNTRY,M,Y15-64,SAL,0.9,u,Employees
+2007,BG,Bulgaria,COUNTRY,F,Y15-64,EMP,0.4,u,Employed persons
+2007,CZ,Czechia,COUNTRY,T,Y15-64,EMP,2.6,d,Employed persons
+2007,CZ,Czechia,COUNTRY,T,Y15-64,SAL,2.7,d,Employees
+2007,CZ,Czechia,COUNTRY,T,Y15-64,SELF,3.2,d,Self-employed persons
+2007,CZ,Czechia,COUNTRY,T,Y15-34,EMP,2.7,d,Employed persons
+2007,CZ,Czechia,COUNTRY,T,Y15-34,SAL,2.8,d,Employees
+2007,CZ,Czechia,COUNTRY,T,Y15-34,SELF,3.4,d,Self-employed persons
+2007,CZ,Czechia,COUNTRY,M,Y15-64,EMP,3.7,d,Employed persons
+2007,CZ,Czechia,COUNTRY,M,Y15-64,SAL,3.7,d,Employees
+2007,CZ,Czechia,COUNTRY,M,Y15-64,SELF,4.0,d,Self-employed persons
+2007,CZ,Czechia,COUNTRY,M,Y15-34,EMP,3.7,d,Employed persons
+2007,CZ,Czechia,COUNTRY,M,Y15-34,SAL,3.7,d,Employees
+2007,CZ,Czechia,COUNTRY,M,Y15-34,SELF,4.2,d,Self-employed persons
+2007,CZ,Czechia,COUNTRY,F,Y15-64,EMP,1.3,d,Employed persons
+2007,CZ,Czechia,COUNTRY,F,Y15-64,SAL,1.5,d,Employees
+2007,CZ,Czechia,COUNTRY,F,Y15-64,SELF,1.0,du,Self-employed persons
+2007,CZ,Czechia,COUNTRY,F,Y15-34,EMP,1.3,d,Employed persons
+2007,CZ,Czechia,COUNTRY,F,Y15-34,SAL,1.5,d,Employees
+2007,DK,Denmark,COUNTRY,T,Y15-64,EMP,5.0,,Employed persons
+2007,DK,Denmark,COUNTRY,T,Y15-64,SAL,5.1,,Employees
+2007,DK,Denmark,COUNTRY,T,Y15-64,SELF,4.7,,Self-employed persons
+2007,DK,Denmark,COUNTRY,T,Y15-34,EMP,6.3,,Employed persons
+2007,DK,Denmark,COUNTRY,T,Y15-34,SAL,6.3,,Employees
+2007,DK,Denmark,COUNTRY,M,Y15-64,EMP,5.9,,Employed persons
+2007,DK,Denmark,COUNTRY,M,Y15-64,SAL,6.0,,Employees
+2007,DK,Denmark,COUNTRY,M,Y15-64,SELF,5.8,,Self-employed persons
+2007,DK,Denmark,COUNTRY,M,Y15-34,EMP,7.8,,Employed persons
+2007,DK,Denmark,COUNTRY,M,Y15-34,SAL,8.0,,Employees
+2007,DK,Denmark,COUNTRY,F,Y15-64,EMP,4.0,,Employed persons
+2007,DK,Denmark,COUNTRY,F,Y15-64,SAL,4.0,,Employees
+2007,DK,Denmark,COUNTRY,F,Y15-34,EMP,4.7,,Employed persons
+2007,DK,Denmark,COUNTRY,F,Y15-34,SAL,4.5,,Employees
+2007,DE,Germany,COUNTRY,T,Y15-64,EMP,2.9,du,Employed persons
+2007,DE,Germany,COUNTRY,T,Y15-64,SAL,2.9,d,Employees
+2007,DE,Germany,COUNTRY,T,Y15-64,SELF,1.7,d,Self-employed persons
+2007,DE,Germany,COUNTRY,T,Y15-34,EMP,3.5,du,Employed persons
+2007,DE,Germany,COUNTRY,T,Y15-34,SAL,3.5,d,Employees
+2007,DE,Germany,COUNTRY,M,Y15-64,EMP,3.8,du,Employed persons
+2007,DE,Germany,COUNTRY,M,Y15-64,SAL,3.8,d,Employees
+2007,DE,Germany,COUNTRY,M,Y15-34,EMP,4.6,du,Employed persons
+2007,DE,Germany,COUNTRY,M,Y15-34,SAL,4.6,d,Employees
+2007,DE,Germany,COUNTRY,F,Y15-64,EMP,1.8,du,Employed persons
+2007,DE,Germany,COUNTRY,F,Y15-64,SAL,1.9,d,Employees
+2007,DE,Germany,COUNTRY,F,Y15-34,EMP,2.2,du,Employed persons
+2007,DE,Germany,COUNTRY,F,Y15-34,SAL,2.3,d,Employees
+2007,EE,Estonia,COUNTRY,T,Y15-64,EMP,2.4,d,Employed persons
+2007,EE,Estonia,COUNTRY,T,Y15-64,SAL,2.3,d,Employees
+2007,EE,Estonia,COUNTRY,T,Y15-64,SELF,3.8,du,Self-employed persons
+2007,EE,Estonia,COUNTRY,T,Y15-34,EMP,2.4,d,Employed persons
+2007,EE,Estonia,COUNTRY,T,Y15-34,SAL,2.1,d,Employees
+2007,EE,Estonia,COUNTRY,M,Y15-64,EMP,3.2,d,Employed persons
+2007,EE,Estonia,COUNTRY,M,Y15-64,SAL,3.0,d,Employees
+2007,EE,Estonia,COUNTRY,M,Y15-64,SELF,4.9,du,Self-employed persons
+2007,EE,Estonia,COUNTRY,M,Y15-34,EMP,3.4,d,Employed persons
+2007,EE,Estonia,COUNTRY,M,Y15-34,SAL,2.9,d,Employees
+2007,EE,Estonia,COUNTRY,F,Y15-64,EMP,1.5,d,Employed persons
+2007,EE,Estonia,COUNTRY,F,Y15-64,SAL,1.6,d,Employees
+2007,IE,Ireland,COUNTRY,T,Y15-64,EMP,1.5,,Employed persons
+2007,IE,Ireland,COUNTRY,T,Y15-64,SAL,1.3,,Employees
+2007,IE,Ireland,COUNTRY,T,Y15-64,SELF,1.7,,Self-employed persons
+2007,IE,Ireland,COUNTRY,T,Y15-34,EMP,1.5,,Employed persons
+2007,IE,Ireland,COUNTRY,T,Y15-34,SAL,1.3,,Employees
+2007,IE,Ireland,COUNTRY,T,Y15-34,SELF,2.3,u,Self-employed persons
+2007,IE,Ireland,COUNTRY,M,Y15-64,EMP,1.9,,Employed persons
+2007,IE,Ireland,COUNTRY,M,Y15-64,SAL,1.7,,Employees
+2007,IE,Ireland,COUNTRY,M,Y15-64,SELF,1.9,,Self-employed persons
+2007,IE,Ireland,COUNTRY,M,Y15-34,EMP,2.0,,Employed persons
+2007,IE,Ireland,COUNTRY,M,Y15-34,SAL,1.7,,Employees
+2007,IE,Ireland,COUNTRY,M,Y15-34,SELF,2.8,u,Self-employed persons
+2007,IE,Ireland,COUNTRY,F,Y15-64,EMP,1.0,,Employed persons
+2007,IE,Ireland,COUNTRY,F,Y15-64,SAL,0.9,,Employees
+2007,IE,Ireland,COUNTRY,F,Y15-34,EMP,1.0,,Employed persons
+2007,IE,Ireland,COUNTRY,F,Y15-34,SAL,0.9,,Employees
+2007,EL,Greece,COUNTRY,T,Y15-64,EMP,1.8,,Employed persons
+2007,EL,Greece,COUNTRY,T,Y15-64,SAL,2.0,,Employees
+2007,EL,Greece,COUNTRY,T,Y15-64,SELF,2.0,,Self-employed persons
+2007,EL,Greece,COUNTRY,T,Y15-64,CFAM,0.9,u,Contributing family workers
+2007,EL,Greece,COUNTRY,T,Y15-34,EMP,1.8,,Employed persons
+2007,EL,Greece,COUNTRY,T,Y15-34,SAL,2.1,,Employees
+2007,EL,Greece,COUNTRY,T,Y15-34,SELF,1.8,u,Self-employed persons
+2007,EL,Greece,COUNTRY,M,Y15-64,EMP,2.7,,Employed persons
+2007,EL,Greece,COUNTRY,M,Y15-64,SAL,2.9,,Employees
+2007,EL,Greece,COUNTRY,M,Y15-64,SELF,2.5,,Self-employed persons
+2007,EL,Greece,COUNTRY,M,Y15-34,EMP,2.7,,Employed persons
+2007,EL,Greece,COUNTRY,M,Y15-34,SAL,3.2,,Employees
+2007,EL,Greece,COUNTRY,M,Y15-34,SELF,2.0,u,Self-employed persons
+2007,EL,Greece,COUNTRY,F,Y15-64,EMP,0.6,,Employed persons
+2007,EL,Greece,COUNTRY,F,Y15-64,SAL,0.6,,Employees
+2007,EL,Greece,COUNTRY,F,Y15-64,SELF,0.9,u,Self-employed persons
+2007,EL,Greece,COUNTRY,F,Y15-34,EMP,0.6,u,Employed persons
+2007,EL,Greece,COUNTRY,F,Y15-34,SAL,0.6,u,Employees
+2007,ES,Spain,COUNTRY,T,Y15-64,EMP,3.9,d,Employed persons
+2007,ES,Spain,COUNTRY,T,Y15-64,SAL,4.7,d,Employees
+2007,ES,Spain,COUNTRY,T,Y15-64,SELF,2.6,d,Self-employed persons
+2007,ES,Spain,COUNTRY,T,Y15-34,EMP,4.1,d,Employed persons
+2007,ES,Spain,COUNTRY,T,Y15-34,SAL,4.9,d,Employees
+2007,ES,Spain,COUNTRY,T,Y15-34,SELF,2.6,d,Self-employed persons
+2007,ES,Spain,COUNTRY,M,Y15-64,EMP,5.0,d,Employed persons
+2007,ES,Spain,COUNTRY,M,Y15-64,SAL,5.8,d,Employees
+2007,ES,Spain,COUNTRY,M,Y15-64,SELF,2.9,d,Self-employed persons
+2007,ES,Spain,COUNTRY,M,Y15-34,EMP,5.6,d,Employed persons
+2007,ES,Spain,COUNTRY,M,Y15-34,SAL,6.5,d,Employees
+2007,ES,Spain,COUNTRY,M,Y15-34,SELF,3.0,d,Self-employed persons
+2007,ES,Spain,COUNTRY,F,Y15-64,EMP,2.5,d,Employed persons
+2007,ES,Spain,COUNTRY,F,Y15-64,SAL,3.1,d,Employees
+2007,ES,Spain,COUNTRY,F,Y15-64,SELF,1.8,d,Self-employed persons
+2007,ES,Spain,COUNTRY,F,Y15-34,EMP,2.3,d,Employed persons
+2007,ES,Spain,COUNTRY,F,Y15-34,SAL,2.9,d,Employees
+2007,ES,Spain,COUNTRY,F,Y15-34,SELF,1.5,du,Self-employed persons
+2007,FR,France,COUNTRY,T,Y15-64,EMP,5.4,d,Employed persons
+2007,FR,France,COUNTRY,T,Y15-64,SAL,5.5,d,Employees
+2007,FR,France,COUNTRY,T,Y15-64,SELF,3.1,du,Self-employed persons
+2007,FR,France,COUNTRY,T,Y15-34,EMP,7.0,d,Employed persons
+2007,FR,France,COUNTRY,T,Y15-34,SAL,6.7,d,Employees
+2007,FR,France,COUNTRY,M,Y15-64,EMP,6.8,d,Employed persons
+2007,FR,France,COUNTRY,M,Y15-64,SAL,7.1,d,Employees
+2007,FR,France,COUNTRY,M,Y15-64,SELF,3.1,du,Self-employed persons
+2007,FR,France,COUNTRY,M,Y15-34,EMP,9.1,d,Employed persons
+2007,FR,France,COUNTRY,M,Y15-34,SAL,8.7,d,Employees
+2007,FR,France,COUNTRY,F,Y15-64,EMP,3.8,d,Employed persons
+2007,FR,France,COUNTRY,F,Y15-64,SAL,3.7,d,Employees
+2007,FR,France,COUNTRY,F,Y15-34,EMP,4.5,d,Employed persons
+2007,FR,France,COUNTRY,F,Y15-34,SAL,4.4,d,Employees
+2007,HR,Croatia,COUNTRY,T,Y15-64,EMP,2.2,,Employed persons
+2007,HR,Croatia,COUNTRY,T,Y15-64,SAL,1.7,u,Employees
+2007,HR,Croatia,COUNTRY,T,Y15-64,SELF,2.7,u,Self-employed persons
+2007,HR,Croatia,COUNTRY,T,Y15-34,EMP,1.9,u,Employed persons
+2007,HR,Croatia,COUNTRY,T,Y15-34,SAL,1.4,u,Employees
+2007,HR,Croatia,COUNTRY,M,Y15-64,EMP,2.4,u,Employed persons
+2007,HR,Croatia,COUNTRY,M,Y15-64,SAL,2.2,u,Employees
+2007,HR,Croatia,COUNTRY,M,Y15-64,SELF,2.6,u,Self-employed persons
+2007,HR,Croatia,COUNTRY,M,Y15-34,EMP,2.4,u,Employed persons
+2007,HR,Croatia,COUNTRY,M,Y15-34,SAL,2.2,u,Employees
+2007,HR,Croatia,COUNTRY,F,Y15-64,EMP,1.9,u,Employed persons
+2007,HR,Croatia,COUNTRY,F,Y15-64,SAL,1.2,u,Employees
+2007,IT,Italy,COUNTRY,T,Y15-64,EMP,2.7,,Employed persons
+2007,IT,Italy,COUNTRY,T,Y15-64,SAL,3.0,,Employees
+2007,IT,Italy,COUNTRY,T,Y15-64,SELF,2.7,,Self-employed persons
+2007,IT,Italy,COUNTRY,T,Y15-64,CFAM,2.1,,Contributing family workers
+2007,IT,Italy,COUNTRY,T,Y15-34,EMP,2.6,,Employed persons
+2007,IT,Italy,COUNTRY,T,Y15-34,SAL,2.9,,Employees
+2007,IT,Italy,COUNTRY,T,Y15-34,SELF,2.4,,Self-employed persons
+2007,IT,Italy,COUNTRY,T,Y15-34,CFAM,2.4,u,Contributing family workers
+2007,IT,Italy,COUNTRY,M,Y15-64,EMP,3.5,,Employed persons
+2007,IT,Italy,COUNTRY,M,Y15-64,SAL,3.9,,Employees
+2007,IT,Italy,COUNTRY,M,Y15-64,SELF,3.1,,Self-employed persons
+2007,IT,Italy,COUNTRY,M,Y15-64,CFAM,3.2,u,Contributing family workers
+2007,IT,Italy,COUNTRY,M,Y15-34,EMP,3.6,,Employed persons
+2007,IT,Italy,COUNTRY,M,Y15-34,SAL,4.0,,Employees
+2007,IT,Italy,COUNTRY,M,Y15-34,SELF,3.2,,Self-employed persons
+2007,IT,Italy,COUNTRY,F,Y15-64,EMP,1.5,,Employed persons
+2007,IT,Italy,COUNTRY,F,Y15-64,SAL,1.8,,Employees
+2007,IT,Italy,COUNTRY,F,Y15-64,SELF,1.5,,Self-employed persons
+2007,IT,Italy,COUNTRY,F,Y15-34,EMP,1.1,,Employed persons
+2007,IT,Italy,COUNTRY,F,Y15-34,SAL,1.3,,Employees
+2007,IT,Italy,COUNTRY,F,Y15-34,SELF,1.0,u,Self-employed persons
+2007,CY,Cyprus,COUNTRY,T,Y15-64,EMP,3.0,,Employed persons
+2007,CY,Cyprus,COUNTRY,T,Y15-64,SAL,3.0,,Employees
+2007,CY,Cyprus,COUNTRY,T,Y15-64,SELF,4.1,,Self-employed persons
+2007,CY,Cyprus,COUNTRY,T,Y15-34,EMP,2.0,,Employed persons
+2007,CY,Cyprus,COUNTRY,T,Y15-34,SAL,2.1,,Employees
+2007,CY,Cyprus,COUNTRY,M,Y15-64,EMP,4.2,,Employed persons
+2007,CY,Cyprus,COUNTRY,M,Y15-64,SAL,4.2,,Employees
+2007,CY,Cyprus,COUNTRY,M,Y15-64,SELF,4.5,,Self-employed persons
+2007,CY,Cyprus,COUNTRY,M,Y15-34,EMP,3.5,,Employed persons
+2007,CY,Cyprus,COUNTRY,M,Y15-34,SAL,3.8,,Employees
+2007,CY,Cyprus,COUNTRY,F,Y15-64,EMP,1.7,,Employed persons
+2007,CY,Cyprus,COUNTRY,F,Y15-64,SAL,1.6,,Employees
+2007,CY,Cyprus,COUNTRY,F,Y15-64,SELF,3.0,u,Self-employed persons
+2007,LV,Latvia,COUNTRY,T,Y15-64,EMP,2.2,u,Employed persons
+2007,LV,Latvia,COUNTRY,T,Y15-64,SAL,2.2,u,Employees
+2007,LV,Latvia,COUNTRY,M,Y15-64,EMP,3.6,u,Employed persons
+2007,LV,Latvia,COUNTRY,M,Y15-64,SAL,4.0,u,Employees
+2007,LT,Lithuania,COUNTRY,T,Y15-64,EMP,1.0,u,Employed persons
+2007,LT,Lithuania,COUNTRY,T,Y15-64,SAL,1.0,u,Employees
+2007,LT,Lithuania,COUNTRY,M,Y15-64,EMP,1.4,u,Employed persons
+2007,LT,Lithuania,COUNTRY,M,Y15-64,SAL,1.4,u,Employees
+2007,LU,Luxembourg,COUNTRY,T,Y15-64,EMP,3.4,d,Employed persons
+2007,LU,Luxembourg,COUNTRY,T,Y15-64,SAL,3.7,d,Employees
+2007,LU,Luxembourg,COUNTRY,T,Y15-34,EMP,4.9,d,Employed persons
+2007,LU,Luxembourg,COUNTRY,T,Y15-34,SAL,5.3,d,Employees
+2007,LU,Luxembourg,COUNTRY,M,Y15-64,EMP,3.8,d,Employed persons
+2007,LU,Luxembourg,COUNTRY,M,Y15-64,SAL,4.0,d,Employees
+2007,LU,Luxembourg,COUNTRY,M,Y15-34,EMP,5.2,d,Employed persons
+2007,LU,Luxembourg,COUNTRY,M,Y15-34,SAL,5.5,d,Employees
+2007,LU,Luxembourg,COUNTRY,F,Y15-64,EMP,3.0,d,Employed persons
+2007,LU,Luxembourg,COUNTRY,F,Y15-64,SAL,3.3,d,Employees
+2007,LU,Luxembourg,COUNTRY,F,Y15-34,EMP,4.6,d,Employed persons
+2007,LU,Luxembourg,COUNTRY,F,Y15-34,SAL,5.0,d,Employees
+2007,HU,Hungary,COUNTRY,T,Y15-64,EMP,1.0,d,Employed persons
+2007,HU,Hungary,COUNTRY,T,Y15-64,SAL,1.0,d,Employees
+2007,HU,Hungary,COUNTRY,T,Y15-64,SELF,1.3,d,Self-employed persons
+2007,HU,Hungary,COUNTRY,T,Y15-34,EMP,1.0,d,Employed persons
+2007,HU,Hungary,COUNTRY,T,Y15-34,SAL,1.1,d,Employees
+2007,HU,Hungary,COUNTRY,M,Y15-64,EMP,1.4,d,Employed persons
+2007,HU,Hungary,COUNTRY,M,Y15-64,SAL,1.5,d,Employees
+2007,HU,Hungary,COUNTRY,M,Y15-64,SELF,1.5,d,Self-employed persons
+2007,HU,Hungary,COUNTRY,M,Y15-34,EMP,1.4,d,Employed persons
+2007,HU,Hungary,COUNTRY,M,Y15-34,SAL,1.5,d,Employees
+2007,HU,Hungary,COUNTRY,F,Y15-64,EMP,0.5,d,Employed persons
+2007,HU,Hungary,COUNTRY,F,Y15-64,SAL,0.5,d,Employees
+2007,HU,Hungary,COUNTRY,F,Y15-34,EMP,0.5,du,Employed persons
+2007,MT,Malta,COUNTRY,T,Y15-64,EMP,3.6,d,Employed persons
+2007,MT,Malta,COUNTRY,T,Y15-64,SAL,3.6,d,Employees
+2007,MT,Malta,COUNTRY,T,Y15-34,EMP,2.9,du,Employed persons
+2007,MT,Malta,COUNTRY,T,Y15-34,SAL,3.0,du,Employees
+2007,MT,Malta,COUNTRY,M,Y15-64,EMP,4.3,d,Employed persons
+2007,MT,Malta,COUNTRY,M,Y15-64,SAL,4.3,d,Employees
+2007,MT,Malta,COUNTRY,M,Y15-34,EMP,4.2,du,Employed persons
+2007,MT,Malta,COUNTRY,M,Y15-34,SAL,4.3,du,Employees
+2007,NL,Netherlands,COUNTRY,T,Y15-64,EMP,2.6,d,Employed persons
+2007,NL,Netherlands,COUNTRY,T,Y15-64,SAL,2.6,d,Employees
+2007,NL,Netherlands,COUNTRY,T,Y15-64,SELF,1.7,d,Self-employed persons
+2007,NL,Netherlands,COUNTRY,T,Y15-34,EMP,3.4,d,Employed persons
+2007,NL,Netherlands,COUNTRY,T,Y15-34,SAL,3.3,d,Employees
+2007,NL,Netherlands,COUNTRY,T,Y15-34,SELF,2.7,d,Self-employed persons
+2007,NL,Netherlands,COUNTRY,M,Y15-64,EMP,3.5,d,Employed persons
+2007,NL,Netherlands,COUNTRY,M,Y15-64,SAL,3.6,d,Employees
+2007,NL,Netherlands,COUNTRY,M,Y15-64,SELF,2.4,d,Self-employed persons
+2007,NL,Netherlands,COUNTRY,M,Y15-34,EMP,4.7,d,Employed persons
+2007,NL,Netherlands,COUNTRY,M,Y15-34,SAL,4.5,d,Employees
+2007,NL,Netherlands,COUNTRY,M,Y15-34,SELF,3.7,d,Self-employed persons
+2007,NL,Netherlands,COUNTRY,F,Y15-64,EMP,1.5,d,Employed persons
+2007,NL,Netherlands,COUNTRY,F,Y15-64,SAL,1.6,d,Employees
+2007,NL,Netherlands,COUNTRY,F,Y15-64,SELF,0.4,du,Self-employed persons
+2007,NL,Netherlands,COUNTRY,F,Y15-34,EMP,1.9,d,Employed persons
+2007,NL,Netherlands,COUNTRY,F,Y15-34,SAL,1.9,d,Employees
+2007,AT,Austria,COUNTRY,T,Y15-64,EMP,5.1,,Employed persons
+2007,AT,Austria,COUNTRY,T,Y15-64,SAL,5.2,,Employees
+2007,AT,Austria,COUNTRY,T,Y15-64,SELF,5.3,,Self-employed persons
+2007,AT,Austria,COUNTRY,T,Y15-34,EMP,6.6,,Employed persons
+2007,AT,Austria,COUNTRY,T,Y15-34,SAL,6.7,,Employees
+2007,AT,Austria,COUNTRY,M,Y15-64,EMP,6.5,,Employed persons
+2007,AT,Austria,COUNTRY,M,Y15-64,SAL,6.6,,Employees
+2007,AT,Austria,COUNTRY,M,Y15-64,SELF,6.3,u,Self-employed persons
+2007,AT,Austria,COUNTRY,M,Y15-34,EMP,8.6,,Employed persons
+2007,AT,Austria,COUNTRY,M,Y15-34,SAL,8.6,,Employees
+2007,AT,Austria,COUNTRY,F,Y15-64,EMP,3.4,,Employed persons
+2007,AT,Austria,COUNTRY,F,Y15-64,SAL,3.4,,Employees
+2007,AT,Austria,COUNTRY,F,Y15-34,EMP,4.2,,Employed persons
+2007,AT,Austria,COUNTRY,F,Y15-34,SAL,4.5,,Employees
+2007,PL,Poland,COUNTRY,T,Y15-64,EMP,1.1,d,Employed persons
+2007,PL,Poland,COUNTRY,T,Y15-64,SAL,1.1,d,Employees
+2007,PL,Poland,COUNTRY,T,Y15-64,SELF,1.5,d,Self-employed persons
+2007,PL,Poland,COUNTRY,T,Y15-34,EMP,1.0,d,Employed persons
+2007,PL,Poland,COUNTRY,T,Y15-34,SAL,1.1,d,Employees
+2007,PL,Poland,COUNTRY,T,Y15-34,SELF,0.8,du,Self-employed persons
+2007,PL,Poland,COUNTRY,M,Y15-64,EMP,1.5,d,Employed persons
+2007,PL,Poland,COUNTRY,M,Y15-64,SAL,1.5,d,Employees
+2007,PL,Poland,COUNTRY,M,Y15-64,SELF,1.6,d,Self-employed persons
+2007,PL,Poland,COUNTRY,M,Y15-34,EMP,1.3,d,Employed persons
+2007,PL,Poland,COUNTRY,M,Y15-34,SAL,1.4,d,Employees
+2007,PL,Poland,COUNTRY,F,Y15-64,EMP,0.7,d,Employed persons
+2007,PL,Poland,COUNTRY,F,Y15-64,SAL,0.7,d,Employees
+2007,PL,Poland,COUNTRY,F,Y15-64,SELF,1.2,du,Self-employed persons
+2007,PL,Poland,COUNTRY,F,Y15-34,EMP,0.6,du,Employed persons
+2007,PL,Poland,COUNTRY,F,Y15-34,SAL,0.7,du,Employees
+2007,PT,Portugal,COUNTRY,T,Y15-64,EMP,3.0,d,Employed persons
+2007,PT,Portugal,COUNTRY,T,Y15-64,SAL,3.2,d,Employees
+2007,PT,Portugal,COUNTRY,T,Y15-64,SELF,3.1,d,Self-employed persons
+2007,PT,Portugal,COUNTRY,T,Y15-34,EMP,3.1,d,Employed persons
+2007,PT,Portugal,COUNTRY,T,Y15-34,SAL,3.6,d,Employees
+2007,PT,Portugal,COUNTRY,M,Y15-64,EMP,4.1,d,Employed persons
+2007,PT,Portugal,COUNTRY,M,Y15-64,SAL,4.4,d,Employees
+2007,PT,Portugal,COUNTRY,M,Y15-64,SELF,4.1,d,Self-employed persons
+2007,PT,Portugal,COUNTRY,M,Y15-34,EMP,4.5,d,Employed persons
+2007,PT,Portugal,COUNTRY,M,Y15-34,SAL,5.0,d,Employees
+2007,PT,Portugal,COUNTRY,F,Y15-64,EMP,1.7,d,Employed persons
+2007,PT,Portugal,COUNTRY,F,Y15-64,SAL,1.9,d,Employees
+2007,PT,Portugal,COUNTRY,F,Y15-34,EMP,1.7,d,Employed persons
+2007,PT,Portugal,COUNTRY,F,Y15-34,SAL,2.0,d,Employees
+2007,RO,Romania,COUNTRY,T,Y15-64,EMP,2.3,d,Employed persons
+2007,RO,Romania,COUNTRY,T,Y15-64,SAL,1.7,d,Employees
+2007,RO,Romania,COUNTRY,T,Y15-64,SELF,4.6,d,Self-employed persons
+2007,RO,Romania,COUNTRY,T,Y15-64,CFAM,2.5,d,Contributing family workers
+2007,RO,Romania,COUNTRY,T,Y15-34,EMP,1.8,d,Employed persons
+2007,RO,Romania,COUNTRY,T,Y15-34,SAL,1.3,d,Employees
+2007,RO,Romania,COUNTRY,T,Y15-34,SELF,4.2,d,Self-employed persons
+2007,RO,Romania,COUNTRY,T,Y15-34,CFAM,2.2,du,Contributing family workers
+2007,RO,Romania,COUNTRY,M,Y15-64,EMP,3.0,d,Employed persons
+2007,RO,Romania,COUNTRY,M,Y15-64,SAL,2.3,d,Employees
+2007,RO,Romania,COUNTRY,M,Y15-64,SELF,5.2,d,Self-employed persons
+2007,RO,Romania,COUNTRY,M,Y15-64,CFAM,3.3,du,Contributing family workers
+2007,RO,Romania,COUNTRY,M,Y15-34,EMP,2.4,d,Employed persons
+2007,RO,Romania,COUNTRY,M,Y15-34,SAL,1.8,d,Employees
+2007,RO,Romania,COUNTRY,M,Y15-34,SELF,4.3,d,Self-employed persons
+2007,RO,Romania,COUNTRY,M,Y15-34,CFAM,3.2,du,Contributing family workers
+2007,RO,Romania,COUNTRY,F,Y15-64,EMP,1.3,d,Employed persons
+2007,RO,Romania,COUNTRY,F,Y15-64,SAL,0.9,d,Employees
+2007,RO,Romania,COUNTRY,F,Y15-64,SELF,2.9,d,Self-employed persons
+2007,RO,Romania,COUNTRY,F,Y15-64,CFAM,2.2,d,Contributing family workers
+2007,RO,Romania,COUNTRY,F,Y15-34,EMP,0.9,d,Employed persons
+2007,RO,Romania,COUNTRY,F,Y15-34,SAL,0.6,du,Employees
+2007,SI,Slovenia,COUNTRY,T,Y15-64,EMP,3.9,d,Employed persons
+2007,SI,Slovenia,COUNTRY,T,Y15-64,SAL,3.8,d,Employees
+2007,SI,Slovenia,COUNTRY,T,Y15-64,SELF,4.9,du,Self-employed persons
+2007,SI,Slovenia,COUNTRY,T,Y15-34,EMP,4.2,d,Employed persons
+2007,SI,Slovenia,COUNTRY,T,Y15-34,SAL,4.1,d,Employees
+2007,SI,Slovenia,COUNTRY,M,Y15-64,EMP,4.7,d,Employed persons
+2007,SI,Slovenia,COUNTRY,M,Y15-64,SAL,4.8,d,Employees
+2007,SI,Slovenia,COUNTRY,M,Y15-64,SELF,5.1,du,Self-employed persons
+2007,SI,Slovenia,COUNTRY,M,Y15-34,EMP,5.4,d,Employed persons
+2007,SI,Slovenia,COUNTRY,M,Y15-34,SAL,5.5,du,Employees
+2007,SI,Slovenia,COUNTRY,F,Y15-64,EMP,2.9,d,Employed persons
+2007,SI,Slovenia,COUNTRY,F,Y15-64,SAL,2.7,du,Employees
+2007,SI,Slovenia,COUNTRY,F,Y15-64,SELF,4.3,du,Self-employed persons
+2007,SI,Slovenia,COUNTRY,F,Y15-34,EMP,2.6,du,Employed persons
+2007,SI,Slovenia,COUNTRY,F,Y15-34,SAL,2.5,du,Employees
+2007,SK,Slovakia,COUNTRY,T,Y15-64,EMP,1.6,d,Employed persons
+2007,SK,Slovakia,COUNTRY,T,Y15-64,SAL,1.5,d,Employees
+2007,SK,Slovakia,COUNTRY,T,Y15-64,SELF,3.0,d,Self-employed persons
+2007,SK,Slovakia,COUNTRY,T,Y15-34,EMP,1.6,d,Employed persons
+2007,SK,Slovakia,COUNTRY,T,Y15-34,SAL,1.4,d,Employees
+2007,SK,Slovakia,COUNTRY,T,Y15-34,SELF,3.7,du,Self-employed persons
+2007,SK,Slovakia,COUNTRY,M,Y15-64,EMP,2.4,d,Employed persons
+2007,SK,Slovakia,COUNTRY,M,Y15-64,SAL,2.2,d,Employees
+2007,SK,Slovakia,COUNTRY,M,Y15-64,SELF,3.6,d,Self-employed persons
+2007,SK,Slovakia,COUNTRY,M,Y15-34,EMP,2.5,d,Employed persons
+2007,SK,Slovakia,COUNTRY,M,Y15-34,SAL,2.1,d,Employees
+2007,SK,Slovakia,COUNTRY,M,Y15-34,SELF,4.1,du,Self-employed persons
+2007,SK,Slovakia,COUNTRY,F,Y15-64,EMP,0.7,d,Employed persons
+2007,SK,Slovakia,COUNTRY,F,Y15-64,SAL,0.7,d,Employees
+2007,FI,Finland,COUNTRY,T,Y15-64,EMP,6.3,,Employed persons
+2007,FI,Finland,COUNTRY,T,Y15-64,SAL,6.8,,Employees
+2007,FI,Finland,COUNTRY,T,Y15-64,SELF,8.6,,Self-employed persons
+2007,FI,Finland,COUNTRY,T,Y15-34,EMP,6.3,,Employed persons
+2007,FI,Finland,COUNTRY,T,Y15-34,SAL,7.6,,Employees
+2007,FI,Finland,COUNTRY,T,Y15-34,SELF,8.4,,Self-employed persons
+2007,FI,Finland,COUNTRY,M,Y15-64,EMP,7.7,,Employed persons
+2007,FI,Finland,COUNTRY,M,Y15-64,SAL,8.4,,Employees
+2007,FI,Finland,COUNTRY,M,Y15-64,SELF,9.5,,Self-employed persons
+2007,FI,Finland,COUNTRY,M,Y15-34,EMP,7.6,,Employed persons
+2007,FI,Finland,COUNTRY,M,Y15-34,SAL,9.0,,Employees
+2007,FI,Finland,COUNTRY,M,Y15-34,SELF,11.4,u,Self-employed persons
+2007,FI,Finland,COUNTRY,F,Y15-64,EMP,4.7,,Employed persons
+2007,FI,Finland,COUNTRY,F,Y15-64,SAL,5.2,,Employees
+2007,FI,Finland,COUNTRY,F,Y15-64,SELF,6.4,,Self-employed persons
+2007,FI,Finland,COUNTRY,F,Y15-34,EMP,4.9,,Employed persons
+2007,FI,Finland,COUNTRY,F,Y15-34,SAL,6.1,,Employees
+2007,SE,Sweden,COUNTRY,T,Y15-64,EMP,5.1,d,Employed persons
+2007,SE,Sweden,COUNTRY,T,Y15-64,SAL,6.0,d,Employees
+2007,SE,Sweden,COUNTRY,T,Y15-64,SELF,4.8,d,Self-employed persons
+2007,SE,Sweden,COUNTRY,T,Y15-34,EMP,6.0,d,Employed persons
+2007,SE,Sweden,COUNTRY,T,Y15-34,SAL,7.9,d,Employees
+2007,SE,Sweden,COUNTRY,M,Y15-64,EMP,5.4,d,Employed persons
+2007,SE,Sweden,COUNTRY,M,Y15-64,SAL,6.3,d,Employees
+2007,SE,Sweden,COUNTRY,M,Y15-64,SELF,5.2,d,Self-employed persons
+2007,SE,Sweden,COUNTRY,M,Y15-34,EMP,6.1,d,Employed persons
+2007,SE,Sweden,COUNTRY,M,Y15-34,SAL,8.1,d,Employees
+2007,SE,Sweden,COUNTRY,F,Y15-64,EMP,4.8,d,Employed persons
+2007,SE,Sweden,COUNTRY,F,Y15-64,SAL,5.6,d,Employees
+2007,SE,Sweden,COUNTRY,F,Y15-34,EMP,5.9,d,Employed persons
+2007,SE,Sweden,COUNTRY,F,Y15-34,SAL,7.7,d,Employees
+2007,IS,Iceland,COUNTRY,T,Y15-64,EMP,5.3,,Employed persons
+2007,IS,Iceland,COUNTRY,T,Y15-64,SAL,5.6,,Employees
+2007,IS,Iceland,COUNTRY,T,Y15-34,EMP,7.7,,Employed persons
+2007,IS,Iceland,COUNTRY,T,Y15-34,SAL,8.5,,Employees
+2007,IS,Iceland,COUNTRY,M,Y15-64,EMP,7.1,,Employed persons
+2007,IS,Iceland,COUNTRY,M,Y15-64,SAL,7.8,,Employees
+2007,IS,Iceland,COUNTRY,M,Y15-34,EMP,10.3,,Employed persons
+2007,IS,Iceland,COUNTRY,M,Y15-34,SAL,11.7,,Employees
+2007,IS,Iceland,COUNTRY,F,Y15-64,EMP,3.3,,Employed persons
+2007,IS,Iceland,COUNTRY,F,Y15-64,SAL,3.4,,Employees
+2007,IS,Iceland,COUNTRY,F,Y15-34,EMP,4.5,,Employed persons
+2007,IS,Iceland,COUNTRY,F,Y15-34,SAL,4.8,,Employees
+2007,NO,Norway,COUNTRY,T,Y15-64,EMP,3.1,,Employed persons
+2007,NO,Norway,COUNTRY,T,Y15-64,SAL,3.0,,Employees
+2007,NO,Norway,COUNTRY,T,Y15-64,SELF,4.4,,Self-employed persons
+2007,NO,Norway,COUNTRY,T,Y15-34,EMP,3.9,,Employed persons
+2007,NO,Norway,COUNTRY,T,Y15-34,SAL,3.7,,Employees
+2007,NO,Norway,COUNTRY,T,Y15-34,SELF,4.3,u,Self-employed persons
+2007,NO,Norway,COUNTRY,M,Y15-64,EMP,3.8,,Employed persons
+2007,NO,Norway,COUNTRY,M,Y15-64,SAL,3.6,,Employees
+2007,NO,Norway,COUNTRY,M,Y15-64,SELF,4.9,,Self-employed persons
+2007,NO,Norway,COUNTRY,M,Y15-34,EMP,5.1,,Employed persons
+2007,NO,Norway,COUNTRY,M,Y15-34,SAL,4.9,,Employees
+2007,NO,Norway,COUNTRY,F,Y15-64,EMP,2.4,,Employed persons
+2007,NO,Norway,COUNTRY,F,Y15-64,SAL,2.4,,Employees
+2007,NO,Norway,COUNTRY,F,Y15-34,EMP,2.6,,Employed persons
+2007,NO,Norway,COUNTRY,F,Y15-34,SAL,2.5,,Employees
+2007,UK,United Kingdom,COUNTRY,T,Y15-64,EMP,3.2,,Employed persons
+2007,UK,United Kingdom,COUNTRY,T,Y15-64,SAL,3.2,,Employees
+2007,UK,United Kingdom,COUNTRY,T,Y15-64,SELF,3.1,,Self-employed persons
+2007,UK,United Kingdom,COUNTRY,T,Y15-34,EMP,3.4,,Employed persons
+2007,UK,United Kingdom,COUNTRY,T,Y15-34,SAL,3.4,,Employees
+2007,UK,United Kingdom,COUNTRY,T,Y15-34,SELF,4.3,,Self-employed persons
+2007,UK,United Kingdom,COUNTRY,M,Y15-64,EMP,3.8,,Employed persons
+2007,UK,United Kingdom,COUNTRY,M,Y15-64,SAL,3.8,,Employees
+2007,UK,United Kingdom,COUNTRY,M,Y15-64,SELF,3.7,,Self-employed persons
+2007,UK,United Kingdom,COUNTRY,M,Y15-34,EMP,4.2,,Employed persons
+2007,UK,United Kingdom,COUNTRY,M,Y15-34,SAL,4.2,,Employees
+2007,UK,United Kingdom,COUNTRY,M,Y15-34,SELF,5.0,,Self-employed persons
+2007,UK,United Kingdom,COUNTRY,F,Y15-64,EMP,2.5,,Employed persons
+2007,UK,United Kingdom,COUNTRY,F,Y15-64,SAL,2.6,,Employees
+2007,UK,United Kingdom,COUNTRY,F,Y15-64,SELF,1.6,u,Self-employed persons
+2007,UK,United Kingdom,COUNTRY,F,Y15-34,EMP,2.5,,Employed persons
+2007,UK,United Kingdom,COUNTRY,F,Y15-34,SAL,2.6,,Employees
+2013,EU27_2020,European Union - 27 countries (from 2020),AGG,T,Y15-64,EMP,2.9,,Employed persons
+2013,EU27_2020,European Union - 27 countries (from 2020),AGG,T,Y15-64,SAL,3.2,,Employees
+2013,EU27_2020,European Union - 27 countries (from 2020),AGG,T,Y15-64,SELF,2.5,,Self-employed persons
+2013,EU27_2020,European Union - 27 countries (from 2020),AGG,T,Y15-34,EMP,3.2,,Employed persons
+2013,EU27_2020,European Union - 27 countries (from 2020),AGG,T,Y15-34,SAL,3.6,,Employees
+2013,EU27_2020,European Union - 27 countries (from 2020),AGG,T,Y15-34,SELF,2.6,,Self-employed persons
+2013,EU27_2020,European Union - 27 countries (from 2020),AGG,M,Y15-64,EMP,3.5,,Employed persons
+2013,EU27_2020,European Union - 27 countries (from 2020),AGG,M,Y15-64,SAL,3.9,,Employees
+2013,EU27_2020,European Union - 27 countries (from 2020),AGG,M,Y15-64,SELF,2.9,,Self-employed persons
+2013,EU27_2020,European Union - 27 countries (from 2020),AGG,M,Y15-34,EMP,4.0,,Employed persons
+2013,EU27_2020,European Union - 27 countries (from 2020),AGG,M,Y15-34,SAL,4.5,,Employees
+2013,EU27_2020,European Union - 27 countries (from 2020),AGG,M,Y15-34,SELF,3.0,u,Self-employed persons
+2013,EU27_2020,European Union - 27 countries (from 2020),AGG,F,Y15-64,EMP,2.2,,Employed persons
+2013,EU27_2020,European Union - 27 countries (from 2020),AGG,F,Y15-64,SAL,2.5,,Employees
+2013,EU27_2020,European Union - 27 countries (from 2020),AGG,F,Y15-64,SELF,1.8,,Self-employed persons
+2013,EU27_2020,European Union - 27 countries (from 2020),AGG,F,Y15-34,EMP,2.3,,Employed persons
+2013,EU27_2020,European Union - 27 countries (from 2020),AGG,F,Y15-34,SAL,2.5,,Employees
+2013,EU28,European Union - 28 countries (2013-2020),AGG,T,Y15-64,EMP,3.0,,Employed persons
+2013,EU28,European Union - 28 countries (2013-2020),AGG,T,Y15-64,SAL,3.2,,Employees
+2013,EU28,European Union - 28 countries (2013-2020),AGG,T,Y15-64,SELF,2.6,,Self-employed persons
+2013,EU28,European Union - 28 countries (2013-2020),AGG,T,Y15-34,EMP,3.2,,Employed persons
+2013,EU28,European Union - 28 countries (2013-2020),AGG,T,Y15-34,SAL,3.6,,Employees
+2013,EU28,European Union - 28 countries (2013-2020),AGG,T,Y15-34,SELF,2.8,,Self-employed persons
+2013,EU28,European Union - 28 countries (2013-2020),AGG,M,Y15-64,EMP,3.6,,Employed persons
+2013,EU28,European Union - 28 countries (2013-2020),AGG,M,Y15-64,SAL,3.9,,Employees
+2013,EU28,European Union - 28 countries (2013-2020),AGG,M,Y15-64,SELF,3.0,,Self-employed persons
+2013,EU28,European Union - 28 countries (2013-2020),AGG,M,Y15-34,EMP,4.0,,Employed persons
+2013,EU28,European Union - 28 countries (2013-2020),AGG,M,Y15-34,SAL,4.4,,Employees
+2013,EU28,European Union - 28 countries (2013-2020),AGG,M,Y15-34,SELF,3.2,,Self-employed persons
+2013,EU28,European Union - 28 countries (2013-2020),AGG,F,Y15-64,EMP,2.3,,Employed persons
+2013,EU28,European Union - 28 countries (2013-2020),AGG,F,Y15-64,SAL,2.5,,Employees
+2013,EU28,European Union - 28 countries (2013-2020),AGG,F,Y15-64,SELF,1.8,,Self-employed persons
+2013,EU28,European Union - 28 countries (2013-2020),AGG,F,Y15-34,EMP,2.4,,Employed persons
+2013,EU28,European Union - 28 countries (2013-2020),AGG,F,Y15-34,SAL,2.6,,Employees
+2013,EA19,Euro area - 19 countries  (2015-2022),AGG,T,Y15-64,EMP,3.4,,Employed persons
+2013,EA19,Euro area - 19 countries  (2015-2022),AGG,T,Y15-64,SAL,3.7,,Employees
+2013,EA19,Euro area - 19 countries  (2015-2022),AGG,T,Y15-64,SELF,2.8,,Self-employed persons
+2013,EA19,Euro area - 19 countries  (2015-2022),AGG,T,Y15-34,EMP,3.8,,Employed persons
+2013,EA19,Euro area - 19 countries  (2015-2022),AGG,T,Y15-34,SAL,4.2,,Employees
+2013,EA19,Euro area - 19 countries  (2015-2022),AGG,T,Y15-34,SELF,3.0,u,Self-employed persons
+2013,EA19,Euro area - 19 countries  (2015-2022),AGG,M,Y15-64,EMP,4.1,,Employed persons
+2013,EA19,Euro area - 19 countries  (2015-2022),AGG,M,Y15-64,SAL,4.5,,Employees
+2013,EA19,Euro area - 19 countries  (2015-2022),AGG,M,Y15-64,SELF,3.2,,Self-employed persons
+2013,EA19,Euro area - 19 countries  (2015-2022),AGG,M,Y15-34,EMP,4.7,,Employed persons
+2013,EA19,Euro area - 19 countries  (2015-2022),AGG,M,Y15-34,SAL,5.3,,Employees
+2013,EA19,Euro area - 19 countries  (2015-2022),AGG,M,Y15-34,SELF,3.5,u,Self-employed persons
+2013,EA19,Euro area - 19 countries  (2015-2022),AGG,F,Y15-64,EMP,2.5,,Employed persons
+2013,EA19,Euro area - 19 countries  (2015-2022),AGG,F,Y15-64,SAL,2.8,,Employees
+2013,EA19,Euro area - 19 countries  (2015-2022),AGG,F,Y15-64,SELF,2.0,,Self-employed persons
+2013,EA19,Euro area - 19 countries  (2015-2022),AGG,F,Y15-34,EMP,2.7,,Employed persons
+2013,EA19,Euro area - 19 countries  (2015-2022),AGG,F,Y15-34,SAL,3.0,,Employees
+2013,BE,Belgium,COUNTRY,T,Y15-64,EMP,2.5,,Employed persons
+2013,BE,Belgium,COUNTRY,T,Y15-64,SAL,3.0,,Employees
+2013,BE,Belgium,COUNTRY,T,Y15-64,SELF,1.0,u,Self-employed persons
+2013,BE,Belgium,COUNTRY,T,Y15-34,EMP,2.9,,Employed persons
+2013,BE,Belgium,COUNTRY,T,Y15-34,SAL,3.2,,Employees
+2013,BE,Belgium,COUNTRY,M,Y15-64,EMP,3.1,,Employed persons
+2013,BE,Belgium,COUNTRY,M,Y15-64,SAL,3.8,,Employees
+2013,BE,Belgium,COUNTRY,M,Y15-34,EMP,4.2,,Employed persons
+2013,BE,Belgium,COUNTRY,M,Y15-34,SAL,4.9,,Employees
+2013,BE,Belgium,COUNTRY,F,Y15-64,EMP,1.9,,Employed persons
+2013,BE,Belgium,COUNTRY,F,Y15-64,SAL,2.2,,Employees
+2013,BE,Belgium,COUNTRY,F,Y15-34,EMP,1.3,u,Employed persons
+2013,BE,Belgium,COUNTRY,F,Y15-34,SAL,1.4,u,Employees
+2013,BG,Bulgaria,COUNTRY,T,Y15-64,EMP,0.4,u,Employed persons
+2013,BG,Bulgaria,COUNTRY,T,Y15-64,SAL,0.4,u,Employees
+2013,BG,Bulgaria,COUNTRY,M,Y15-64,EMP,0.5,u,Employed persons
+2013,BG,Bulgaria,COUNTRY,M,Y15-64,SAL,0.6,u,Employees
+2013,CZ,Czechia,COUNTRY,T,Y15-64,EMP,1.8,,Employed persons
+2013,CZ,Czechia,COUNTRY,T,Y15-64,SAL,1.9,,Employees
+2013,CZ,Czechia,COUNTRY,T,Y15-64,SELF,2.4,,Self-employed persons
+2013,CZ,Czechia,COUNTRY,T,Y15-34,EMP,1.8,,Employed persons
+2013,CZ,Czechia,COUNTRY,T,Y15-34,SAL,2.0,,Employees
+2013,CZ,Czechia,COUNTRY,T,Y15-34,SELF,1.4,u,Self-employed persons
+2013,CZ,Czechia,COUNTRY,M,Y15-64,EMP,2.5,,Employed persons
+2013,CZ,Czechia,COUNTRY,M,Y15-64,SAL,2.6,,Employees
+2013,CZ,Czechia,COUNTRY,M,Y15-64,SELF,3.0,,Self-employed persons
+2013,CZ,Czechia,COUNTRY,M,Y15-34,EMP,2.5,,Employed persons
+2013,CZ,Czechia,COUNTRY,M,Y15-34,SAL,2.8,,Employees
+2013,CZ,Czechia,COUNTRY,M,Y15-34,SELF,1.9,u,Self-employed persons
+2013,CZ,Czechia,COUNTRY,F,Y15-64,EMP,0.9,,Employed persons
+2013,CZ,Czechia,COUNTRY,F,Y15-64,SAL,1.0,,Employees
+2013,CZ,Czechia,COUNTRY,F,Y15-64,SELF,0.8,u,Self-employed persons
+2013,CZ,Czechia,COUNTRY,F,Y15-34,EMP,0.7,u,Employed persons
+2013,CZ,Czechia,COUNTRY,F,Y15-34,SAL,0.9,u,Employees
+2013,DK,Denmark,COUNTRY,T,Y15-64,EMP,3.9,,Employed persons
+2013,DK,Denmark,COUNTRY,T,Y15-64,SAL,4.2,,Employees
+2013,DK,Denmark,COUNTRY,T,Y15-64,SELF,2.7,u,Self-employed persons
+2013,DK,Denmark,COUNTRY,T,Y15-34,EMP,4.2,,Employed persons
+2013,DK,Denmark,COUNTRY,T,Y15-34,SAL,4.5,,Employees
+2013,DK,Denmark,COUNTRY,M,Y15-64,EMP,4.2,,Employed persons
+2013,DK,Denmark,COUNTRY,M,Y15-64,SAL,4.5,,Employees
+2013,DK,Denmark,COUNTRY,M,Y15-64,SELF,3.3,u,Self-employed persons
+2013,DK,Denmark,COUNTRY,M,Y15-34,EMP,4.5,,Employed persons
+2013,DK,Denmark,COUNTRY,M,Y15-34,SAL,5.0,,Employees
+2013,DK,Denmark,COUNTRY,F,Y15-64,EMP,3.6,,Employed persons
+2013,DK,Denmark,COUNTRY,F,Y15-64,SAL,3.8,,Employees
+2013,DK,Denmark,COUNTRY,F,Y15-34,EMP,3.9,,Employed persons
+2013,DK,Denmark,COUNTRY,F,Y15-34,SAL,3.9,,Employees
+2013,DE,Germany,COUNTRY,T,Y15-64,EMP,3.4,,Employed persons
+2013,DE,Germany,COUNTRY,T,Y15-64,SAL,3.4,,Employees
+2013,DE,Germany,COUNTRY,T,Y15-64,SELF,3.7,,Self-employed persons
+2013,DE,Germany,COUNTRY,T,Y15-34,EMP,3.4,,Employed persons
+2013,DE,Germany,COUNTRY,T,Y15-34,SAL,3.6,,Employees
+2013,DE,Germany,COUNTRY,M,Y15-64,EMP,4.0,,Employed persons
+2013,DE,Germany,COUNTRY,M,Y15-64,SAL,4.1,,Employees
+2013,DE,Germany,COUNTRY,M,Y15-64,SELF,3.8,,Self-employed persons
+2013,DE,Germany,COUNTRY,M,Y15-34,EMP,4.1,,Employed persons
+2013,DE,Germany,COUNTRY,M,Y15-34,SAL,4.2,,Employees
+2013,DE,Germany,COUNTRY,F,Y15-64,EMP,2.6,,Employed persons
+2013,DE,Germany,COUNTRY,F,Y15-64,SAL,2.7,,Employees
+2013,DE,Germany,COUNTRY,F,Y15-34,EMP,2.7,,Employed persons
+2013,DE,Germany,COUNTRY,F,Y15-34,SAL,2.8,,Employees
+2013,EE,Estonia,COUNTRY,T,Y15-64,EMP,1.3,,Employed persons
+2013,EE,Estonia,COUNTRY,T,Y15-64,SAL,1.4,,Employees
+2013,EE,Estonia,COUNTRY,T,Y15-34,EMP,1.2,u,Employed persons
+2013,EE,Estonia,COUNTRY,T,Y15-34,SAL,1.3,u,Employees
+2013,EE,Estonia,COUNTRY,M,Y15-64,EMP,1.8,,Employed persons
+2013,EE,Estonia,COUNTRY,M,Y15-64,SAL,1.9,u,Employees
+2013,EE,Estonia,COUNTRY,F,Y15-64,EMP,0.9,u,Employed persons
+2013,EE,Estonia,COUNTRY,F,Y15-64,SAL,0.9,u,Employees
+2013,IE,Ireland,COUNTRY,T,Y15-64,EMP,1.5,,Employed persons
+2013,IE,Ireland,COUNTRY,T,Y15-64,SAL,1.5,,Employees
+2013,IE,Ireland,COUNTRY,T,Y15-64,SELF,1.6,,Self-employed persons
+2013,IE,Ireland,COUNTRY,T,Y15-34,EMP,1.6,,Employed persons
+2013,IE,Ireland,COUNTRY,T,Y15-34,SAL,1.6,,Employees
+2013,IE,Ireland,COUNTRY,M,Y15-64,EMP,1.8,,Employed persons
+2013,IE,Ireland,COUNTRY,M,Y15-64,SAL,1.8,,Employees
+2013,IE,Ireland,COUNTRY,M,Y15-64,SELF,1.9,u,Self-employed persons
+2013,IE,Ireland,COUNTRY,M,Y15-34,EMP,1.8,,Employed persons
+2013,IE,Ireland,COUNTRY,M,Y15-34,SAL,1.9,,Employees
+2013,IE,Ireland,COUNTRY,F,Y15-64,EMP,1.2,,Employed persons
+2013,IE,Ireland,COUNTRY,F,Y15-64,SAL,1.3,,Employees
+2013,IE,Ireland,COUNTRY,F,Y15-34,EMP,1.3,,Employed persons
+2013,IE,Ireland,COUNTRY,F,Y15-34,SAL,1.4,,Employees
+2013,EL,Greece,COUNTRY,T,Y15-64,EMP,1.9,,Employed persons
+2013,EL,Greece,COUNTRY,T,Y15-64,SAL,1.8,,Employees
+2013,EL,Greece,COUNTRY,T,Y15-64,SELF,2.5,,Self-employed persons
+2013,EL,Greece,COUNTRY,T,Y15-64,CFAM,1.4,u,Contributing family workers
+2013,EL,Greece,COUNTRY,T,Y15-34,EMP,1.9,,Employed persons
+2013,EL,Greece,COUNTRY,T,Y15-34,SAL,2.0,,Employees
+2013,EL,Greece,COUNTRY,T,Y15-34,SELF,3.0,,Self-employed persons
+2013,EL,Greece,COUNTRY,M,Y15-64,EMP,2.6,,Employed persons
+2013,EL,Greece,COUNTRY,M,Y15-64,SAL,2.6,,Employees
+2013,EL,Greece,COUNTRY,M,Y15-64,SELF,3.1,,Self-employed persons
+2013,EL,Greece,COUNTRY,M,Y15-34,EMP,2.7,,Employed persons
+2013,EL,Greece,COUNTRY,M,Y15-34,SAL,3.0,,Employees
+2013,EL,Greece,COUNTRY,M,Y15-34,SELF,3.4,u,Self-employed persons
+2013,EL,Greece,COUNTRY,F,Y15-64,EMP,0.9,,Employed persons
+2013,EL,Greece,COUNTRY,F,Y15-64,SAL,0.8,,Employees
+2013,EL,Greece,COUNTRY,F,Y15-64,SELF,1.4,u,Self-employed persons
+2013,EL,Greece,COUNTRY,F,Y15-34,EMP,0.9,u,Employed persons
+2013,EL,Greece,COUNTRY,F,Y15-34,SAL,0.8,u,Employees
+2013,ES,Spain,COUNTRY,T,Y15-64,EMP,2.3,,Employed persons
+2013,ES,Spain,COUNTRY,T,Y15-64,SAL,2.9,,Employees
+2013,ES,Spain,COUNTRY,T,Y15-64,SELF,2.0,,Self-employed persons
+2013,ES,Spain,COUNTRY,T,Y15-34,EMP,2.3,,Employed persons
+2013,ES,Spain,COUNTRY,T,Y15-34,SAL,3.0,,Employees
+2013,ES,Spain,COUNTRY,T,Y15-34,SELF,2.3,,Self-employed persons
+2013,ES,Spain,COUNTRY,M,Y15-64,EMP,2.8,,Employed persons
+2013,ES,Spain,COUNTRY,M,Y15-64,SAL,3.5,,Employees
+2013,ES,Spain,COUNTRY,M,Y15-64,SELF,2.3,,Self-employed persons
+2013,ES,Spain,COUNTRY,M,Y15-34,EMP,2.7,,Employed persons
+2013,ES,Spain,COUNTRY,M,Y15-34,SAL,3.5,,Employees
+2013,ES,Spain,COUNTRY,M,Y15-34,SELF,2.7,,Self-employed persons
+2013,ES,Spain,COUNTRY,F,Y15-64,EMP,1.8,,Employed persons
+2013,ES,Spain,COUNTRY,F,Y15-64,SAL,2.3,,Employees
+2013,ES,Spain,COUNTRY,F,Y15-64,SELF,1.3,,Self-employed persons
+2013,ES,Spain,COUNTRY,F,Y15-34,EMP,1.8,,Employed persons
+2013,ES,Spain,COUNTRY,F,Y15-34,SAL,2.4,,Employees
+2013,FR,France,COUNTRY,T,Y15-64,EMP,5.3,,Employed persons
+2013,FR,France,COUNTRY,T,Y15-64,SAL,5.6,,Employees
+2013,FR,France,COUNTRY,T,Y15-64,SELF,3.7,u,Self-employed persons
+2013,FR,France,COUNTRY,T,Y15-34,EMP,6.7,,Employed persons
+2013,FR,France,COUNTRY,T,Y15-34,SAL,7.0,,Employees
+2013,FR,France,COUNTRY,M,Y15-64,EMP,6.4,,Employed persons
+2013,FR,France,COUNTRY,M,Y15-64,SAL,6.9,,Employees
+2013,FR,France,COUNTRY,M,Y15-64,SELF,4.4,u,Self-employed persons
+2013,FR,France,COUNTRY,M,Y15-34,EMP,8.7,,Employed persons
+2013,FR,France,COUNTRY,M,Y15-34,SAL,9.0,,Employees
+2013,FR,France,COUNTRY,F,Y15-64,EMP,4.0,,Employed persons
+2013,FR,France,COUNTRY,F,Y15-64,SAL,4.3,,Employees
+2013,FR,France,COUNTRY,F,Y15-34,EMP,4.6,,Employed persons
+2013,FR,France,COUNTRY,F,Y15-34,SAL,4.9,,Employees
+2013,HR,Croatia,COUNTRY,T,Y15-64,EMP,1.4,u,Employed persons
+2013,HR,Croatia,COUNTRY,T,Y15-64,SAL,1.4,u,Employees
+2013,HR,Croatia,COUNTRY,M,Y15-64,EMP,1.8,u,Employed persons
+2013,HR,Croatia,COUNTRY,M,Y15-64,SAL,1.8,u,Employees
+2013,HR,Croatia,COUNTRY,F,Y15-64,EMP,0.9,u,Employed persons
+2013,HR,Croatia,COUNTRY,F,Y15-64,SAL,0.8,u,Employees
+2013,IT,Italy,COUNTRY,T,Y15-64,EMP,2.1,,Employed persons
+2013,IT,Italy,COUNTRY,T,Y15-64,SAL,2.5,,Employees
+2013,IT,Italy,COUNTRY,T,Y15-64,SELF,1.8,,Self-employed persons
+2013,IT,Italy,COUNTRY,T,Y15-34,EMP,1.9,,Employed persons
+2013,IT,Italy,COUNTRY,T,Y15-34,SAL,2.4,,Employees
+2013,IT,Italy,COUNTRY,T,Y15-34,SELF,1.5,,Self-employed persons
+2013,IT,Italy,COUNTRY,M,Y15-64,EMP,2.7,,Employed persons
+2013,IT,Italy,COUNTRY,M,Y15-64,SAL,3.2,,Employees
+2013,IT,Italy,COUNTRY,M,Y15-64,SELF,2.3,,Self-employed persons
+2013,IT,Italy,COUNTRY,M,Y15-34,EMP,2.6,,Employed persons
+2013,IT,Italy,COUNTRY,M,Y15-34,SAL,3.3,,Employees
+2013,IT,Italy,COUNTRY,M,Y15-34,SELF,2.1,,Self-employed persons
+2013,IT,Italy,COUNTRY,F,Y15-64,EMP,1.4,,Employed persons
+2013,IT,Italy,COUNTRY,F,Y15-64,SAL,1.7,,Employees
+2013,IT,Italy,COUNTRY,F,Y15-64,SELF,0.7,,Self-employed persons
+2013,IT,Italy,COUNTRY,F,Y15-34,EMP,1.0,,Employed persons
+2013,IT,Italy,COUNTRY,F,Y15-34,SAL,1.3,,Employees
+2013,CY,Cyprus,COUNTRY,T,Y15-64,EMP,1.4,,Employed persons
+2013,CY,Cyprus,COUNTRY,T,Y15-64,SAL,1.5,,Employees
+2013,CY,Cyprus,COUNTRY,T,Y15-64,SELF,1.7,u,Self-employed persons
+2013,CY,Cyprus,COUNTRY,T,Y15-34,EMP,1.0,u,Employed persons
+2013,CY,Cyprus,COUNTRY,T,Y15-34,SAL,1.1,u,Employees
+2013,CY,Cyprus,COUNTRY,M,Y15-64,EMP,2.2,,Employed persons
+2013,CY,Cyprus,COUNTRY,M,Y15-64,SAL,2.6,,Employees
+2013,CY,Cyprus,COUNTRY,M,Y15-64,SELF,1.9,u,Self-employed persons
+2013,CY,Cyprus,COUNTRY,M,Y15-34,EMP,1.9,u,Employed persons
+2013,CY,Cyprus,COUNTRY,M,Y15-34,SAL,2.4,u,Employees
+2013,CY,Cyprus,COUNTRY,F,Y15-64,EMP,0.5,u,Employed persons
+2013,CY,Cyprus,COUNTRY,F,Y15-64,SAL,0.5,u,Employees
+2013,LV,Latvia,COUNTRY,T,Y15-64,EMP,1.4,,Employed persons
+2013,LV,Latvia,COUNTRY,T,Y15-64,SAL,1.5,,Employees
+2013,LV,Latvia,COUNTRY,M,Y15-64,EMP,2.1,,Employed persons
+2013,LV,Latvia,COUNTRY,M,Y15-64,SAL,2.2,,Employees
+2013,LT,Lithuania,COUNTRY,T,Y15-64,EMP,1.2,,Employed persons
+2013,LT,Lithuania,COUNTRY,T,Y15-64,SAL,1.2,,Employees
+2013,LT,Lithuania,COUNTRY,M,Y15-64,EMP,1.9,,Employed persons
+2013,LT,Lithuania,COUNTRY,M,Y15-64,SAL,2.0,,Employees
+2013,LU,Luxembourg,COUNTRY,T,Y15-64,EMP,3.9,,Employed persons
+2013,LU,Luxembourg,COUNTRY,T,Y15-64,SAL,4.0,,Employees
+2013,LU,Luxembourg,COUNTRY,T,Y15-64,SELF,2.8,u,Self-employed persons
+2013,LU,Luxembourg,COUNTRY,T,Y15-34,EMP,4.9,,Employed persons
+2013,LU,Luxembourg,COUNTRY,T,Y15-34,SAL,5.1,,Employees
+2013,LU,Luxembourg,COUNTRY,M,Y15-64,EMP,4.2,,Employed persons
+2013,LU,Luxembourg,COUNTRY,M,Y15-64,SAL,4.4,,Employees
+2013,LU,Luxembourg,COUNTRY,M,Y15-34,EMP,6.0,,Employed persons
+2013,LU,Luxembourg,COUNTRY,M,Y15-34,SAL,6.1,,Employees
+2013,LU,Luxembourg,COUNTRY,F,Y15-64,EMP,3.4,,Employed persons
+2013,LU,Luxembourg,COUNTRY,F,Y15-64,SAL,3.5,,Employees
+2013,LU,Luxembourg,COUNTRY,F,Y15-34,EMP,3.7,u,Employed persons
+2013,LU,Luxembourg,COUNTRY,F,Y15-34,SAL,3.9,u,Employees
+2013,HU,Hungary,COUNTRY,T,Y15-64,EMP,0.8,,Employed persons
+2013,HU,Hungary,COUNTRY,T,Y15-64,SAL,0.8,,Employees
+2013,HU,Hungary,COUNTRY,T,Y15-64,SELF,0.7,u,Self-employed persons
+2013,HU,Hungary,COUNTRY,T,Y15-34,EMP,0.8,,Employed persons
+2013,HU,Hungary,COUNTRY,T,Y15-34,SAL,0.8,,Employees
+2013,HU,Hungary,COUNTRY,M,Y15-64,EMP,1.1,,Employed persons
+2013,HU,Hungary,COUNTRY,M,Y15-64,SAL,1.1,,Employees
+2013,HU,Hungary,COUNTRY,M,Y15-34,EMP,1.0,,Employed persons
+2013,HU,Hungary,COUNTRY,M,Y15-34,SAL,1.1,,Employees
+2013,HU,Hungary,COUNTRY,F,Y15-64,EMP,0.5,,Employed persons
+2013,HU,Hungary,COUNTRY,F,Y15-64,SAL,0.5,,Employees
+2013,HU,Hungary,COUNTRY,F,Y15-34,EMP,0.5,u,Employed persons
+2013,HU,Hungary,COUNTRY,F,Y15-34,SAL,0.6,u,Employees
+2013,MT,Malta,COUNTRY,T,Y15-64,EMP,1.5,u,Employed persons
+2013,MT,Malta,COUNTRY,T,Y15-64,SAL,1.5,u,Employees
+2013,MT,Malta,COUNTRY,T,Y15-34,EMP,1.7,u,Employed persons
+2013,MT,Malta,COUNTRY,M,Y15-64,EMP,2.1,u,Employed persons
+2013,MT,Malta,COUNTRY,M,Y15-64,SAL,2.2,u,Employees
+2013,AT,Austria,COUNTRY,T,Y15-64,EMP,4.1,,Employed persons
+2013,AT,Austria,COUNTRY,T,Y15-64,SAL,4.3,,Employees
+2013,AT,Austria,COUNTRY,T,Y15-64,SELF,3.6,,Self-employed persons
+2013,AT,Austria,COUNTRY,T,Y15-34,EMP,5.3,,Employed persons
+2013,AT,Austria,COUNTRY,T,Y15-34,SAL,5.7,,Employees
+2013,AT,Austria,COUNTRY,M,Y15-64,EMP,5.4,,Employed persons
+2013,AT,Austria,COUNTRY,M,Y15-64,SAL,5.6,,Employees
+2013,AT,Austria,COUNTRY,M,Y15-64,SELF,4.1,u,Self-employed persons
+2013,AT,Austria,COUNTRY,M,Y15-34,EMP,7.2,,Employed persons
+2013,AT,Austria,COUNTRY,M,Y15-34,SAL,8.0,,Employees
+2013,AT,Austria,COUNTRY,F,Y15-64,EMP,2.7,,Employed persons
+2013,AT,Austria,COUNTRY,F,Y15-64,SAL,2.8,,Employees
+2013,AT,Austria,COUNTRY,F,Y15-34,EMP,3.0,,Employed persons
+2013,AT,Austria,COUNTRY,F,Y15-34,SAL,3.1,,Employees
+2013,PL,Poland,COUNTRY,T,Y15-64,EMP,0.8,,Employed persons
+2013,PL,Poland,COUNTRY,T,Y15-64,SAL,0.9,,Employees
+2013,PL,Poland,COUNTRY,T,Y15-64,SELF,0.9,,Self-employed persons
+2013,PL,Poland,COUNTRY,T,Y15-34,EMP,0.9,,Employed persons
+2013,PL,Poland,COUNTRY,T,Y15-34,SAL,1.0,,Employees
+2013,PL,Poland,COUNTRY,T,Y15-34,SELF,1.1,u,Self-employed persons
+2013,PL,Poland,COUNTRY,M,Y15-64,EMP,1.1,,Employed persons
+2013,PL,Poland,COUNTRY,M,Y15-64,SAL,1.3,,Employees
+2013,PL,Poland,COUNTRY,M,Y15-64,SELF,1.1,,Self-employed persons
+2013,PL,Poland,COUNTRY,M,Y15-34,EMP,1.3,,Employed persons
+2013,PL,Poland,COUNTRY,M,Y15-34,SAL,1.5,,Employees
+2013,PL,Poland,COUNTRY,M,Y15-34,SELF,1.3,u,Self-employed persons
+2013,PL,Poland,COUNTRY,F,Y15-64,EMP,0.5,,Employed persons
+2013,PL,Poland,COUNTRY,F,Y15-64,SAL,0.5,,Employees
+2013,PL,Poland,COUNTRY,F,Y15-64,SELF,0.6,u,Self-employed persons
+2013,PL,Poland,COUNTRY,F,Y15-34,EMP,0.4,u,Employed persons
+2013,PL,Poland,COUNTRY,F,Y15-34,SAL,0.3,u,Employees
+2013,PT,Portugal,COUNTRY,T,Y15-64,EMP,4.0,,Employed persons
+2013,PT,Portugal,COUNTRY,T,Y15-64,SAL,4.6,,Employees
+2013,PT,Portugal,COUNTRY,T,Y15-64,SELF,4.0,,Self-employed persons
+2013,PT,Portugal,COUNTRY,T,Y15-34,EMP,3.7,,Employed persons
+2013,PT,Portugal,COUNTRY,T,Y15-34,SAL,4.4,,Employees
+2013,PT,Portugal,COUNTRY,M,Y15-64,EMP,5.1,,Employed persons
+2013,PT,Portugal,COUNTRY,M,Y15-64,SAL,5.9,,Employees
+2013,PT,Portugal,COUNTRY,M,Y15-64,SELF,4.4,,Self-employed persons
+2013,PT,Portugal,COUNTRY,M,Y15-34,EMP,5.0,,Employed persons
+2013,PT,Portugal,COUNTRY,M,Y15-34,SAL,6.1,,Employees
+2013,PT,Portugal,COUNTRY,F,Y15-64,EMP,2.9,,Employed persons
+2013,PT,Portugal,COUNTRY,F,Y15-64,SAL,3.3,,Employees
+2013,PT,Portugal,COUNTRY,F,Y15-64,SELF,3.5,,Self-employed persons
+2013,PT,Portugal,COUNTRY,F,Y15-34,EMP,2.4,,Employed persons
+2013,PT,Portugal,COUNTRY,F,Y15-34,SAL,2.8,,Employees
+2013,RO,Romania,COUNTRY,T,Y15-64,EMP,1.3,,Employed persons
+2013,RO,Romania,COUNTRY,T,Y15-64,SAL,0.9,,Employees
+2013,RO,Romania,COUNTRY,T,Y15-64,SELF,2.8,,Self-employed persons
+2013,RO,Romania,COUNTRY,T,Y15-64,CFAM,1.8,,Contributing family workers
+2013,RO,Romania,COUNTRY,T,Y15-34,EMP,0.9,,Employed persons
+2013,RO,Romania,COUNTRY,T,Y15-34,SAL,0.9,,Employees
+2013,RO,Romania,COUNTRY,M,Y15-64,EMP,1.7,,Employed persons
+2013,RO,Romania,COUNTRY,M,Y15-64,SAL,1.3,,Employees
+2013,RO,Romania,COUNTRY,M,Y15-64,SELF,3.1,,Self-employed persons
+2013,RO,Romania,COUNTRY,M,Y15-34,EMP,1.3,,Employed persons
+2013,RO,Romania,COUNTRY,M,Y15-34,SAL,1.3,,Employees
+2013,RO,Romania,COUNTRY,F,Y15-64,EMP,0.8,,Employed persons
+2013,RO,Romania,COUNTRY,F,Y15-64,SAL,0.4,u,Employees
+2013,RO,Romania,COUNTRY,F,Y15-64,SELF,2.1,u,Self-employed persons
+2013,RO,Romania,COUNTRY,F,Y15-64,CFAM,1.8,u,Contributing family workers
+2013,SI,Slovenia,COUNTRY,T,Y15-64,EMP,2.6,,Employed persons
+2013,SI,Slovenia,COUNTRY,T,Y15-64,SAL,2.5,,Employees
+2013,SI,Slovenia,COUNTRY,T,Y15-64,SELF,2.3,u,Self-employed persons
+2013,SI,Slovenia,COUNTRY,T,Y15-34,EMP,2.6,u,Employed persons
+2013,SI,Slovenia,COUNTRY,T,Y15-34,SAL,2.2,u,Employees
+2013,SI,Slovenia,COUNTRY,M,Y15-64,EMP,3.3,,Employed persons
+2013,SI,Slovenia,COUNTRY,M,Y15-64,SAL,3.1,,Employees
+2013,SI,Slovenia,COUNTRY,M,Y15-64,SELF,2.7,u,Self-employed persons
+2013,SI,Slovenia,COUNTRY,M,Y15-34,EMP,3.5,u,Employed persons
+2013,SI,Slovenia,COUNTRY,M,Y15-34,SAL,3.2,u,Employees
+2013,SI,Slovenia,COUNTRY,F,Y15-64,EMP,1.8,u,Employed persons
+2013,SI,Slovenia,COUNTRY,F,Y15-64,SAL,1.7,u,Employees
+2013,SI,Slovenia,COUNTRY,F,Y15-34,EMP,1.5,u,Employed persons
+2013,SI,Slovenia,COUNTRY,F,Y15-34,SAL,1.1,u,Employees
+2013,SK,Slovakia,COUNTRY,T,Y15-64,EMP,2.8,,Employed persons
+2013,SK,Slovakia,COUNTRY,T,Y15-64,SAL,2.9,,Employees
+2013,SK,Slovakia,COUNTRY,T,Y15-64,SELF,3.3,,Self-employed persons
+2013,SK,Slovakia,COUNTRY,T,Y15-34,EMP,2.3,,Employed persons
+2013,SK,Slovakia,COUNTRY,T,Y15-34,SAL,2.4,,Employees
+2013,SK,Slovakia,COUNTRY,M,Y15-64,EMP,4.0,,Employed persons
+2013,SK,Slovakia,COUNTRY,M,Y15-64,SAL,4.1,,Employees
+2013,SK,Slovakia,COUNTRY,M,Y15-64,SELF,4.2,,Self-employed persons
+2013,SK,Slovakia,COUNTRY,M,Y15-34,EMP,3.2,,Employed persons
+2013,SK,Slovakia,COUNTRY,M,Y15-34,SAL,3.4,,Employees
+2013,SK,Slovakia,COUNTRY,F,Y15-64,EMP,1.4,,Employed persons
+2013,SK,Slovakia,COUNTRY,F,Y15-64,SAL,1.5,,Employees
+2013,SK,Slovakia,COUNTRY,F,Y15-34,EMP,0.8,u,Employed persons
+2013,SK,Slovakia,COUNTRY,F,Y15-34,SAL,1.0,u,Employees
+2013,FI,Finland,COUNTRY,T,Y15-64,EMP,8.5,,Employed persons
+2013,FI,Finland,COUNTRY,T,Y15-64,SAL,9.4,,Employees
+2013,FI,Finland,COUNTRY,T,Y15-64,SELF,11.1,,Self-employed persons
+2013,FI,Finland,COUNTRY,T,Y15-34,EMP,9.5,,Employed persons
+2013,FI,Finland,COUNTRY,T,Y15-34,SAL,11.3,,Employees
+2013,FI,Finland,COUNTRY,T,Y15-34,SELF,14.3,,Self-employed persons
+2013,FI,Finland,COUNTRY,M,Y15-64,EMP,9.7,,Employed persons
+2013,FI,Finland,COUNTRY,M,Y15-64,SAL,10.5,,Employees
+2013,FI,Finland,COUNTRY,M,Y15-64,SELF,12.4,,Self-employed persons
+2013,FI,Finland,COUNTRY,M,Y15-34,EMP,11.4,,Employed persons
+2013,FI,Finland,COUNTRY,M,Y15-34,SAL,13.3,,Employees
+2013,FI,Finland,COUNTRY,M,Y15-34,SELF,17.4,,Self-employed persons
+2013,FI,Finland,COUNTRY,F,Y15-64,EMP,7.3,,Employed persons
+2013,FI,Finland,COUNTRY,F,Y15-64,SAL,8.4,,Employees
+2013,FI,Finland,COUNTRY,F,Y15-64,SELF,8.2,,Self-employed persons
+2013,FI,Finland,COUNTRY,F,Y15-34,EMP,7.4,,Employed persons
+2013,FI,Finland,COUNTRY,F,Y15-34,SAL,9.2,,Employees
+2013,SE,Sweden,COUNTRY,T,Y15-64,EMP,4.9,,Employed persons
+2013,SE,Sweden,COUNTRY,T,Y15-64,SAL,5.5,,Employees
+2013,SE,Sweden,COUNTRY,T,Y15-64,SELF,5.7,,Self-employed persons
+2013,SE,Sweden,COUNTRY,T,Y15-34,EMP,5.6,,Employed persons
+2013,SE,Sweden,COUNTRY,T,Y15-34,SAL,5.9,,Employees
+2013,SE,Sweden,COUNTRY,T,Y15-34,SELF,9.4,u,Self-employed persons
+2013,SE,Sweden,COUNTRY,M,Y15-64,EMP,5.3,,Employed persons
+2013,SE,Sweden,COUNTRY,M,Y15-64,SAL,5.8,,Employees
+2013,SE,Sweden,COUNTRY,M,Y15-64,SELF,5.9,,Self-employed persons
+2013,SE,Sweden,COUNTRY,M,Y15-34,EMP,6.4,,Employed persons
+2013,SE,Sweden,COUNTRY,M,Y15-34,SAL,6.8,,Employees
+2013,SE,Sweden,COUNTRY,M,Y15-34,SELF,10.2,u,Self-employed persons
+2013,SE,Sweden,COUNTRY,F,Y15-64,EMP,4.5,,Employed persons
+2013,SE,Sweden,COUNTRY,F,Y15-64,SAL,5.1,,Employees
+2013,SE,Sweden,COUNTRY,F,Y15-64,SELF,5.1,u,Self-employed persons
+2013,SE,Sweden,COUNTRY,F,Y15-34,EMP,4.7,,Employed persons
+2013,SE,Sweden,COUNTRY,F,Y15-34,SAL,5.1,,Employees
+2013,NO,Norway,COUNTRY,T,Y15-64,EMP,3.2,,Employed persons
+2013,NO,Norway,COUNTRY,T,Y15-64,SAL,3.2,,Employees
+2013,NO,Norway,COUNTRY,T,Y15-64,SELF,2.7,u,Self-employed persons
+2013,NO,Norway,COUNTRY,T,Y15-34,EMP,4.4,,Employed persons
+2013,NO,Norway,COUNTRY,T,Y15-34,SAL,4.5,,Employees
+2013,NO,Norway,COUNTRY,M,Y15-64,EMP,3.6,,Employed persons
+2013,NO,Norway,COUNTRY,M,Y15-64,SAL,3.8,,Employees
+2013,NO,Norway,COUNTRY,M,Y15-64,SELF,2.2,u,Self-employed persons
+2013,NO,Norway,COUNTRY,M,Y15-34,EMP,5.2,,Employed persons
+2013,NO,Norway,COUNTRY,M,Y15-34,SAL,5.4,,Employees
+2013,NO,Norway,COUNTRY,F,Y15-64,EMP,2.7,,Employed persons
+2013,NO,Norway,COUNTRY,F,Y15-64,SAL,2.6,,Employees
+2013,NO,Norway,COUNTRY,F,Y15-34,EMP,3.6,,Employed persons
+2013,NO,Norway,COUNTRY,F,Y15-34,SAL,3.6,,Employees
+2013,CH,Switzerland,COUNTRY,T,Y15-64,EMP,6.7,,Employed persons
+2013,CH,Switzerland,COUNTRY,T,Y15-64,SAL,7.0,,Employees
+2013,CH,Switzerland,COUNTRY,T,Y15-64,SELF,5.0,,Self-employed persons
+2013,CH,Switzerland,COUNTRY,T,Y15-64,CFAM,1.5,u,Contributing family workers
+2013,CH,Switzerland,COUNTRY,T,Y15-34,EMP,9.3,,Employed persons
+2013,CH,Switzerland,COUNTRY,T,Y15-34,SAL,10.5,,Employees
+2013,CH,Switzerland,COUNTRY,T,Y15-34,SELF,6.6,,Self-employed persons
+2013,CH,Switzerland,COUNTRY,M,Y15-64,EMP,8.5,,Employed persons
+2013,CH,Switzerland,COUNTRY,M,Y15-64,SAL,8.9,,Employees
+2013,CH,Switzerland,COUNTRY,M,Y15-64,SELF,6.9,,Self-employed persons
+2013,CH,Switzerland,COUNTRY,M,Y15-64,CFAM,3.4,u,Contributing family workers
+2013,CH,Switzerland,COUNTRY,M,Y15-34,EMP,12.0,,Employed persons
+2013,CH,Switzerland,COUNTRY,M,Y15-34,SAL,13.8,,Employees
+2013,CH,Switzerland,COUNTRY,M,Y15-34,SELF,8.1,u,Self-employed persons
+2013,CH,Switzerland,COUNTRY,F,Y15-64,EMP,4.6,,Employed persons
+2013,CH,Switzerland,COUNTRY,F,Y15-64,SAL,5.0,,Employees
+2013,CH,Switzerland,COUNTRY,F,Y15-64,SELF,1.8,u,Self-employed persons
+2013,CH,Switzerland,COUNTRY,F,Y15-34,EMP,6.3,,Employed persons
+2013,CH,Switzerland,COUNTRY,F,Y15-34,SAL,7.1,,Employees
+2013,CH,Switzerland,COUNTRY,F,Y15-34,SELF,4.0,u,Self-employed persons
+2013,UK,United Kingdom,COUNTRY,T,Y15-64,EMP,3.2,,Employed persons
+2013,UK,United Kingdom,COUNTRY,T,Y15-64,SAL,3.2,,Employees
+2013,UK,United Kingdom,COUNTRY,T,Y15-64,SELF,3.2,,Self-employed persons
+2013,UK,United Kingdom,COUNTRY,T,Y15-34,EMP,3.5,,Employed persons
+2013,UK,United Kingdom,COUNTRY,T,Y15-34,SAL,3.3,,Employees
+2013,UK,United Kingdom,COUNTRY,T,Y15-34,SELF,3.7,,Self-employed persons
+2013,UK,United Kingdom,COUNTRY,M,Y15-64,EMP,3.6,,Employed persons
+2013,UK,United Kingdom,COUNTRY,M,Y15-64,SAL,3.5,,Employees
+2013,UK,United Kingdom,COUNTRY,M,Y15-64,SELF,3.8,,Self-employed persons
+2013,UK,United Kingdom,COUNTRY,M,Y15-34,EMP,4.0,,Employed persons
+2013,UK,United Kingdom,COUNTRY,M,Y15-34,SAL,3.9,,Employees
+2013,UK,United Kingdom,COUNTRY,M,Y15-34,SELF,4.1,,Self-employed persons
+2013,UK,United Kingdom,COUNTRY,F,Y15-64,EMP,2.8,,Employed persons
+2013,UK,United Kingdom,COUNTRY,F,Y15-64,SAL,2.9,,Employees
+2013,UK,United Kingdom,COUNTRY,F,Y15-64,SELF,1.8,,Self-employed persons
+2013,UK,United Kingdom,COUNTRY,F,Y15-34,EMP,2.8,,Employed persons
+2013,UK,United Kingdom,COUNTRY,F,Y15-34,SAL,2.8,,Employees
+2013,TR,Türkiye,COUNTRY,T,Y15-64,EMP,2.3,,Employed persons
+2013,TR,Türkiye,COUNTRY,T,Y15-64,SAL,2.9,,Employees
+2013,TR,Türkiye,COUNTRY,T,Y15-64,SELF,2.5,,Self-employed persons
+2013,TR,Türkiye,COUNTRY,T,Y15-64,CFAM,1.6,,Contributing family workers
+2013,TR,Türkiye,COUNTRY,T,Y15-34,EMP,2.1,,Employed persons
+2013,TR,Türkiye,COUNTRY,T,Y15-34,SAL,2.8,,Employees
+2013,TR,Türkiye,COUNTRY,T,Y15-34,SELF,2.2,,Self-employed persons
+2013,TR,Türkiye,COUNTRY,T,Y15-34,CFAM,1.2,,Contributing family workers
+2013,TR,Türkiye,COUNTRY,M,Y15-64,EMP,2.8,,Employed persons
+2013,TR,Türkiye,COUNTRY,M,Y15-64,SAL,3.5,,Employees
+2013,TR,Türkiye,COUNTRY,M,Y15-64,SELF,2.4,,Self-employed persons
+2013,TR,Türkiye,COUNTRY,M,Y15-64,CFAM,1.1,,Contributing family workers
+2013,TR,Türkiye,COUNTRY,M,Y15-34,EMP,2.7,,Employed persons
+2013,TR,Türkiye,COUNTRY,M,Y15-34,SAL,3.5,,Employees
+2013,TR,Türkiye,COUNTRY,M,Y15-34,SELF,2.3,,Self-employed persons
+2013,TR,Türkiye,COUNTRY,M,Y15-34,CFAM,1.0,,Contributing family workers
+2013,TR,Türkiye,COUNTRY,F,Y15-64,EMP,1.3,,Employed persons
+2013,TR,Türkiye,COUNTRY,F,Y15-64,SAL,1.3,,Employees
+2013,TR,Türkiye,COUNTRY,F,Y15-64,SELF,2.8,,Self-employed persons
+2013,TR,Türkiye,COUNTRY,F,Y15-64,CFAM,1.8,,Contributing family workers
+2013,TR,Türkiye,COUNTRY,F,Y15-34,EMP,1.0,,Employed persons
+2013,TR,Türkiye,COUNTRY,F,Y15-34,SAL,1.3,,Employees
+2013,TR,Türkiye,COUNTRY,F,Y15-34,SELF,2.1,,Self-employed persons
+2013,TR,Türkiye,COUNTRY,F,Y15-34,CFAM,1.3,,Contributing family workers
+2020,EU27_2020,European Union - 27 countries (from 2020),AGG,T,Y15-64,EMP,2.3,,Employed persons
+2020,EU27_2020,European Union - 27 countries (from 2020),AGG,T,Y15-64,SAL,2.4,,Employees
+2020,EU27_2020,European Union - 27 countries (from 2020),AGG,T,Y15-64,SELF,1.9,,Self-employed persons
+2020,EU27_2020,European Union - 27 countries (from 2020),AGG,T,Y15-34,EMP,2.7,,Employed persons
+2020,EU27_2020,European Union - 27 countries (from 2020),AGG,T,Y15-34,SAL,2.8,,Employees
+2020,EU27_2020,European Union - 27 countries (from 2020),AGG,T,Y15-34,SELF,2.0,u,Self-employed persons
+2020,EU27_2020,European Union - 27 countries (from 2020),AGG,T,Y15-74,EMP,2.3,,Employed persons
+2020,EU27_2020,European Union - 27 countries (from 2020),AGG,T,Y15-74,SAL,2.4,,Employees
+2020,EU27_2020,European Union - 27 countries (from 2020),AGG,T,Y15-74,SELF,1.9,,Self-employed persons
+2020,EU27_2020,European Union - 27 countries (from 2020),AGG,M,Y15-64,EMP,2.8,,Employed persons
+2020,EU27_2020,European Union - 27 countries (from 2020),AGG,M,Y15-64,SAL,3.0,,Employees
+2020,EU27_2020,European Union - 27 countries (from 2020),AGG,M,Y15-64,SELF,2.2,,Self-employed persons
+2020,EU27_2020,European Union - 27 countries (from 2020),AGG,M,Y15-34,EMP,3.3,,Employed persons
+2020,EU27_2020,European Union - 27 countries (from 2020),AGG,M,Y15-34,SAL,3.5,,Employees
+2020,EU27_2020,European Union - 27 countries (from 2020),AGG,M,Y15-34,SELF,2.4,u,Self-employed persons
+2020,EU27_2020,European Union - 27 countries (from 2020),AGG,M,Y15-74,EMP,2.8,,Employed persons
+2020,EU27_2020,European Union - 27 countries (from 2020),AGG,M,Y15-74,SAL,2.9,,Employees
+2020,EU27_2020,European Union - 27 countries (from 2020),AGG,M,Y15-74,SELF,2.2,,Self-employed persons
+2020,EU27_2020,European Union - 27 countries (from 2020),AGG,F,Y15-64,EMP,1.8,,Employed persons
+2020,EU27_2020,European Union - 27 countries (from 2020),AGG,F,Y15-64,SAL,1.9,,Employees
+2020,EU27_2020,European Union - 27 countries (from 2020),AGG,F,Y15-64,SELF,1.3,,Self-employed persons
+2020,EU27_2020,European Union - 27 countries (from 2020),AGG,F,Y15-34,EMP,1.9,,Employed persons
+2020,EU27_2020,European Union - 27 countries (from 2020),AGG,F,Y15-34,SAL,2.0,,Employees
+2020,EU27_2020,European Union - 27 countries (from 2020),AGG,F,Y15-74,EMP,1.8,,Employed persons
+2020,EU27_2020,European Union - 27 countries (from 2020),AGG,F,Y15-74,SAL,1.9,,Employees
+2020,EU27_2020,European Union - 27 countries (from 2020),AGG,F,Y15-74,SELF,1.3,,Self-employed persons
+2020,EA19,Euro area - 19 countries  (2015-2022),AGG,T,Y15-64,EMP,2.6,,Employed persons
+2020,EA19,Euro area - 19 countries  (2015-2022),AGG,T,Y15-64,SAL,2.7,,Employees
+2020,EA19,Euro area - 19 countries  (2015-2022),AGG,T,Y15-64,SELF,2.0,,Self-employed persons
+2020,EA19,Euro area - 19 countries  (2015-2022),AGG,T,Y15-34,EMP,2.9,,Employed persons
+2020,EA19,Euro area - 19 countries  (2015-2022),AGG,T,Y15-34,SAL,3.0,,Employees
+2020,EA19,Euro area - 19 countries  (2015-2022),AGG,T,Y15-34,SELF,1.9,u,Self-employed persons
+2020,EA19,Euro area - 19 countries  (2015-2022),AGG,T,Y15-74,EMP,2.5,,Employed persons
+2020,EA19,Euro area - 19 countries  (2015-2022),AGG,T,Y15-74,SAL,2.7,,Employees
+2020,EA19,Euro area - 19 countries  (2015-2022),AGG,T,Y15-74,SELF,2.0,,Self-employed persons
+2020,EA19,Euro area - 19 countries  (2015-2022),AGG,M,Y15-64,EMP,3.1,,Employed persons
+2020,EA19,Euro area - 19 countries  (2015-2022),AGG,M,Y15-64,SAL,3.3,,Employees
+2020,EA19,Euro area - 19 countries  (2015-2022),AGG,M,Y15-64,SELF,2.3,,Self-employed persons
+2020,EA19,Euro area - 19 countries  (2015-2022),AGG,M,Y15-34,EMP,3.6,,Employed persons
+2020,EA19,Euro area - 19 countries  (2015-2022),AGG,M,Y15-34,SAL,3.9,,Employees
+2020,EA19,Euro area - 19 countries  (2015-2022),AGG,M,Y15-74,EMP,3.0,,Employed persons
+2020,EA19,Euro area - 19 countries  (2015-2022),AGG,M,Y15-74,SAL,3.3,,Employees
+2020,EA19,Euro area - 19 countries  (2015-2022),AGG,M,Y15-74,SELF,2.3,,Self-employed persons
+2020,EA19,Euro area - 19 countries  (2015-2022),AGG,F,Y15-64,EMP,2.0,,Employed persons
+2020,EA19,Euro area - 19 countries  (2015-2022),AGG,F,Y15-64,SAL,2.1,,Employees
+2020,EA19,Euro area - 19 countries  (2015-2022),AGG,F,Y15-64,SELF,1.4,u,Self-employed persons
+2020,EA19,Euro area - 19 countries  (2015-2022),AGG,F,Y15-34,EMP,2.1,,Employed persons
+2020,EA19,Euro area - 19 countries  (2015-2022),AGG,F,Y15-34,SAL,2.1,,Employees
+2020,EA19,Euro area - 19 countries  (2015-2022),AGG,F,Y15-74,EMP,2.0,,Employed persons
+2020,EA19,Euro area - 19 countries  (2015-2022),AGG,F,Y15-74,SAL,2.0,,Employees
+2020,EA19,Euro area - 19 countries  (2015-2022),AGG,F,Y15-74,SELF,1.4,u,Self-employed persons
+2020,BE,Belgium,COUNTRY,T,Y15-64,EMP,2.4,,Employed persons
+2020,BE,Belgium,COUNTRY,T,Y15-64,SAL,2.5,,Employees
+2020,BE,Belgium,COUNTRY,T,Y15-64,SELF,1.8,,Self-employed persons
+2020,BE,Belgium,COUNTRY,T,Y15-34,EMP,2.6,,Employed persons
+2020,BE,Belgium,COUNTRY,T,Y15-34,SAL,2.7,,Employees
+2020,BE,Belgium,COUNTRY,T,Y15-34,SELF,2.3,u,Self-employed persons
+2020,BE,Belgium,COUNTRY,T,Y15-74,EMP,2.4,,Employed persons
+2020,BE,Belgium,COUNTRY,T,Y15-74,SAL,2.5,,Employees
+2020,BE,Belgium,COUNTRY,T,Y15-74,SELF,1.8,,Self-employed persons
+2020,BE,Belgium,COUNTRY,M,Y15-64,EMP,2.9,,Employed persons
+2020,BE,Belgium,COUNTRY,M,Y15-64,SAL,3.0,,Employees
+2020,BE,Belgium,COUNTRY,M,Y15-64,SELF,2.5,,Self-employed persons
+2020,BE,Belgium,COUNTRY,M,Y15-34,EMP,3.2,,Employed persons
+2020,BE,Belgium,COUNTRY,M,Y15-34,SAL,3.2,,Employees
+2020,BE,Belgium,COUNTRY,M,Y15-34,SELF,3.1,u,Self-employed persons
+2020,BE,Belgium,COUNTRY,M,Y15-74,EMP,2.9,,Employed persons
+2020,BE,Belgium,COUNTRY,M,Y15-74,SAL,3.1,,Employees
+2020,BE,Belgium,COUNTRY,M,Y15-74,SELF,2.4,,Self-employed persons
+2020,BE,Belgium,COUNTRY,F,Y15-64,EMP,1.7,,Employed persons
+2020,BE,Belgium,COUNTRY,F,Y15-64,SAL,1.9,,Employees
+2020,BE,Belgium,COUNTRY,F,Y15-34,EMP,2.0,,Employed persons
+2020,BE,Belgium,COUNTRY,F,Y15-34,SAL,2.2,,Employees
+2020,BE,Belgium,COUNTRY,F,Y15-74,EMP,1.7,,Employed persons
+2020,BE,Belgium,COUNTRY,F,Y15-74,SAL,1.9,,Employees
+2020,BG,Bulgaria,COUNTRY,T,Y15-64,EMP,0.7,,Employed persons
+2020,BG,Bulgaria,COUNTRY,T,Y15-64,SAL,0.7,,Employees
+2020,BG,Bulgaria,COUNTRY,T,Y15-74,EMP,0.7,,Employed persons
+2020,BG,Bulgaria,COUNTRY,T,Y15-74,SAL,0.7,,Employees
+2020,BG,Bulgaria,COUNTRY,M,Y15-64,EMP,1.2,,Employed persons
+2020,BG,Bulgaria,COUNTRY,M,Y15-64,SAL,1.2,,Employees
+2020,BG,Bulgaria,COUNTRY,M,Y15-74,EMP,1.2,,Employed persons
+2020,BG,Bulgaria,COUNTRY,M,Y15-74,SAL,1.2,,Employees
+2020,CZ,Czechia,COUNTRY,T,Y15-64,EMP,2.0,,Employed persons
+2020,CZ,Czechia,COUNTRY,T,Y15-64,SAL,2.0,,Employees
+2020,CZ,Czechia,COUNTRY,T,Y15-64,SELF,2.4,,Self-employed persons
+2020,CZ,Czechia,COUNTRY,T,Y15-34,EMP,1.7,,Employed persons
+2020,CZ,Czechia,COUNTRY,T,Y15-34,SAL,1.7,,Employees
+2020,CZ,Czechia,COUNTRY,T,Y15-34,SELF,2.2,u,Self-employed persons
+2020,CZ,Czechia,COUNTRY,T,Y15-74,EMP,2.0,,Employed persons
+2020,CZ,Czechia,COUNTRY,T,Y15-74,SAL,2.0,,Employees
+2020,CZ,Czechia,COUNTRY,T,Y15-74,SELF,2.5,,Self-employed persons
+2020,CZ,Czechia,COUNTRY,M,Y15-64,EMP,2.8,,Employed persons
+2020,CZ,Czechia,COUNTRY,M,Y15-64,SAL,2.6,,Employees
+2020,CZ,Czechia,COUNTRY,M,Y15-64,SELF,2.9,,Self-employed persons
+2020,CZ,Czechia,COUNTRY,M,Y15-34,EMP,2.4,,Employed persons
+2020,CZ,Czechia,COUNTRY,M,Y15-34,SAL,2.2,,Employees
+2020,CZ,Czechia,COUNTRY,M,Y15-34,SELF,2.6,u,Self-employed persons
+2020,CZ,Czechia,COUNTRY,M,Y15-74,EMP,2.8,,Employed persons
+2020,CZ,Czechia,COUNTRY,M,Y15-74,SAL,2.6,,Employees
+2020,CZ,Czechia,COUNTRY,M,Y15-74,SELF,3.0,,Self-employed persons
+2020,CZ,Czechia,COUNTRY,F,Y15-64,EMP,1.1,,Employed persons
+2020,CZ,Czechia,COUNTRY,F,Y15-64,SAL,1.2,,Employees
+2020,CZ,Czechia,COUNTRY,F,Y15-64,SELF,1.3,u,Self-employed persons
+2020,CZ,Czechia,COUNTRY,F,Y15-34,EMP,0.7,u,Employed persons
+2020,CZ,Czechia,COUNTRY,F,Y15-34,SAL,0.9,u,Employees
+2020,CZ,Czechia,COUNTRY,F,Y15-74,EMP,1.1,,Employed persons
+2020,CZ,Czechia,COUNTRY,F,Y15-74,SAL,1.2,,Employees
+2020,CZ,Czechia,COUNTRY,F,Y15-74,SELF,1.2,u,Self-employed persons
+2020,DK,Denmark,COUNTRY,T,Y15-64,EMP,2.4,,Employed persons
+2020,DK,Denmark,COUNTRY,T,Y15-64,SAL,2.6,,Employees
+2020,DK,Denmark,COUNTRY,T,Y15-34,EMP,2.7,,Employed persons
+2020,DK,Denmark,COUNTRY,T,Y15-34,SAL,2.9,,Employees
+2020,DK,Denmark,COUNTRY,T,Y15-74,EMP,2.3,,Employed persons
+2020,DK,Denmark,COUNTRY,T,Y15-74,SAL,2.5,,Employees
+2020,DK,Denmark,COUNTRY,M,Y15-64,EMP,2.6,,Employed persons
+2020,DK,Denmark,COUNTRY,M,Y15-64,SAL,2.8,,Employees
+2020,DK,Denmark,COUNTRY,M,Y15-34,EMP,3.1,,Employed persons
+2020,DK,Denmark,COUNTRY,M,Y15-34,SAL,3.3,,Employees
+2020,DK,Denmark,COUNTRY,M,Y15-74,EMP,2.5,,Employed persons
+2020,DK,Denmark,COUNTRY,M,Y15-74,SAL,2.7,,Employees
+2020,DK,Denmark,COUNTRY,F,Y15-64,EMP,2.2,,Employed persons
+2020,DK,Denmark,COUNTRY,F,Y15-64,SAL,2.3,,Employees
+2020,DK,Denmark,COUNTRY,F,Y15-34,EMP,2.2,,Employed persons
+2020,DK,Denmark,COUNTRY,F,Y15-34,SAL,2.5,,Employees
+2020,DK,Denmark,COUNTRY,F,Y15-74,EMP,2.1,,Employed persons
+2020,DK,Denmark,COUNTRY,F,Y15-74,SAL,2.3,,Employees
+2020,DE,Germany,COUNTRY,T,Y15-64,EMP,1.9,,Employed persons
+2020,DE,Germany,COUNTRY,T,Y15-64,SAL,1.9,,Employees
+2020,DE,Germany,COUNTRY,T,Y15-34,EMP,2.4,,Employed persons
+2020,DE,Germany,COUNTRY,T,Y15-34,SAL,2.3,,Employees
+2020,DE,Germany,COUNTRY,T,Y15-74,EMP,1.9,,Employed persons
+2020,DE,Germany,COUNTRY,T,Y15-74,SAL,1.9,,Employees
+2020,DE,Germany,COUNTRY,M,Y15-64,EMP,2.5,,Employed persons
+2020,DE,Germany,COUNTRY,M,Y15-64,SAL,2.6,,Employees
+2020,DE,Germany,COUNTRY,M,Y15-34,EMP,3.1,,Employed persons
+2020,DE,Germany,COUNTRY,M,Y15-34,SAL,3.2,,Employees
+2020,DE,Germany,COUNTRY,M,Y15-74,EMP,2.5,,Employed persons
+2020,DE,Germany,COUNTRY,M,Y15-74,SAL,2.6,,Employees
+2020,DE,Germany,COUNTRY,F,Y15-64,EMP,1.2,,Employed persons
+2020,DE,Germany,COUNTRY,F,Y15-64,SAL,1.2,,Employees
+2020,DE,Germany,COUNTRY,F,Y15-34,EMP,1.5,,Employed persons
+2020,DE,Germany,COUNTRY,F,Y15-34,SAL,1.4,,Employees
+2020,DE,Germany,COUNTRY,F,Y15-74,EMP,1.2,,Employed persons
+2020,DE,Germany,COUNTRY,F,Y15-74,SAL,1.2,,Employees
+2020,EE,Estonia,COUNTRY,T,Y15-64,EMP,1.4,,Employed persons
+2020,EE,Estonia,COUNTRY,T,Y15-64,SAL,1.4,,Employees
+2020,EE,Estonia,COUNTRY,T,Y15-34,EMP,1.2,u,Employed persons
+2020,EE,Estonia,COUNTRY,T,Y15-34,SAL,1.4,u,Employees
+2020,EE,Estonia,COUNTRY,T,Y15-74,EMP,1.3,,Employed persons
+2020,EE,Estonia,COUNTRY,T,Y15-74,SAL,1.3,,Employees
+2020,EE,Estonia,COUNTRY,M,Y15-64,EMP,2.0,,Employed persons
+2020,EE,Estonia,COUNTRY,M,Y15-64,SAL,2.1,,Employees
+2020,EE,Estonia,COUNTRY,M,Y15-34,EMP,1.8,u,Employed persons
+2020,EE,Estonia,COUNTRY,M,Y15-74,EMP,1.9,,Employed persons
+2020,EE,Estonia,COUNTRY,M,Y15-74,SAL,2.0,,Employees
+2020,EE,Estonia,COUNTRY,F,Y15-64,EMP,0.7,u,Employed persons
+2020,EE,Estonia,COUNTRY,F,Y15-74,EMP,0.7,u,Employed persons
+2020,EE,Estonia,COUNTRY,F,Y15-74,SAL,0.7,u,Employees
+2020,IE,Ireland,COUNTRY,T,Y15-64,EMP,1.4,,Employed persons
+2020,IE,Ireland,COUNTRY,T,Y15-64,SAL,1.4,,Employees
+2020,IE,Ireland,COUNTRY,T,Y15-34,EMP,1.4,,Employed persons
+2020,IE,Ireland,COUNTRY,T,Y15-34,SAL,1.6,,Employees
+2020,IE,Ireland,COUNTRY,T,Y15-74,EMP,1.3,,Employed persons
+2020,IE,Ireland,COUNTRY,T,Y15-74,SAL,1.4,,Employees
+2020,IE,Ireland,COUNTRY,T,Y15-74,SELF,1.7,u,Self-employed persons
+2020,IE,Ireland,COUNTRY,M,Y15-64,EMP,1.6,,Employed persons
+2020,IE,Ireland,COUNTRY,M,Y15-64,SAL,1.6,,Employees
+2020,IE,Ireland,COUNTRY,M,Y15-74,EMP,1.6,,Employed persons
+2020,IE,Ireland,COUNTRY,M,Y15-74,SAL,1.6,,Employees
+2020,IE,Ireland,COUNTRY,M,Y15-74,SELF,2.3,u,Self-employed persons
+2020,IE,Ireland,COUNTRY,F,Y15-64,EMP,1.1,,Employed persons
+2020,IE,Ireland,COUNTRY,F,Y15-64,SAL,1.2,,Employees
+2020,IE,Ireland,COUNTRY,F,Y15-34,EMP,1.5,u,Employed persons
+2020,IE,Ireland,COUNTRY,F,Y15-34,SAL,1.8,u,Employees
+2020,IE,Ireland,COUNTRY,F,Y15-74,EMP,1.0,,Employed persons
+2020,IE,Ireland,COUNTRY,F,Y15-74,SAL,1.2,,Employees
+2020,EL,Greece,COUNTRY,T,Y15-64,EMP,2.1,,Employed persons
+2020,EL,Greece,COUNTRY,T,Y15-64,SAL,1.8,,Employees
+2020,EL,Greece,COUNTRY,T,Y15-64,SELF,3.3,,Self-employed persons
+2020,EL,Greece,COUNTRY,T,Y15-64,CFAM,2.7,u,Contributing family workers
+2020,EL,Greece,COUNTRY,T,Y15-34,EMP,1.4,,Employed persons
+2020,EL,Greece,COUNTRY,T,Y15-34,SAL,1.4,,Employees
+2020,EL,Greece,COUNTRY,T,Y15-34,SELF,2.0,u,Self-employed persons
+2020,EL,Greece,COUNTRY,T,Y15-74,EMP,2.1,,Employed persons
+2020,EL,Greece,COUNTRY,T,Y15-74,SAL,1.8,,Employees
+2020,EL,Greece,COUNTRY,T,Y15-74,SELF,3.3,,Self-employed persons
+2020,EL,Greece,COUNTRY,T,Y15-74,CFAM,2.8,u,Contributing family workers
+2020,EL,Greece,COUNTRY,M,Y15-64,EMP,2.8,,Employed persons
+2020,EL,Greece,COUNTRY,M,Y15-64,SAL,2.4,,Employees
+2020,EL,Greece,COUNTRY,M,Y15-64,SELF,4.0,,Self-employed persons
+2020,EL,Greece,COUNTRY,M,Y15-34,EMP,2.0,,Employed persons
+2020,EL,Greece,COUNTRY,M,Y15-34,SAL,2.1,,Employees
+2020,EL,Greece,COUNTRY,M,Y15-34,SELF,2.1,u,Self-employed persons
+2020,EL,Greece,COUNTRY,M,Y15-74,EMP,2.8,,Employed persons
+2020,EL,Greece,COUNTRY,M,Y15-74,SAL,2.4,,Employees
+2020,EL,Greece,COUNTRY,M,Y15-74,SELF,4.0,,Self-employed persons
+2020,EL,Greece,COUNTRY,F,Y15-64,EMP,1.2,,Employed persons
+2020,EL,Greece,COUNTRY,F,Y15-64,SAL,1.1,,Employees
+2020,EL,Greece,COUNTRY,F,Y15-64,SELF,1.8,,Self-employed persons
+2020,EL,Greece,COUNTRY,F,Y15-64,CFAM,2.8,u,Contributing family workers
+2020,EL,Greece,COUNTRY,F,Y15-34,EMP,0.7,u,Employed persons
+2020,EL,Greece,COUNTRY,F,Y15-34,SAL,0.6,u,Employees
+2020,EL,Greece,COUNTRY,F,Y15-74,EMP,1.2,,Employed persons
+2020,EL,Greece,COUNTRY,F,Y15-74,SAL,1.1,,Employees
+2020,EL,Greece,COUNTRY,F,Y15-74,SELF,1.8,,Self-employed persons
+2020,EL,Greece,COUNTRY,F,Y15-74,CFAM,2.7,u,Contributing family workers
+2020,ES,Spain,COUNTRY,T,Y15-64,EMP,2.4,,Employed persons
+2020,ES,Spain,COUNTRY,T,Y15-64,SAL,2.6,,Employees
+2020,ES,Spain,COUNTRY,T,Y15-64,SELF,2.0,,Self-employed persons
+2020,ES,Spain,COUNTRY,T,Y15-34,EMP,1.8,,Employed persons
+2020,ES,Spain,COUNTRY,T,Y15-34,SAL,2.3,,Employees
+2020,ES,Spain,COUNTRY,T,Y15-34,SELF,1.6,u,Self-employed persons
+2020,ES,Spain,COUNTRY,T,Y15-74,EMP,2.4,,Employed persons
+2020,ES,Spain,COUNTRY,T,Y15-74,SAL,2.6,,Employees
+2020,ES,Spain,COUNTRY,T,Y15-74,SELF,2.0,,Self-employed persons
+2020,ES,Spain,COUNTRY,M,Y15-64,EMP,2.9,,Employed persons
+2020,ES,Spain,COUNTRY,M,Y15-64,SAL,3.1,,Employees
+2020,ES,Spain,COUNTRY,M,Y15-64,SELF,2.1,,Self-employed persons
+2020,ES,Spain,COUNTRY,M,Y15-34,EMP,2.3,,Employed persons
+2020,ES,Spain,COUNTRY,M,Y15-34,SAL,2.7,,Employees
+2020,ES,Spain,COUNTRY,M,Y15-34,SELF,2.2,u,Self-employed persons
+2020,ES,Spain,COUNTRY,M,Y15-74,EMP,2.8,,Employed persons
+2020,ES,Spain,COUNTRY,M,Y15-74,SAL,3.1,,Employees
+2020,ES,Spain,COUNTRY,M,Y15-74,SELF,2.1,,Self-employed persons
+2020,ES,Spain,COUNTRY,F,Y15-64,EMP,1.9,,Employed persons
+2020,ES,Spain,COUNTRY,F,Y15-64,SAL,2.0,,Employees
+2020,ES,Spain,COUNTRY,F,Y15-64,SELF,1.8,,Self-employed persons
+2020,ES,Spain,COUNTRY,F,Y15-34,EMP,1.4,,Employed persons
+2020,ES,Spain,COUNTRY,F,Y15-34,SAL,1.8,,Employees
+2020,ES,Spain,COUNTRY,F,Y15-74,EMP,1.9,,Employed persons
+2020,ES,Spain,COUNTRY,F,Y15-74,SAL,2.0,,Employees
+2020,ES,Spain,COUNTRY,F,Y15-74,SELF,1.8,,Self-employed persons
+2020,FR,France,COUNTRY,T,Y15-64,EMP,4.6,,Employed persons
+2020,FR,France,COUNTRY,T,Y15-64,SAL,4.7,,Employees
+2020,FR,France,COUNTRY,T,Y15-64,SELF,3.7,,Self-employed persons
+2020,FR,France,COUNTRY,T,Y15-34,EMP,5.7,,Employed persons
+2020,FR,France,COUNTRY,T,Y15-34,SAL,5.9,,Employees
+2020,FR,France,COUNTRY,T,Y15-74,EMP,4.5,,Employed persons
+2020,FR,France,COUNTRY,T,Y15-74,SAL,4.7,,Employees
+2020,FR,France,COUNTRY,T,Y15-74,SELF,3.6,,Self-employed persons
+2020,FR,France,COUNTRY,M,Y15-64,EMP,5.3,,Employed persons
+2020,FR,France,COUNTRY,M,Y15-64,SAL,5.5,,Employees
+2020,FR,France,COUNTRY,M,Y15-64,SELF,4.3,u,Self-employed persons
+2020,FR,France,COUNTRY,M,Y15-34,EMP,7.1,,Employed persons
+2020,FR,France,COUNTRY,M,Y15-34,SAL,7.3,,Employees
+2020,FR,France,COUNTRY,M,Y15-74,EMP,5.2,,Employed persons
+2020,FR,France,COUNTRY,M,Y15-74,SAL,5.5,,Employees
+2020,FR,France,COUNTRY,M,Y15-74,SELF,4.1,u,Self-employed persons
+2020,FR,France,COUNTRY,F,Y15-64,EMP,3.9,,Employed persons
+2020,FR,France,COUNTRY,F,Y15-64,SAL,4.0,,Employees
+2020,FR,France,COUNTRY,F,Y15-34,EMP,4.2,,Employed persons
+2020,FR,France,COUNTRY,F,Y15-34,SAL,4.3,,Employees
+2020,FR,France,COUNTRY,F,Y15-74,EMP,3.8,,Employed persons
+2020,FR,France,COUNTRY,F,Y15-74,SAL,4.0,,Employees
+2020,HR,Croatia,COUNTRY,T,Y15-64,EMP,1.0,u,Employed persons
+2020,HR,Croatia,COUNTRY,T,Y15-64,SAL,1.0,u,Employees
+2020,HR,Croatia,COUNTRY,T,Y15-34,EMP,1.0,u,Employed persons
+2020,HR,Croatia,COUNTRY,T,Y15-34,SAL,1.0,u,Employees
+2020,HR,Croatia,COUNTRY,T,Y15-74,EMP,1.0,u,Employed persons
+2020,HR,Croatia,COUNTRY,T,Y15-74,SAL,1.0,u,Employees
+2020,HR,Croatia,COUNTRY,M,Y15-64,EMP,1.1,u,Employed persons
+2020,HR,Croatia,COUNTRY,M,Y15-64,SAL,1.0,u,Employees
+2020,HR,Croatia,COUNTRY,M,Y15-74,EMP,1.1,u,Employed persons
+2020,HR,Croatia,COUNTRY,M,Y15-74,SAL,1.0,u,Employees
+2020,HR,Croatia,COUNTRY,F,Y15-64,EMP,0.8,u,Employed persons
+2020,HR,Croatia,COUNTRY,F,Y15-64,SAL,1.0,u,Employees
+2020,HR,Croatia,COUNTRY,F,Y15-74,EMP,0.8,u,Employed persons
+2020,HR,Croatia,COUNTRY,F,Y15-74,SAL,1.0,u,Employees
+2020,IT,Italy,COUNTRY,T,Y15-64,EMP,1.5,,Employed persons
+2020,IT,Italy,COUNTRY,T,Y15-64,SAL,1.8,,Employees
+2020,IT,Italy,COUNTRY,T,Y15-64,SELF,1.0,,Self-employed persons
+2020,IT,Italy,COUNTRY,T,Y15-34,EMP,1.3,,Employed persons
+2020,IT,Italy,COUNTRY,T,Y15-34,SAL,1.6,,Employees
+2020,IT,Italy,COUNTRY,T,Y15-34,SELF,1.1,u,Self-employed persons
+2020,IT,Italy,COUNTRY,T,Y15-74,EMP,1.5,,Employed persons
+2020,IT,Italy,COUNTRY,T,Y15-74,SAL,1.8,,Employees
+2020,IT,Italy,COUNTRY,T,Y15-74,SELF,1.0,,Self-employed persons
+2020,IT,Italy,COUNTRY,T,Y15-74,CFAM,1.4,u,Contributing family workers
+2020,IT,Italy,COUNTRY,M,Y15-64,EMP,1.8,,Employed persons
+2020,IT,Italy,COUNTRY,M,Y15-64,SAL,2.1,,Employees
+2020,IT,Italy,COUNTRY,M,Y15-64,SELF,1.2,,Self-employed persons
+2020,IT,Italy,COUNTRY,M,Y15-34,EMP,1.6,,Employed persons
+2020,IT,Italy,COUNTRY,M,Y15-34,SAL,2.0,,Employees
+2020,IT,Italy,COUNTRY,M,Y15-34,SELF,1.3,u,Self-employed persons
+2020,IT,Italy,COUNTRY,M,Y15-74,EMP,1.7,,Employed persons
+2020,IT,Italy,COUNTRY,M,Y15-74,SAL,2.1,,Employees
+2020,IT,Italy,COUNTRY,M,Y15-74,SELF,1.2,,Self-employed persons
+2020,IT,Italy,COUNTRY,F,Y15-64,EMP,1.1,,Employed persons
+2020,IT,Italy,COUNTRY,F,Y15-64,SAL,1.3,,Employees
+2020,IT,Italy,COUNTRY,F,Y15-64,SELF,0.7,,Self-employed persons
+2020,IT,Italy,COUNTRY,F,Y15-34,EMP,0.9,,Employed persons
+2020,IT,Italy,COUNTRY,F,Y15-34,SAL,1.1,,Employees
+2020,IT,Italy,COUNTRY,F,Y15-74,EMP,1.1,,Employed persons
+2020,IT,Italy,COUNTRY,F,Y15-74,SAL,1.3,,Employees
+2020,IT,Italy,COUNTRY,F,Y15-74,SELF,0.6,,Self-employed persons
+2020,CY,Cyprus,COUNTRY,T,Y15-64,EMP,1.8,,Employed persons
+2020,CY,Cyprus,COUNTRY,T,Y15-64,SAL,1.6,,Employees
+2020,CY,Cyprus,COUNTRY,T,Y15-64,SELF,2.5,u,Self-employed persons
+2020,CY,Cyprus,COUNTRY,T,Y15-34,EMP,1.2,,Employed persons
+2020,CY,Cyprus,COUNTRY,T,Y15-34,SAL,1.1,u,Employees
+2020,CY,Cyprus,COUNTRY,T,Y15-74,EMP,1.8,,Employed persons
+2020,CY,Cyprus,COUNTRY,T,Y15-74,SAL,1.7,,Employees
+2020,CY,Cyprus,COUNTRY,T,Y15-74,SELF,2.6,u,Self-employed persons
+2020,CY,Cyprus,COUNTRY,M,Y15-64,EMP,2.6,,Employed persons
+2020,CY,Cyprus,COUNTRY,M,Y15-64,SAL,2.3,,Employees
+2020,CY,Cyprus,COUNTRY,M,Y15-64,SELF,3.2,u,Self-employed persons
+2020,CY,Cyprus,COUNTRY,M,Y15-34,EMP,1.8,u,Employed persons
+2020,CY,Cyprus,COUNTRY,M,Y15-34,SAL,1.4,u,Employees
+2020,CY,Cyprus,COUNTRY,M,Y15-74,EMP,2.7,,Employed persons
+2020,CY,Cyprus,COUNTRY,M,Y15-74,SAL,2.3,,Employees
+2020,CY,Cyprus,COUNTRY,M,Y15-74,SELF,3.4,u,Self-employed persons
+2020,CY,Cyprus,COUNTRY,F,Y15-64,EMP,0.9,,Employed persons
+2020,CY,Cyprus,COUNTRY,F,Y15-64,SAL,1.0,,Employees
+2020,CY,Cyprus,COUNTRY,F,Y15-34,EMP,0.7,u,Employed persons
+2020,CY,Cyprus,COUNTRY,F,Y15-34,SAL,0.8,u,Employees
+2020,CY,Cyprus,COUNTRY,F,Y15-74,EMP,0.9,,Employed persons
+2020,CY,Cyprus,COUNTRY,F,Y15-74,SAL,1.0,,Employees
+2020,LV,Latvia,COUNTRY,T,Y15-64,EMP,0.8,,Employed persons
+2020,LV,Latvia,COUNTRY,T,Y15-64,SAL,0.8,,Employees
+2020,LV,Latvia,COUNTRY,T,Y15-34,EMP,1.2,,Employed persons
+2020,LV,Latvia,COUNTRY,T,Y15-34,SAL,1.3,,Employees
+2020,LV,Latvia,COUNTRY,T,Y15-74,EMP,0.8,,Employed persons
+2020,LV,Latvia,COUNTRY,T,Y15-74,SAL,0.8,,Employees
+2020,LV,Latvia,COUNTRY,M,Y15-64,EMP,1.0,,Employed persons
+2020,LV,Latvia,COUNTRY,M,Y15-64,SAL,1.0,,Employees
+2020,LV,Latvia,COUNTRY,M,Y15-34,EMP,1.5,u,Employed persons
+2020,LV,Latvia,COUNTRY,M,Y15-34,SAL,1.4,u,Employees
+2020,LV,Latvia,COUNTRY,M,Y15-74,EMP,1.1,,Employed persons
+2020,LV,Latvia,COUNTRY,M,Y15-74,SAL,1.1,,Employees
+2020,LV,Latvia,COUNTRY,F,Y15-64,EMP,0.6,,Employed persons
+2020,LV,Latvia,COUNTRY,F,Y15-64,SAL,0.6,u,Employees
+2020,LV,Latvia,COUNTRY,F,Y15-74,EMP,0.5,,Employed persons
+2020,LV,Latvia,COUNTRY,F,Y15-74,SAL,0.5,u,Employees
+2020,LT,Lithuania,COUNTRY,T,Y15-64,EMP,0.5,,Employed persons
+2020,LT,Lithuania,COUNTRY,T,Y15-64,SAL,0.5,,Employees
+2020,LT,Lithuania,COUNTRY,T,Y15-64,SELF,0.8,u,Self-employed persons
+2020,LT,Lithuania,COUNTRY,T,Y15-74,EMP,0.5,,Employed persons
+2020,LT,Lithuania,COUNTRY,T,Y15-74,SAL,0.5,,Employees
+2020,LT,Lithuania,COUNTRY,T,Y15-74,SELF,0.7,u,Self-employed persons
+2020,LT,Lithuania,COUNTRY,M,Y15-64,EMP,0.7,,Employed persons
+2020,LT,Lithuania,COUNTRY,M,Y15-64,SAL,0.7,u,Employees
+2020,LT,Lithuania,COUNTRY,M,Y15-64,SELF,1.2,u,Self-employed persons
+2020,LT,Lithuania,COUNTRY,M,Y15-74,EMP,0.7,,Employed persons
+2020,LT,Lithuania,COUNTRY,M,Y15-74,SAL,0.6,u,Employees
+2020,LT,Lithuania,COUNTRY,M,Y15-74,SELF,1.2,u,Self-employed persons
+2020,LT,Lithuania,COUNTRY,F,Y15-64,EMP,0.4,u,Employed persons
+2020,LT,Lithuania,COUNTRY,F,Y15-64,SAL,0.4,u,Employees
+2020,LT,Lithuania,COUNTRY,F,Y15-74,EMP,0.4,u,Employed persons
+2020,LT,Lithuania,COUNTRY,F,Y15-74,SAL,0.4,u,Employees
+2020,LU,Luxembourg,COUNTRY,T,Y15-64,EMP,3.4,,Employed persons
+2020,LU,Luxembourg,COUNTRY,T,Y15-64,SAL,3.3,,Employees
+2020,LU,Luxembourg,COUNTRY,T,Y15-64,SELF,3.6,u,Self-employed persons
+2020,LU,Luxembourg,COUNTRY,T,Y15-34,EMP,3.6,,Employed persons
+2020,LU,Luxembourg,COUNTRY,T,Y15-34,SAL,3.4,,Employees
+2020,LU,Luxembourg,COUNTRY,T,Y15-74,EMP,3.4,,Employed persons
+2020,LU,Luxembourg,COUNTRY,T,Y15-74,SAL,3.3,,Employees
+2020,LU,Luxembourg,COUNTRY,T,Y15-74,SELF,3.5,u,Self-employed persons
+2020,LU,Luxembourg,COUNTRY,M,Y15-64,EMP,4.0,,Employed persons
+2020,LU,Luxembourg,COUNTRY,M,Y15-64,SAL,3.8,,Employees
+2020,LU,Luxembourg,COUNTRY,M,Y15-34,EMP,5.0,,Employed persons
+2020,LU,Luxembourg,COUNTRY,M,Y15-34,SAL,4.6,,Employees
+2020,LU,Luxembourg,COUNTRY,M,Y15-74,EMP,3.9,,Employed persons
+2020,LU,Luxembourg,COUNTRY,M,Y15-74,SAL,3.8,,Employees
+2020,LU,Luxembourg,COUNTRY,F,Y15-64,EMP,2.7,,Employed persons
+2020,LU,Luxembourg,COUNTRY,F,Y15-64,SAL,2.7,,Employees
+2020,LU,Luxembourg,COUNTRY,F,Y15-34,EMP,2.1,,Employed persons
+2020,LU,Luxembourg,COUNTRY,F,Y15-34,SAL,2.0,u,Employees
+2020,LU,Luxembourg,COUNTRY,F,Y15-74,EMP,2.7,,Employed persons
+2020,LU,Luxembourg,COUNTRY,F,Y15-74,SAL,2.7,,Employees
+2020,HU,Hungary,COUNTRY,T,Y15-64,EMP,0.7,,Employed persons
+2020,HU,Hungary,COUNTRY,T,Y15-64,SAL,0.7,,Employees
+2020,HU,Hungary,COUNTRY,T,Y15-34,EMP,0.6,,Employed persons
+2020,HU,Hungary,COUNTRY,T,Y15-34,SAL,0.6,,Employees
+2020,HU,Hungary,COUNTRY,T,Y15-74,EMP,0.7,,Employed persons
+2020,HU,Hungary,COUNTRY,T,Y15-74,SAL,0.7,,Employees
+2020,HU,Hungary,COUNTRY,M,Y15-64,EMP,0.8,,Employed persons
+2020,HU,Hungary,COUNTRY,M,Y15-64,SAL,0.8,,Employees
+2020,HU,Hungary,COUNTRY,M,Y15-34,EMP,0.8,,Employed persons
+2020,HU,Hungary,COUNTRY,M,Y15-34,SAL,0.8,,Employees
+2020,HU,Hungary,COUNTRY,M,Y15-74,EMP,0.8,,Employed persons
+2020,HU,Hungary,COUNTRY,M,Y15-74,SAL,0.8,,Employees
+2020,HU,Hungary,COUNTRY,F,Y15-64,EMP,0.5,,Employed persons
+2020,HU,Hungary,COUNTRY,F,Y15-64,SAL,0.5,,Employees
+2020,HU,Hungary,COUNTRY,F,Y15-74,EMP,0.5,,Employed persons
+2020,HU,Hungary,COUNTRY,F,Y15-74,SAL,0.5,,Employees
+2020,MT,Malta,COUNTRY,T,Y15-64,EMP,0.8,,Employed persons
+2020,MT,Malta,COUNTRY,T,Y15-64,SAL,0.9,u,Employees
+2020,MT,Malta,COUNTRY,T,Y15-74,EMP,0.8,,Employed persons
+2020,MT,Malta,COUNTRY,T,Y15-74,SAL,0.8,u,Employees
+2020,MT,Malta,COUNTRY,M,Y15-64,EMP,1.2,u,Employed persons
+2020,MT,Malta,COUNTRY,M,Y15-64,SAL,1.3,u,Employees
+2020,MT,Malta,COUNTRY,M,Y15-74,EMP,1.2,u,Employed persons
+2020,MT,Malta,COUNTRY,M,Y15-74,SAL,1.2,u,Employees
+2020,NL,Netherlands,COUNTRY,T,Y15-64,EMP,1.2,,Employed persons
+2020,NL,Netherlands,COUNTRY,T,Y15-64,SAL,1.2,,Employees
+2020,NL,Netherlands,COUNTRY,T,Y15-64,SELF,1.0,,Self-employed persons
+2020,NL,Netherlands,COUNTRY,T,Y15-34,EMP,1.2,,Employed persons
+2020,NL,Netherlands,COUNTRY,T,Y15-34,SAL,1.2,,Employees
+2020,NL,Netherlands,COUNTRY,T,Y15-34,SELF,0.7,u,Self-employed persons
+2020,NL,Netherlands,COUNTRY,T,Y15-74,EMP,1.1,,Employed persons
+2020,NL,Netherlands,COUNTRY,T,Y15-74,SAL,1.2,,Employees
+2020,NL,Netherlands,COUNTRY,T,Y15-74,SELF,0.9,,Self-employed persons
+2020,NL,Netherlands,COUNTRY,M,Y15-64,EMP,1.4,,Employed persons
+2020,NL,Netherlands,COUNTRY,M,Y15-64,SAL,1.5,,Employees
+2020,NL,Netherlands,COUNTRY,M,Y15-64,SELF,1.1,,Self-employed persons
+2020,NL,Netherlands,COUNTRY,M,Y15-34,EMP,1.5,,Employed persons
+2020,NL,Netherlands,COUNTRY,M,Y15-34,SAL,1.6,,Employees
+2020,NL,Netherlands,COUNTRY,M,Y15-34,SELF,0.9,u,Self-employed persons
+2020,NL,Netherlands,COUNTRY,M,Y15-74,EMP,1.4,,Employed persons
+2020,NL,Netherlands,COUNTRY,M,Y15-74,SAL,1.5,,Employees
+2020,NL,Netherlands,COUNTRY,M,Y15-74,SELF,1.1,,Self-employed persons
+2020,NL,Netherlands,COUNTRY,F,Y15-64,EMP,0.9,,Employed persons
+2020,NL,Netherlands,COUNTRY,F,Y15-64,SAL,1.0,,Employees
+2020,NL,Netherlands,COUNTRY,F,Y15-64,SELF,0.7,u,Self-employed persons
+2020,NL,Netherlands,COUNTRY,F,Y15-34,EMP,0.8,,Employed persons
+2020,NL,Netherlands,COUNTRY,F,Y15-34,SAL,0.8,,Employees
+2020,NL,Netherlands,COUNTRY,F,Y15-74,EMP,0.9,,Employed persons
+2020,NL,Netherlands,COUNTRY,F,Y15-74,SAL,0.9,,Employees
+2020,NL,Netherlands,COUNTRY,F,Y15-74,SELF,0.6,u,Self-employed persons
+2020,AT,Austria,COUNTRY,T,Y15-64,EMP,3.6,,Employed persons
+2020,AT,Austria,COUNTRY,T,Y15-64,SAL,3.6,,Employees
+2020,AT,Austria,COUNTRY,T,Y15-64,SELF,3.2,u,Self-employed persons
+2020,AT,Austria,COUNTRY,T,Y15-34,EMP,4.7,,Employed persons
+2020,AT,Austria,COUNTRY,T,Y15-34,SAL,4.8,,Employees
+2020,AT,Austria,COUNTRY,T,Y15-74,EMP,3.5,,Employed persons
+2020,AT,Austria,COUNTRY,T,Y15-74,SAL,3.6,,Employees
+2020,AT,Austria,COUNTRY,T,Y15-74,SELF,3.0,u,Self-employed persons
+2020,AT,Austria,COUNTRY,M,Y15-64,EMP,5.0,,Employed persons
+2020,AT,Austria,COUNTRY,M,Y15-64,SAL,5.1,,Employees
+2020,AT,Austria,COUNTRY,M,Y15-64,SELF,4.0,u,Self-employed persons
+2020,AT,Austria,COUNTRY,M,Y15-34,EMP,6.5,,Employed persons
+2020,AT,Austria,COUNTRY,M,Y15-34,SAL,6.8,,Employees
+2020,AT,Austria,COUNTRY,M,Y15-74,EMP,4.9,,Employed persons
+2020,AT,Austria,COUNTRY,M,Y15-74,SAL,5.1,,Employees
+2020,AT,Austria,COUNTRY,M,Y15-74,SELF,3.8,u,Self-employed persons
+2020,AT,Austria,COUNTRY,F,Y15-64,EMP,2.1,,Employed persons
+2020,AT,Austria,COUNTRY,F,Y15-64,SAL,2.0,,Employees
+2020,AT,Austria,COUNTRY,F,Y15-34,EMP,2.9,,Employed persons
+2020,AT,Austria,COUNTRY,F,Y15-34,SAL,2.6,u,Employees
+2020,AT,Austria,COUNTRY,F,Y15-74,EMP,2.0,,Employed persons
+2020,AT,Austria,COUNTRY,F,Y15-74,SAL,2.0,,Employees
+2020,PL,Poland,COUNTRY,T,Y15-64,EMP,1.2,,Employed persons
+2020,PL,Poland,COUNTRY,T,Y15-64,SAL,1.1,,Employees
+2020,PL,Poland,COUNTRY,T,Y15-64,SELF,1.4,,Self-employed persons
+2020,PL,Poland,COUNTRY,T,Y15-34,EMP,1.4,,Employed persons
+2020,PL,Poland,COUNTRY,T,Y15-34,SAL,1.3,,Employees
+2020,PL,Poland,COUNTRY,T,Y15-34,SELF,1.9,u,Self-employed persons
+2020,PL,Poland,COUNTRY,T,Y15-74,EMP,1.2,,Employed persons
+2020,PL,Poland,COUNTRY,T,Y15-74,SAL,1.1,,Employees
+2020,PL,Poland,COUNTRY,T,Y15-74,SELF,1.4,,Self-employed persons
+2020,PL,Poland,COUNTRY,M,Y15-64,EMP,1.5,,Employed persons
+2020,PL,Poland,COUNTRY,M,Y15-64,SAL,1.5,,Employees
+2020,PL,Poland,COUNTRY,M,Y15-64,SELF,1.6,,Self-employed persons
+2020,PL,Poland,COUNTRY,M,Y15-34,EMP,2.0,,Employed persons
+2020,PL,Poland,COUNTRY,M,Y15-34,SAL,1.8,,Employees
+2020,PL,Poland,COUNTRY,M,Y15-74,EMP,1.5,,Employed persons
+2020,PL,Poland,COUNTRY,M,Y15-74,SAL,1.5,,Employees
+2020,PL,Poland,COUNTRY,M,Y15-74,SELF,1.6,,Self-employed persons
+2020,PL,Poland,COUNTRY,F,Y15-64,EMP,0.7,,Employed persons
+2020,PL,Poland,COUNTRY,F,Y15-64,SAL,0.7,,Employees
+2020,PL,Poland,COUNTRY,F,Y15-34,EMP,0.7,u,Employed persons
+2020,PL,Poland,COUNTRY,F,Y15-34,SAL,0.7,u,Employees
+2020,PL,Poland,COUNTRY,F,Y15-74,EMP,0.7,,Employed persons
+2020,PL,Poland,COUNTRY,F,Y15-74,SAL,0.7,,Employees
+2020,PT,Portugal,COUNTRY,T,Y15-64,EMP,3.2,,Employed persons
+2020,PT,Portugal,COUNTRY,T,Y15-64,SAL,3.4,,Employees
+2020,PT,Portugal,COUNTRY,T,Y15-64,SELF,1.6,,Self-employed persons
+2020,PT,Portugal,COUNTRY,T,Y15-34,EMP,2.8,,Employed persons
+2020,PT,Portugal,COUNTRY,T,Y15-34,SAL,3.0,,Employees
+2020,PT,Portugal,COUNTRY,T,Y15-74,EMP,3.2,,Employed persons
+2020,PT,Portugal,COUNTRY,T,Y15-74,SAL,3.4,,Employees
+2020,PT,Portugal,COUNTRY,T,Y15-74,SELF,1.9,,Self-employed persons
+2020,PT,Portugal,COUNTRY,M,Y15-64,EMP,3.7,,Employed persons
+2020,PT,Portugal,COUNTRY,M,Y15-64,SAL,4.1,,Employees
+2020,PT,Portugal,COUNTRY,M,Y15-64,SELF,2.1,,Self-employed persons
+2020,PT,Portugal,COUNTRY,M,Y15-34,EMP,3.9,,Employed persons
+2020,PT,Portugal,COUNTRY,M,Y15-34,SAL,4.4,,Employees
+2020,PT,Portugal,COUNTRY,M,Y15-74,EMP,3.7,,Employed persons
+2020,PT,Portugal,COUNTRY,M,Y15-74,SAL,4.0,,Employees
+2020,PT,Portugal,COUNTRY,M,Y15-74,SELF,2.4,,Self-employed persons
+2020,PT,Portugal,COUNTRY,F,Y15-64,EMP,2.7,,Employed persons
+2020,PT,Portugal,COUNTRY,F,Y15-64,SAL,2.8,,Employees
+2020,PT,Portugal,COUNTRY,F,Y15-34,EMP,1.8,,Employed persons
+2020,PT,Portugal,COUNTRY,F,Y15-34,SAL,1.6,,Employees
+2020,PT,Portugal,COUNTRY,F,Y15-74,EMP,2.6,,Employed persons
+2020,PT,Portugal,COUNTRY,F,Y15-74,SAL,2.8,,Employees
+2020,RO,Romania,COUNTRY,T,Y15-64,EMP,0.9,,Employed persons
+2020,RO,Romania,COUNTRY,T,Y15-64,SAL,0.8,,Employees
+2020,RO,Romania,COUNTRY,T,Y15-64,SELF,1.8,,Self-employed persons
+2020,RO,Romania,COUNTRY,T,Y15-34,EMP,0.7,,Employed persons
+2020,RO,Romania,COUNTRY,T,Y15-34,SAL,0.5,u,Employees
+2020,RO,Romania,COUNTRY,T,Y15-34,SELF,2.8,u,Self-employed persons
+2020,RO,Romania,COUNTRY,T,Y15-74,EMP,0.9,,Employed persons
+2020,RO,Romania,COUNTRY,T,Y15-74,SAL,0.8,,Employees
+2020,RO,Romania,COUNTRY,T,Y15-74,SELF,1.7,,Self-employed persons
+2020,RO,Romania,COUNTRY,M,Y15-64,EMP,1.3,,Employed persons
+2020,RO,Romania,COUNTRY,M,Y15-64,SAL,1.1,,Employees
+2020,RO,Romania,COUNTRY,M,Y15-64,SELF,2.3,,Self-employed persons
+2020,RO,Romania,COUNTRY,M,Y15-34,EMP,1.1,,Employed persons
+2020,RO,Romania,COUNTRY,M,Y15-34,SAL,0.8,u,Employees
+2020,RO,Romania,COUNTRY,M,Y15-34,SELF,3.7,u,Self-employed persons
+2020,RO,Romania,COUNTRY,M,Y15-74,EMP,1.3,,Employed persons
+2020,RO,Romania,COUNTRY,M,Y15-74,SAL,1.1,,Employees
+2020,RO,Romania,COUNTRY,M,Y15-74,SELF,2.2,,Self-employed persons
+2020,RO,Romania,COUNTRY,F,Y15-64,EMP,0.4,,Employed persons
+2020,RO,Romania,COUNTRY,F,Y15-64,SAL,0.4,,Employees
+2020,RO,Romania,COUNTRY,F,Y15-74,EMP,0.4,,Employed persons
+2020,RO,Romania,COUNTRY,F,Y15-74,SAL,0.4,,Employees
+2020,SI,Slovenia,COUNTRY,T,Y15-64,EMP,1.5,,Employed persons
+2020,SI,Slovenia,COUNTRY,T,Y15-64,SAL,1.5,,Employees
+2020,SI,Slovenia,COUNTRY,T,Y15-64,SELF,2.2,u,Self-employed persons
+2020,SI,Slovenia,COUNTRY,T,Y15-34,EMP,1.7,u,Employed persons
+2020,SI,Slovenia,COUNTRY,T,Y15-34,SAL,1.6,u,Employees
+2020,SI,Slovenia,COUNTRY,T,Y15-74,EMP,1.5,,Employed persons
+2020,SI,Slovenia,COUNTRY,T,Y15-74,SAL,1.5,,Employees
+2020,SI,Slovenia,COUNTRY,T,Y15-74,SELF,2.2,u,Self-employed persons
+2020,SI,Slovenia,COUNTRY,M,Y15-64,EMP,2.0,,Employed persons
+2020,SI,Slovenia,COUNTRY,M,Y15-64,SAL,2.1,u,Employees
+2020,SI,Slovenia,COUNTRY,M,Y15-64,SELF,2.5,u,Self-employed persons
+2020,SI,Slovenia,COUNTRY,M,Y15-34,EMP,2.2,u,Employed persons
+2020,SI,Slovenia,COUNTRY,M,Y15-34,SAL,2.2,u,Employees
+2020,SI,Slovenia,COUNTRY,M,Y15-74,EMP,2.1,,Employed persons
+2020,SI,Slovenia,COUNTRY,M,Y15-74,SAL,2.0,u,Employees
+2020,SI,Slovenia,COUNTRY,M,Y15-74,SELF,2.4,u,Self-employed persons
+2020,SI,Slovenia,COUNTRY,F,Y15-64,EMP,0.9,u,Employed persons
+2020,SI,Slovenia,COUNTRY,F,Y15-64,SAL,0.8,u,Employees
+2020,SI,Slovenia,COUNTRY,F,Y15-34,EMP,1.0,u,Employed persons
+2020,SI,Slovenia,COUNTRY,F,Y15-74,EMP,0.9,u,Employed persons
+2020,SI,Slovenia,COUNTRY,F,Y15-74,SAL,0.8,u,Employees
+2020,SK,Slovakia,COUNTRY,T,Y15-64,EMP,1.6,,Employed persons
+2020,SK,Slovakia,COUNTRY,T,Y15-64,SAL,1.3,,Employees
+2020,SK,Slovakia,COUNTRY,T,Y15-64,SELF,3.1,,Self-employed persons
+2020,SK,Slovakia,COUNTRY,T,Y15-34,EMP,1.1,,Employed persons
+2020,SK,Slovakia,COUNTRY,T,Y15-34,SAL,0.9,u,Employees
+2020,SK,Slovakia,COUNTRY,T,Y15-74,EMP,1.5,,Employed persons
+2020,SK,Slovakia,COUNTRY,T,Y15-74,SAL,1.3,,Employees
+2020,SK,Slovakia,COUNTRY,T,Y15-74,SELF,3.1,,Self-employed persons
+2020,SK,Slovakia,COUNTRY,M,Y15-64,EMP,2.4,,Employed persons
+2020,SK,Slovakia,COUNTRY,M,Y15-64,SAL,2.1,,Employees
+2020,SK,Slovakia,COUNTRY,M,Y15-64,SELF,4.1,,Self-employed persons
+2020,SK,Slovakia,COUNTRY,M,Y15-34,EMP,1.8,,Employed persons
+2020,SK,Slovakia,COUNTRY,M,Y15-34,SAL,1.4,u,Employees
+2020,SK,Slovakia,COUNTRY,M,Y15-74,EMP,2.4,,Employed persons
+2020,SK,Slovakia,COUNTRY,M,Y15-74,SAL,2.1,,Employees
+2020,SK,Slovakia,COUNTRY,M,Y15-74,SELF,4.1,,Self-employed persons
+2020,SK,Slovakia,COUNTRY,F,Y15-64,EMP,0.5,u,Employed persons
+2020,SK,Slovakia,COUNTRY,F,Y15-64,SAL,0.5,u,Employees
+2020,SK,Slovakia,COUNTRY,F,Y15-74,EMP,0.5,u,Employed persons
+2020,SK,Slovakia,COUNTRY,F,Y15-74,SAL,0.5,u,Employees
+2020,FI,Finland,COUNTRY,T,Y15-64,EMP,9.6,,Employed persons
+2020,FI,Finland,COUNTRY,T,Y15-64,SAL,9.8,,Employees
+2020,FI,Finland,COUNTRY,T,Y15-64,SELF,11.5,,Self-employed persons
+2020,FI,Finland,COUNTRY,T,Y15-34,EMP,11.1,,Employed persons
+2020,FI,Finland,COUNTRY,T,Y15-34,SAL,12.5,,Employees
+2020,FI,Finland,COUNTRY,T,Y15-34,SELF,11.1,,Self-employed persons
+2020,FI,Finland,COUNTRY,T,Y15-74,EMP,9.5,,Employed persons
+2020,FI,Finland,COUNTRY,T,Y15-74,SAL,9.8,,Employees
+2020,FI,Finland,COUNTRY,T,Y15-74,SELF,11.2,,Self-employed persons
+2020,FI,Finland,COUNTRY,M,Y15-64,EMP,10.7,,Employed persons
+2020,FI,Finland,COUNTRY,M,Y15-64,SAL,10.6,,Employees
+2020,FI,Finland,COUNTRY,M,Y15-64,SELF,14.1,,Self-employed persons
+2020,FI,Finland,COUNTRY,M,Y15-34,EMP,12.6,,Employed persons
+2020,FI,Finland,COUNTRY,M,Y15-34,SAL,13.8,,Employees
+2020,FI,Finland,COUNTRY,M,Y15-34,SELF,13.7,,Self-employed persons
+2020,FI,Finland,COUNTRY,M,Y15-74,EMP,10.6,,Employed persons
+2020,FI,Finland,COUNTRY,M,Y15-74,SAL,10.6,,Employees
+2020,FI,Finland,COUNTRY,M,Y15-74,SELF,13.7,,Self-employed persons
+2020,FI,Finland,COUNTRY,F,Y15-64,EMP,8.5,,Employed persons
+2020,FI,Finland,COUNTRY,F,Y15-64,SAL,9.1,,Employees
+2020,FI,Finland,COUNTRY,F,Y15-64,SELF,6.9,,Self-employed persons
+2020,FI,Finland,COUNTRY,F,Y15-34,EMP,9.6,,Employed persons
+2020,FI,Finland,COUNTRY,F,Y15-34,SAL,11.1,,Employees
+2020,FI,Finland,COUNTRY,F,Y15-74,EMP,8.3,,Employed persons
+2020,FI,Finland,COUNTRY,F,Y15-74,SAL,9.0,,Employees
+2020,FI,Finland,COUNTRY,F,Y15-74,SELF,6.5,,Self-employed persons
+2020,SE,Sweden,COUNTRY,T,Y15-64,EMP,4.9,,Employed persons
+2020,SE,Sweden,COUNTRY,T,Y15-64,SAL,5.1,,Employees
+2020,SE,Sweden,COUNTRY,T,Y15-34,EMP,6.4,,Employed persons
+2020,SE,Sweden,COUNTRY,T,Y15-34,SAL,6.3,,Employees
+2020,SE,Sweden,COUNTRY,T,Y15-74,EMP,4.8,,Employed persons
+2020,SE,Sweden,COUNTRY,T,Y15-74,SAL,5.1,,Employees
+2020,SE,Sweden,COUNTRY,M,Y15-64,EMP,5.0,,Employed persons
+2020,SE,Sweden,COUNTRY,M,Y15-64,SAL,5.3,,Employees
+2020,SE,Sweden,COUNTRY,M,Y15-34,EMP,6.8,,Employed persons
+2020,SE,Sweden,COUNTRY,M,Y15-34,SAL,6.9,,Employees
+2020,SE,Sweden,COUNTRY,M,Y15-74,EMP,4.9,,Employed persons
+2020,SE,Sweden,COUNTRY,M,Y15-74,SAL,5.3,,Employees
+2020,SE,Sweden,COUNTRY,F,Y15-64,EMP,4.8,,Employed persons
+2020,SE,Sweden,COUNTRY,F,Y15-64,SAL,4.9,,Employees
+2020,SE,Sweden,COUNTRY,F,Y15-34,EMP,5.9,,Employed persons
+2020,SE,Sweden,COUNTRY,F,Y15-34,SAL,5.7,,Employees
+2020,SE,Sweden,COUNTRY,F,Y15-74,EMP,4.7,,Employed persons
+2020,SE,Sweden,COUNTRY,F,Y15-74,SAL,5.0,,Employees
+2020,IS,Iceland,COUNTRY,T,Y15-64,EMP,3.2,,Employed persons
+2020,IS,Iceland,COUNTRY,T,Y15-64,SAL,2.8,,Employees
+2020,IS,Iceland,COUNTRY,T,Y15-34,EMP,3.2,,Employed persons
+2020,IS,Iceland,COUNTRY,T,Y15-34,SAL,2.9,,Employees
+2020,IS,Iceland,COUNTRY,T,Y15-74,EMP,3.2,,Employed persons
+2020,IS,Iceland,COUNTRY,T,Y15-74,SAL,2.7,,Employees
+2020,IS,Iceland,COUNTRY,M,Y15-64,EMP,3.6,,Employed persons
+2020,IS,Iceland,COUNTRY,M,Y15-64,SAL,3.0,,Employees
+2020,IS,Iceland,COUNTRY,M,Y15-34,EMP,2.7,,Employed persons
+2020,IS,Iceland,COUNTRY,M,Y15-74,EMP,3.6,,Employed persons
+2020,IS,Iceland,COUNTRY,M,Y15-74,SAL,2.9,,Employees
+2020,IS,Iceland,COUNTRY,F,Y15-64,EMP,2.8,,Employed persons
+2020,IS,Iceland,COUNTRY,F,Y15-64,SAL,2.6,,Employees
+2020,IS,Iceland,COUNTRY,F,Y15-34,EMP,3.7,,Employed persons
+2020,IS,Iceland,COUNTRY,F,Y15-34,SAL,3.6,,Employees
+2020,IS,Iceland,COUNTRY,F,Y15-74,EMP,2.8,,Employed persons
+2020,IS,Iceland,COUNTRY,F,Y15-74,SAL,2.5,,Employees
+2020,NO,Norway,COUNTRY,T,Y15-64,EMP,3.4,,Employed persons
+2020,NO,Norway,COUNTRY,T,Y15-64,SAL,3.2,,Employees
+2020,NO,Norway,COUNTRY,T,Y15-64,SELF,4.1,u,Self-employed persons
+2020,NO,Norway,COUNTRY,T,Y15-34,EMP,3.9,,Employed persons
+2020,NO,Norway,COUNTRY,T,Y15-34,SAL,3.8,,Employees
+2020,NO,Norway,COUNTRY,T,Y15-74,EMP,3.3,,Employed persons
+2020,NO,Norway,COUNTRY,T,Y15-74,SAL,3.1,,Employees
+2020,NO,Norway,COUNTRY,T,Y15-74,SELF,3.6,u,Self-employed persons
+2020,NO,Norway,COUNTRY,M,Y15-64,EMP,3.9,,Employed persons
+2020,NO,Norway,COUNTRY,M,Y15-64,SAL,3.6,,Employees
+2020,NO,Norway,COUNTRY,M,Y15-34,EMP,4.5,,Employed persons
+2020,NO,Norway,COUNTRY,M,Y15-34,SAL,4.4,,Employees
+2020,NO,Norway,COUNTRY,M,Y15-74,EMP,3.7,,Employed persons
+2020,NO,Norway,COUNTRY,M,Y15-74,SAL,3.5,,Employees
+2020,NO,Norway,COUNTRY,F,Y15-64,EMP,2.9,,Employed persons
+2020,NO,Norway,COUNTRY,F,Y15-64,SAL,2.8,,Employees
+2020,NO,Norway,COUNTRY,F,Y15-34,EMP,3.2,,Employed persons
+2020,NO,Norway,COUNTRY,F,Y15-34,SAL,3.1,,Employees
+2020,NO,Norway,COUNTRY,F,Y15-74,EMP,2.8,,Employed persons
+2020,NO,Norway,COUNTRY,F,Y15-74,SAL,2.7,,Employees
+2020,CH,Switzerland,COUNTRY,T,Y15-64,EMP,7.1,,Employed persons
+2020,CH,Switzerland,COUNTRY,T,Y15-64,SAL,6.9,,Employees
+2020,CH,Switzerland,COUNTRY,T,Y15-64,SELF,6.9,,Self-employed persons
+2020,CH,Switzerland,COUNTRY,T,Y15-64,CFAM,6.9,u,Contributing family workers
+2020,CH,Switzerland,COUNTRY,T,Y15-34,EMP,9.0,,Employed persons
+2020,CH,Switzerland,COUNTRY,T,Y15-34,SAL,8.7,,Employees
+2020,CH,Switzerland,COUNTRY,T,Y15-34,SELF,8.1,,Self-employed persons
+2020,CH,Switzerland,COUNTRY,T,Y15-34,CFAM,7.8,u,Contributing family workers
+2020,CH,Switzerland,COUNTRY,T,Y15-74,EMP,6.9,,Employed persons
+2020,CH,Switzerland,COUNTRY,T,Y15-74,SAL,6.7,,Employees
+2020,CH,Switzerland,COUNTRY,T,Y15-74,SELF,6.3,,Self-employed persons
+2020,CH,Switzerland,COUNTRY,T,Y15-74,CFAM,6.9,,Contributing family workers
+2020,CH,Switzerland,COUNTRY,M,Y15-64,EMP,8.9,,Employed persons
+2020,CH,Switzerland,COUNTRY,M,Y15-64,SAL,8.5,,Employees
+2020,CH,Switzerland,COUNTRY,M,Y15-64,SELF,7.9,,Self-employed persons
+2020,CH,Switzerland,COUNTRY,M,Y15-64,CFAM,9.4,u,Contributing family workers
+2020,CH,Switzerland,COUNTRY,M,Y15-34,EMP,11.5,,Employed persons
+2020,CH,Switzerland,COUNTRY,M,Y15-34,SAL,10.8,,Employees
+2020,CH,Switzerland,COUNTRY,M,Y15-34,SELF,9.0,u,Self-employed persons
+2020,CH,Switzerland,COUNTRY,M,Y15-74,EMP,8.6,,Employed persons
+2020,CH,Switzerland,COUNTRY,M,Y15-74,SAL,8.4,,Employees
+2020,CH,Switzerland,COUNTRY,M,Y15-74,SELF,7.0,,Self-employed persons
+2020,CH,Switzerland,COUNTRY,M,Y15-74,CFAM,10.4,u,Contributing family workers
+2020,CH,Switzerland,COUNTRY,F,Y15-64,EMP,5.2,,Employed persons
+2020,CH,Switzerland,COUNTRY,F,Y15-64,SAL,5.0,,Employees
+2020,CH,Switzerland,COUNTRY,F,Y15-64,SELF,5.4,,Self-employed persons
+2020,CH,Switzerland,COUNTRY,F,Y15-64,CFAM,5.8,u,Contributing family workers
+2020,CH,Switzerland,COUNTRY,F,Y15-34,EMP,6.2,,Employed persons
+2020,CH,Switzerland,COUNTRY,F,Y15-34,SAL,6.4,,Employees
+2020,CH,Switzerland,COUNTRY,F,Y15-34,SELF,6.4,u,Self-employed persons
+2020,CH,Switzerland,COUNTRY,F,Y15-34,CFAM,9.0,u,Contributing family workers
+2020,CH,Switzerland,COUNTRY,F,Y15-74,EMP,5.0,,Employed persons
+2020,CH,Switzerland,COUNTRY,F,Y15-74,SAL,4.9,,Employees
+2020,CH,Switzerland,COUNTRY,F,Y15-74,SELF,5.1,,Self-employed persons
+2020,CH,Switzerland,COUNTRY,F,Y15-74,CFAM,5.0,u,Contributing family workers

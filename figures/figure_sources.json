@@ -1,0 +1,201 @@
+{
+  "generated_from": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段2-LFS教育梯度\\results_stage2.json",
+  "results_sha256": "5a34a64766d6fced9b14899939b5b27571177137983a329f0e32bebd6adb1c34",
+  "figures": {
+    "Figure1": {
+      "png": {
+        "name": "Figure1.png",
+        "bytes": 391461,
+        "sha256": "2e30cf6dfe982ca60e775e27fcdb516f2d07d9b3052624a71599433bd5540c44",
+        "size_px": [
+          3493,
+          3833
+        ],
+        "dpi": [
+          599.9988,
+          599.9988
+        ]
+      },
+      "tif": {
+        "name": "Figure1.tif",
+        "bytes": 909494,
+        "sha256": "99ad2c346d8c1da3f31a0a1a42a2ea326cb5204343d39da3afb4f51b2f22fe54",
+        "size_px": [
+          3493,
+          3833
+        ],
+        "dpi": [
+          600.0,
+          600.0
+        ],
+        "compression": "tiff_lzw"
+      },
+      "source_csv": {
+        "name": "Figure1_source.csv",
+        "bytes": 797,
+        "sha256": "c38a025d0a27efbacdc486948fc485d0d33b0702d7b0ecb4d5c160027cb2fe09"
+      }
+    },
+    "Figure2": {
+      "png": {
+        "name": "Figure2.png",
+        "bytes": 324634,
+        "sha256": "3cda1b29e1e532bed12d0718ef7e2242613368288e908d485406d6644b01c0eb",
+        "size_px": [
+          3740,
+          1898
+        ],
+        "dpi": [
+          599.9988,
+          599.9988
+        ]
+      },
+      "tif": {
+        "name": "Figure2.tif",
+        "bytes": 674840,
+        "sha256": "22302bac2c27e9a9a0802a6813f6cc3eeefed2b7ea073ff88e0a4d008106b5e0",
+        "size_px": [
+          3740,
+          1898
+        ],
+        "dpi": [
+          600.0,
+          600.0
+        ],
+        "compression": "tiff_lzw"
+      },
+      "source_csv": {
+        "name": "Figure2_source.csv",
+        "bytes": 905,
+        "sha256": "ac7d76bc8e9e9517dc96c88879db6d1033b59f7da855e6983cea9369db798f8e"
+      }
+    },
+    "Figure3": {
+      "png": {
+        "name": "Figure3.png",
+        "bytes": 402371,
+        "sha256": "a4b5f2bd0b24e42311c7c42becf7075fb2590d641fa11e6e82f1c00e8353f09c",
+        "size_px": [
+          3847,
+          2010
+        ],
+        "dpi": [
+          599.9988,
+          599.9988
+        ]
+      },
+      "tif": {
+        "name": "Figure3.tif",
+        "bytes": 826776,
+        "sha256": "de009ce11edd519ef4cafaf088d20f9fd31b0404122140503e47e1b5fb36a886",
+        "size_px": [
+          3847,
+          2010
+        ],
+        "dpi": [
+          600.0,
+          600.0
+        ],
+        "compression": "tiff_lzw"
+      },
+      "source_csv": {
+        "name": "Figure3_source.csv",
+        "bytes": 2436,
+        "sha256": "925b9d73da63f1ffdc88459e6cede89edab86e064babedfd664da7193f6bbf17"
+      }
+    }
+  },
+  "key_values": {
+    "education": {
+      "2007": {
+        "n_paired": 23,
+        "median_ED0_2": 4.4,
+        "median_ED5_8": 1.4,
+        "median_diff_pp": 2.6,
+        "q1_diff_pp": 1.9,
+        "q3_diff_pp": 3.8,
+        "boot95_median_diff_pp": [
+          2.3,
+          3.5
+        ],
+        "median_ratio": 2.5556
+      },
+      "2013": {
+        "n_paired": 21,
+        "median_ED0_2": 3.3,
+        "median_ED5_8": 1.6,
+        "median_diff_pp": 2.0,
+        "q1_diff_pp": 1.4,
+        "q3_diff_pp": 2.6,
+        "boot95_median_diff_pp": [
+          1.5,
+          2.4
+        ],
+        "median_ratio": 2.0294
+      },
+      "2020": {
+        "n_paired": 21,
+        "median_ED0_2": 3.6,
+        "median_ED5_8": 1.4,
+        "median_diff_pp": 2.1,
+        "q1_diff_pp": 1.1,
+        "q3_diff_pp": 2.5,
+        "boot95_median_diff_pp": [
+          1.1,
+          2.4
+        ],
+        "median_ratio": 2.449
+      }
+    },
+    "cross_wave_2007_2020": {
+      "n_paired": 19,
+      "median_change_pp": -0.5,
+      "q1_change_pp": -1.5,
+      "q3_change_pp": -0.1,
+      "n_narrowed": 15,
+      "n_widened": 2,
+      "n_tied": 2,
+      "sign_test_two_sided_p": 0.0023498535,
+      "boot95_median_change_pp": [
+        -1.4,
+        -0.1
+      ]
+    },
+    "employment_status_paired_median_diff_pp": {
+      "2007": -0.2,
+      "2013": 0.15,
+      "2020": -0.3
+    },
+    "atypical_time_paired_median_diff_pp": {
+      "2007": 1.2,
+      "2013": 1.3,
+      "2020": 1.15
+    },
+    "employment_status_eu27_diff_pp": {
+      "2007": 0.8,
+      "2013": 0.7,
+      "2020": 0.5
+    },
+    "atypical_time_eu27_diff_pp": {
+      "2007": 1.2,
+      "2013": 1.3,
+      "2020": 1.1
+    },
+    "esaw": {
+      "2013": {
+        "n_with_lfs_total": 28,
+        "median_lfs_total_pct": 2.2,
+        "median_esaw_nonfatal_per100k": 918.14,
+        "median_ratio_lfs_to_esaw": 2.1568,
+        "spearman_lfs_vs_esaw_nonfatal": 0.6823
+      },
+      "2020": {
+        "n_with_lfs_total": 30,
+        "median_lfs_total_pct": 1.85,
+        "median_esaw_nonfatal_per100k": 777.59,
+        "median_ratio_lfs_to_esaw": 2.4339,
+        "spearman_lfs_vs_esaw_nonfatal": 0.5789
+      }
+    }
+  }
+}

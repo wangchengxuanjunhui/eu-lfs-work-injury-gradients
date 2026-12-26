@@ -1,0 +1,39 @@
+{
+ "built": "2026-12-26T11:17:10",
+ "source_cache": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\_src\\round015_radar\\_cache_eurostat",
+ "years": [
+  "2007",
+  "2013",
+  "2020"
+ ],
+ "aggregates": [
+  "EA19",
+  "EU15",
+  "EU27_2007",
+  "EU27_2020",
+  "EU28"
+ ],
+ "files": {
+  "lfs_ac1_edu_panel.csv": {
+   "rows": 2033,
+   "sha256": "2e0854d8896dfb6b0ca90d950c7a2d0b00706674393a5877fba4cc82018fd7a4",
+   "source": "a0424dbd4c12483cf0008824e8cd014bc0f32eff41f438f2a27c142972f98ff4"
+  },
+  "lfs_ac8_wstatus_panel.csv": {
+   "rows": 1590,
+   "sha256": "91dd12722719b1d032a28b52f478f419a1c8e1ac5563ad2eb11c173a83974295",
+   "source": "131ec3fe48f654b6c7b61bab028a9e1b3e8f5eeb7a7c2598aa9135356d99ad11"
+  },
+  "lfs_ac11_frequency_panel.csv": {
+   "rows": 1305,
+   "sha256": "0f60e8d5201cd7568a945a453b6e4a789b9821bbe87f51afabeddea3ae063273",
+   "source": "2ede9e4a9dad413cf838ea7a0e70487b60079639c10e75664067db0af4383791"
+  },
+  "esaw_n2_country_rates_2008_2024.csv": {
+   "rows": 560,
+   "sha256": "2b1d0f3d48279d08d303070b6ffee772ded7fd2db226e464e35fc421efd28720",
+   "source_nonfatal": "9230eb028cce5ca8c5e784b16ffc34ed3e2d71b9fe5a62949e8695e1396c3651",
+   "source_fatal": "c2788b6f0ba2250298fb2c91f0eec2d4cca1cf6634d1053194d975691300d93f"
+  }
+ }
+}
