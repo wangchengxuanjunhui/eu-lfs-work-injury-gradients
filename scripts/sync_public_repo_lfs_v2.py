@@ -253,12 +253,19 @@ rc, txt = run(["git"] + git_auth + ["push", "origin", "main"], cwd=str(LOCAL), e
 assert rc == 0, f"push failed: {txt}"
 
 
-def api_get(url):
-    req = urllib.request.Request(url)
-    req.add_header("User-Agent", "dsh-agent")
-    req.add_header("Accept", "application/vnd.github.raw")
-    with urllib.request.urlopen(req, timeout=60) as r:
-        return r.read()
+def api_get(url, tries=4):
+    last = None
+    for attempt in range(tries):
+        try:
+            req = urllib.request.Request(url)
+            req.add_header("User-Agent", "dsh-agent")
+            req.add_header("Accept", "application/vnd.github.raw")
+            with urllib.request.urlopen(req, timeout=60) as r:
+                return r.read()
+        except Exception as e:  # noqa: BLE001
+            last = e
+            time.sleep(2 + attempt * 2)
+    raise last
 
 
 def gh_json(url):
@@ -295,7 +302,9 @@ diff_sha = sorted(p for p in local_tree if p in remote and local_tree[p] != remo
 
 
 def raw_file(rel):
-    return api_get("https://raw.githubusercontent.com/" + REPO_OWNER + "/" + REPO_NAME + "/" + info["default_branch"] + "/" + urllib.parse.quote(rel))
+    # 用带 token 的 contents API 回读，避免 raw.githubusercontent.com 偶发连接重置
+    c = gh_json(API + f"/contents/{urllib.parse.quote(rel)}?ref={info['default_branch']}")
+    return base64.b64decode(c["content"])
 
 
 readback = {}
